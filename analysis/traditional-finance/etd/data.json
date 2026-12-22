@@ -2,11 +2,11 @@
   "category": "Exchange-Traded Derivatives",
   "slug": "etd",
   "sector": "Traditional Finance",
-  "last_updated": "2026-03-26",
+  "last_updated": "2026-12-22",
   "current": {
     "avg_tps": {
-      "value": 9505,
-      "source": "See workings/calculations.md",
+      "value": 6511,
+      "source": "Calendar average: annual_volume / 31,536,000 s",
       "url": "",
       "confidence": "medium"
     },
@@ -20,7 +20,14 @@
       "value": 205340000000,
       "source": "FIA (Futures Industry Association)",
       "url": "https://www.fia.org/fia/articles/2024-annual-etd-volume-review",
-      "confidence": "high"
+      "confidence": "high",
+      "unit": "contracts",
+      "range_net": {
+        "low": 41000000000,
+        "high": 205340000000,
+        "basis": "FIA counts contracts, not trades, so this is an upper bound. Low assumes 5 contracts per trade; no public global figure was found."
+      },
+      "note": "2025 volume fell 42% to 119.29B contracts (FIA). The base year here stays 2024."
     },
     "daily_volume": {
       "value": 562575342,

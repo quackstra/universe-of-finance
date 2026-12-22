@@ -7,6 +7,8 @@ nav_order: 1
 
 # Equity Markets (Stock Exchanges) — Transaction Analysis
 
+> **Correction, 2026-12-22 (v1 history).** Average TPS is 1,950 on a calendar clock, not ~3,500, which was a trading-hours rate. See [the audit](../../BIG_NUMBER_AUDIT.md).
+
 **Category Priority**: #6 | **Sector**: Traditional Finance
 **Date**: 2026-03-26 | **Confidence**: 🟡 Medium (derived from multiple triangulated sources)
 

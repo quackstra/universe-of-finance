@@ -7,6 +7,8 @@ nav_order: 5
 
 # MESTcv — The Value of Condensing MEST
 
+> **Correction, 2026-12-22 (v1 history).** This page was built on the v1 Big Number (73,750 TPS) and has not been restated. The current figure is ~98,500 TPS. See [the audit](BIG_NUMBER_AUDIT.md).
+
 > The MEST Number counts the friction. The MEST Tax prices what intermediaries
 > charge to process it. **MESTcv prices what the economy would gain if the
 > friction were condensed away** — and that is a strictly larger number, because

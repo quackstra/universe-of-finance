@@ -7,6 +7,8 @@ nav_order: 10
 
 # Middle East Deep Dive — Regional TPS Analysis
 
+> **Correction, 2026-12-22 (v1 history).** Global shares on this page use the v1 Big Number (73,750 TPS). The current figure is ~98,500 TPS. See [the audit](../../BIG_NUMBER_AUDIT.md).
+
 > Part of the [Universe of Finance](../../../README.md) project.
 > **Last Updated**: 2026-07-19 (Run 13)
 

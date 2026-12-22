@@ -26,7 +26,8 @@
       "value": 1800000000,
       "source": "Extrapolated from Western Union (~300M), Wise (~125M), MoneyGram (~100M), banks (~400M), others (~875M)",
       "url": null,
-      "confidence": "low"
+      "confidence": "low",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": 905000000000,

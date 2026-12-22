@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Universe of Finance — Measuring every financial transaction on Earth</title>
-<meta name="description" content="Interactive dashboard mapping global financial transaction throughput across 29 categories and 7 sectors. ~73,750 TPS. ~545,000 MEST/s. ~47B tokenizable resources worth ~$867T.">
+<meta name="description" content="Interactive dashboard mapping global financial transaction throughput across 29 categories and 7 sectors. ~98,500 TPS. ~664,000 MEST/s. ~47B tokenizable resources worth ~$867T.">
 <!-- Open Graph / social — the Opacity Index press card -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Universe of Finance">
@@ -1068,7 +1068,7 @@ nav .nav-links a:hover { color: var(--text); }
       <div class="hero-stat">
         <div class="big-number tps mono">~<span id="counterTPS">0</span></div>
         <div class="unit">TPS</div>
-        <div class="sub">~2.3 trillion transactions per year</div>
+        <div class="sub">~3.1 trillion transactions per year &middot; 90% range 83,000&ndash;101,000</div>
       </div>
       <div class="hero-stat">
         <div class="big-number mest mono">~<span id="counterMEST">0</span></div>
@@ -1080,6 +1080,10 @@ nav .nav-links a:hover { color: var(--text); }
         <div class="unit">TTR</div>
         <div class="sub">$<span id="counterTTRValue">0</span>T tokenizable resources</div>
       </div>
+    </div>
+    <div class="hero-mest-explain">
+      <div class="label">Corrected 22 Dec 2026</div>
+      <p>We audited our own Big Number and it was wrong: v1 said 73,750 TPS. China's wallets were undercounted almost fivefold, trading ran on a different clock, and commodities were counted twice. Country shares, the growth chart and the DLT waterfall below still use v1. <a href="reports/BIG_NUMBER_AUDIT.html" style="color:var(--accent-blue);">Read the audit &rarr;</a></p>
     </div>
     <div class="hero-mest-explain">
       <div class="label">What is a MEST?</div>
@@ -1266,7 +1270,7 @@ nav .nav-links a:hover { color: var(--text); }
     <p class="section-subtitle">If every category shifted to DLT-native infrastructure, 63% of bilateral state changes disappear. Here's where the compression comes from.</p>
     <div class="chart-grid">
       <div class="chart-card" style="grid-column: 1 / -1;">
-        <h3>MEST Compression Waterfall: Traditional &rarr; DLT</h3>
+        <h3>MEST Compression Waterfall: Traditional &rarr; DLT (v1 base, not yet restated)</h3>
         <div class="chart-canvas-wrap" style="height:420px;">
           <canvas id="mestWaterfallChart"></canvas>
         </div>
@@ -1275,7 +1279,7 @@ nav .nav-links a:hover { color: var(--text); }
     <div class="waterfall-summary">
       <div class="waterfall-stat-card">
         <div class="big purple">545K</div>
-        <div class="desc">Current MEST/s</div>
+        <div class="desc">MEST/s on the v1 base</div>
       </div>
       <div class="waterfall-stat-card">
         <div class="big green">~200K</div>
@@ -1474,33 +1478,33 @@ nav .nav-links a:hover { color: var(--text); }
    DATA
    ═══════════════════════════════════════════ */
 const DATA = [
-  { name:"Consumer Cards", tps:24501, txnYear:"772.7B", sector:"Payments", confidence:91, mestMult:7, mestPerSec:171507 },
-  { name:"Digital Wallets", tps:19660, txnYear:"620B", sector:"Payments", confidence:67, mestMult:5, mestPerSec:98300 },
-  { name:"Bank Transfers", tps:15338, txnYear:"484B", sector:"Payments", confidence:78, mestMult:5, mestPerSec:76690 },
-  { name:"ETD (Derivatives)", tps:9505, txnYear:"205.3B", sector:"Traditional Finance", confidence:88, mestMult:10, mestPerSec:95050 },
-  { name:"Equity Markets", tps:3500, txnYear:"61.5B", sector:"Traditional Finance", confidence:86, mestMult:10, mestPerSec:35000 },
-  { name:"CEX (Crypto)", tps:3210, txnYear:"101B", sector:"Digital Assets", confidence:56, mestMult:4, mestPerSec:12840 },
-  { name:"Bill Payments", tps:3076, txnYear:"97B", sector:"Payments", confidence:60, mestMult:4, mestPerSec:12304 },
-  { name:"E-Commerce", tps:1823, txnYear:"57.5B", sector:"Payments", confidence:67, mestMult:3, mestPerSec:5469 },
-  { name:"ATM Withdrawals", tps:1557, txnYear:"49.1B", sector:"Payments", confidence:52, mestMult:4, mestPerSec:6228 },
+  { name:"Consumer Cards", tps:24503, txnYear:"772.7B", sector:"Payments", confidence:91, mestMult:7, mestPerSec:171522 },
+  { name:"Digital Wallets", tps:53272, txnYear:"1.68T", sector:"Payments", confidence:67, mestMult:5, mestPerSec:266362 },
+  { name:"Bank Transfers", tps:15348, txnYear:"484.0B", sector:"Payments", confidence:78, mestMult:5, mestPerSec:76738 },
+  { name:"ETD (Derivatives)", tps:6511, txnYear:"205.3B", sector:"Traditional Finance", confidence:88, mestMult:10, mestPerSec:65113 },
+  { name:"Equity Markets", tps:1950, txnYear:"61.5B", sector:"Traditional Finance", confidence:86, mestMult:10, mestPerSec:19502 },
+  { name:"CEX (Crypto)", tps:3209, txnYear:"101.2B", sector:"Digital Assets", confidence:56, mestMult:4, mestPerSec:12836 },
+  { name:"Bill Payments", tps:3234, txnYear:"102.0B", sector:"Payments", confidence:66, mestMult:4, mestPerSec:12938 },
+  { name:"E-Commerce", tps:1823, txnYear:"57.5B", sector:"Payments", confidence:67, mestMult:3, mestPerSec:5470 },
+  { name:"ATM Withdrawals", tps:1538, txnYear:"48.5B", sector:"Payments", confidence:58, mestMult:4, mestPerSec:6152 },
   { name:"IoT & M2M", tps:1538, txnYear:"48.5B", sector:"Emerging", confidence:67, mestMult:3, mestPerSec:4614 },
-  { name:"Payroll", tps:1014, txnYear:"32B", sector:"Payments", confidence:53, mestMult:5, mestPerSec:5070 },
-  { name:"Government Payments", tps:983, txnYear:"31B", sector:"Government", confidence:65, mestMult:5, mestPerSec:4915 },
-  { name:"BNPL", tps:634, txnYear:"20B", sector:"Payments", confidence:58, mestMult:6, mestPerSec:3804 },
-  { name:"Microtransactions", tps:539, txnYear:"17B", sector:"Gaming", confidence:60, mestMult:3, mestPerSec:1617 },
+  { name:"Payroll", tps:983, txnYear:"31.0B", sector:"Payments", confidence:59, mestMult:5, mestPerSec:4915 },
+  { name:"Government Payments", tps:983, txnYear:"31.0B", sector:"Government", confidence:65, mestMult:5, mestPerSec:4915 },
+  { name:"BNPL", tps:634, txnYear:"20.0B", sector:"Payments", confidence:58, mestMult:6, mestPerSec:3804 },
+  { name:"Microtransactions", tps:539, txnYear:"17.0B", sector:"Gaming", confidence:65, mestMult:3, mestPerSec:1617 },
   { name:"Stablecoins", tps:520, txnYear:"16.4B", sector:"Digital Assets", confidence:75, mestMult:3, mestPerSec:1560 },
-  { name:"L1/L2 Blockchain", tps:415, txnYear:"13.1B", sector:"Digital Assets", confidence:76, mestMult:2, mestPerSec:830 },
-  { name:"Insurance Premiums", tps:444, txnYear:"14B", sector:"Payments", confidence:52, mestMult:5, mestPerSec:2220 },
-  { name:"Commodities", tps:330, txnYear:"10.4B", sector:"Traditional Finance", confidence:74, mestMult:9, mestPerSec:2970 },
-  { name:"P2P Transfers", tps:270, txnYear:"8.5B", sector:"Payments", confidence:69, mestMult:3, mestPerSec:810 },
-  { name:"Forex", tps:127, txnYear:"4B", sector:"Traditional Finance", confidence:58, mestMult:8, mestPerSec:1016 },
-  { name:"Game Sales", tps:92, txnYear:"2.9B", sector:"Gaming", confidence:56, mestMult:3, mestPerSec:276 },
-  { name:"Remittances", tps:57, txnYear:"1.8B", sector:"Payments", confidence:58, mestMult:7, mestPerSec:399 },
-  { name:"Interbank RTGS", tps:50.1, txnYear:"1.6B", sector:"Banking", confidence:82, mestMult:3, mestPerSec:150 },
-  { name:"Securities Settlement", tps:44, txnYear:"1.4B", sector:"Banking", confidence:74, mestMult:4, mestPerSec:176 },
-  { name:"Fixed Income", tps:10.5, txnYear:"0.33B", sector:"Traditional Finance", confidence:60, mestMult:8, mestPerSec:84 },
-  { name:"AI Agents", tps:3.5, txnYear:"0.11B", sector:"Emerging", confidence:42, mestMult:3, mestPerSec:11 },
-  { name:"RWA Tokenisation", tps:2.4, txnYear:"0.076B", sector:"Emerging", confidence:56, mestMult:6, mestPerSec:14 },
+  { name:"L1/L2 Blockchain", tps:415, txnYear:"13.1B", sector:"Digital Assets", confidence:76, mestMult:2, mestPerSec:831 },
+  { name:"Insurance Premiums", tps:444, txnYear:"14.0B", sector:"Payments", confidence:57, mestMult:5, mestPerSec:2220 },
+  { name:"Commodities", tps:206, txnYear:"6.5B", sector:"Traditional Finance", confidence:74, mestMult:9, mestPerSec:1855 },
+  { name:"P2P Transfers", tps:270, txnYear:"8.5B", sector:"Payments", confidence:69, mestMult:3, mestPerSec:809 },
+  { name:"Forex", tps:87.9, txnYear:"2.8B", sector:"Traditional Finance", confidence:58, mestMult:8, mestPerSec:703 },
+  { name:"Game Sales", tps:91.64, txnYear:"2.9B", sector:"Gaming", confidence:56, mestMult:3, mestPerSec:275 },
+  { name:"Remittances", tps:57.08, txnYear:"1.8B", sector:"Payments", confidence:58, mestMult:7, mestPerSec:400 },
+  { name:"Interbank RTGS", tps:50.13, txnYear:"1.6B", sector:"Banking", confidence:82, mestMult:3, mestPerSec:150 },
+  { name:"Securities Settlement", tps:44.39, txnYear:"1.4B", sector:"Banking", confidence:74, mestMult:4, mestPerSec:178 },
+  { name:"Fixed Income", tps:10.52, txnYear:"0.3B", sector:"Traditional Finance", confidence:60, mestMult:8, mestPerSec:84 },
+  { name:"AI Agents", tps:5.93, txnYear:"0.2B", sector:"Emerging", confidence:49, mestMult:3, mestPerSec:18 },
+  { name:"RWA Tokenisation", tps:2.38, txnYear:"0.075B", sector:"Emerging", confidence:56, mestMult:6, mestPerSec:14 },
   { name:"OTC Derivatives", tps:0.17, txnYear:"0.005B", sector:"Traditional Finance", confidence:68, mestMult:12, mestPerSec:2 },
 ];
 
@@ -1555,7 +1559,7 @@ const SECTOR_CLASSES = {
 
 const SECTOR_CHART_DATA = {
   labels: ["Payments","TradFi","Digital Assets","Banking","Gaming","Government","Emerging"],
-  values: [55690, 13473, 3625, 95, 480, 983, 1540],
+  values: [85366, 8560, 3624, 95, 88, 393, 384],
   colors: ["#3b82f6","#f59e0b","#8b5cf6","#06b6d4","#ec4899","#10b981","#ef4444"]
 };
 
@@ -1575,8 +1579,8 @@ const CASCADE_STEPS = [
 ];
 
 const INSIGHTS = [
-  { icon:"&#128179;", text:"Payments dominate: 75% of global TPS comes from payments infrastructure." },
-  { icon:"&#128200;", text:"Double-counting is only ~14% \u2014 most categories have clean boundaries." },
+  { icon:"&#128179;", text:"Payments dominate: 87% of global TPS comes from payments infrastructure." },
+  { icon:"&#128200;", text:"Double-counting is ~17% of the raw total \u2014 and we missed one overlap (commodities) for nine months." },
   { icon:"&#128640;", text:"Growth outpaces decline 38:1 \u2014 financial throughput almost never shrinks." },
   { icon:"&#128201;", text:"Recessions barely move the number \u2014 2020 saw only a -0.3% dip before roaring back." },
   { icon:"&#9939;&#65039;", text:"Crypto\u2019s MEST advantage: 60\u201380% fewer state changes per transaction than traditional rails." },
@@ -1604,8 +1608,8 @@ function animateCounter(el, target, duration, format) {
 function fmtComma(n) { return n.toLocaleString('en-US'); }
 
 document.addEventListener('DOMContentLoaded', () => {
-  animateCounter(document.getElementById('counterTPS'), 73750, 2200, fmtComma);
-  animateCounter(document.getElementById('counterMEST'), 545000, 2400, fmtComma);
+  animateCounter(document.getElementById('counterTPS'), 98500, 2200, fmtComma);
+  animateCounter(document.getElementById('counterMEST'), 664000, 2400, fmtComma);
   animateCounter(document.getElementById('counterTTR'), 47, 2000, fmtComma);
   animateCounter(document.getElementById('counterTTRValue'), 867, 2200, fmtComma);
 });
@@ -1844,7 +1848,7 @@ new Chart(tsCtx, {
             type: 'label',
             xValue: 2020,
             yValue: 72000,
-            content: ['6.7\u00d7 growth in a decade'],
+            content: ['v1 series, being rebuilt'],
             color: '#f59e0b',
             font: { size: 13, weight: '700', family: "'Inter', sans-serif" },
             backgroundColor: 'rgba(245,158,11,0.1)',
@@ -2109,10 +2113,10 @@ INSIGHTS.forEach(ins => {
 const HYPOTHESES = [
   {
     id: "H-01", tier: "forensic",
-    title: "China\u2019s real mobile payment count is 30\u201340% higher than PBOC aggregates suggest",
-    body: "PBOC reports ~280B mobile payments (2024), but this may exclude certain QR-code micro-transactions below reporting thresholds, offline transactions settled in batch, and cross-platform transfers classified as bank transfers. A forensic audit of Ant Group\u2019s restructured entity disclosures (now required post-2024 regulation) could reveal the true count. If confirmed, the Big Number increases by 2,000\u20134,000 TPS.",
-    tags: ["China", "Digital Wallets", "+2K\u20134K TPS", "Conf: 67\u219270+"],
-    why: "Ant Group\u2019s 2024 restructuring into a financial holding company triggers new CBIRC reporting. These filings may contain transaction count data never before public."
+    title: "Settled: China\u2019s real wallet count was in PBOC\u2019s own report all along",
+    body: "We guessed the true count was 30\u201340% above our 280B and that finding it would take a forensic audit. PBOC\u2019s 2024 annual report gives it in one sentence: non-bank payment institutions processed 1.34 trillion online payments. The open question is now the overlap: how many of those were funded by a UnionPay card and so already sit in Consumer Cards?",
+    tags: ["China", "Digital Wallets", "+30K TPS", "Overlap unknown"],
+    why: "PBOC does not publish the funding split. Someone with UnionPay or NetsUnion data could settle it."
   },
   {
     id: "H-02", tier: "field",

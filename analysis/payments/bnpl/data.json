@@ -42,7 +42,8 @@
       "source": "5.5B purchases × 3.6 weighted-avg installments per purchase",
       "url": "",
       "confidence": "medium",
-      "note": "Installment-level volume. Purchase-level: 5.5B."
+      "note": "Installment-level volume. Purchase-level: 5.5B.",
+      "unit": "transactions"
     },
     "daily_volume_purchases": {
       "value": 15068000,

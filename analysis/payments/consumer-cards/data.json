@@ -27,7 +27,8 @@
       "value": 772730000000,
       "source": "Nilson Report — Global Network Card Results Worldwide 2024",
       "url": "https://nilsonreport.com/articles/global-network-card-results-worldwide-2024/",
-      "confidence": "high"
+      "confidence": "high",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": 51920000000000,

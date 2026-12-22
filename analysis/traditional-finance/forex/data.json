@@ -2,14 +2,13 @@
   "category": "Foreign Exchange",
   "slug": "forex",
   "sector": "Traditional Finance",
-  "last_updated": "2026-03-28",
+  "last_updated": "2026-12-22",
   "current": {
     "avg_tps": {
-      "value": 40,
-      "source": "Six-approach triangulation: CLS settlement, BIS counterparty decomposition, electronic platform aggregation, retail FX, CME futures comparable, algo/HFT multiplier. See workings/count-triangulation.md",
+      "value": 87.9,
+      "source": "Calendar average: annual_volume / 31,536,000 s",
       "url": "",
-      "confidence": "medium",
-      "note": "Institutional-only estimate: ~35 TPS (3.0M trades/day). Including retail: ~127 TPS (11M trades/day, revised from 13M via broker aggregation). Primary estimate uses institutional-only for economic consistency."
+      "confidence": "medium"
     },
     "peak_tps": {
       "value": 160,
@@ -24,14 +23,15 @@
       "confidence": "medium"
     },
     "annual_volume": {
-      "value": 882000000,
-      "source": "Derived: 3.5M institutional trades/day x 252 trading days. See workings/count-triangulation.md",
+      "value": 2772000000,
+      "source": "11M trades/day (3M institutional + 8M retail) x 252 trading days. See workings/count-triangulation.md and workings/retail-broker-aggregation.md",
       "url": "",
-      "confidence": "medium"
+      "confidence": "low",
+      "unit": "transactions"
     },
     "daily_volume": {
-      "value": 3500000,
-      "source": "Central estimate from six-approach triangulation. See workings/count-triangulation.md",
+      "value": 7594521,
+      "source": "Derived: annual_volume / 365",
       "url": "",
       "confidence": "medium"
     },

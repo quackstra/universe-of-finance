@@ -12,9 +12,9 @@ Start here. 29 categories across 7 sectors, 3 country deep dives, and a suite of
 
 | Metric | Value | What it measures |
 |:-------|:------|:-----------------|
-| **The Big Number** | **~73,750 TPS** | De-duplicated global financial transactions per second (~2.3T/year) |
-| **The MEST Number** | **~545,000/s** | Bilateral state changes the financial system actually performs (7.4x multiplier) |
-| **Coordinated Peak** | **~147,000--246,000 TPS** | Flash crash on a busy quarter-end |
+| **The Big Number** | **~98,500 TPS** | De-duplicated global financial transactions per second (~3.1T/year, 90% range 83,000--101,000). [Restated December 2026](reports/BIG_NUMBER_AUDIT.html) |
+| **The MEST Number** | **~664,000/s** | Bilateral state changes the financial system actually performs (6.7x multiplier) |
+| **Coordinated Peak** | **~147,000--246,000 TPS** | v1 base, not yet restated. Flash crash on a busy quarter-end |
 
 ## Sectors
 

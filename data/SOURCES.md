@@ -26,7 +26,7 @@ upgrade its badge to true "seconds ago" liveness.
 |------|----------|--------|---------|-----------------|
 | **Bitcoin** | `https://mempool.space/api/v1/blocks` | ledger | 15 min + client-side | mempool.space open API; CORS-friendly. TPS from tx count over recent block span. |
 | **Ethereum** | `https://ethereum-rpc.publicnode.com` (`eth_getBlockByNumber`) | ledger | 15 min | PublicNode free RPC, keyless. TPS from latest block tx count ÷ block time. |
-| **Solana** | `https://api.mainnet-beta.solana.com` (`getRecentPerformanceSamples`) | ledger | 15 min | Solana public RPC, keyless. Reports **total** TPS incl. consensus votes; `non_vote_tps` also captured. |
+| **Solana** | `https://api.mainnet-beta.solana.com` (`getRecentPerformanceSamples`) | ledger | 15 min | Solana public RPC, keyless. Total TPS included consensus votes until the Alpenglow upgrade on 2026-10-21; since then total and `non_vote_tps` match. |
 | **Radix** | `https://mainnet.radixdlt.com/stream/transactions` | ledger | 15 min | Babylon Gateway public API, keyless. TPS from recent transaction-stream span. |
 | **XRP Ledger** | `https://xrplcluster.com` (`ledger` method) | ledger | 15 min | Community full-history cluster, keyless. TPS from latest validated ledger tx count ÷ ~4s close. |
 

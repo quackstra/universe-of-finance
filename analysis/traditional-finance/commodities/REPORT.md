@@ -7,6 +7,8 @@ nav_order: 5
 
 # Commodities — Transaction Volume Analysis
 
+> **Correction, 2026-12-22 (v1 history).** Average TPS is 206 on a calendar clock, not ~330. All of it is already inside the ETD capsule, so it adds nothing to the Big Number. See [the audit](../../BIG_NUMBER_AUDIT.md).
+
 > **Category**: Traditional Finance | **Priority**: #6
 > **Last Updated**: 2026-03-26
 > **Transaction Definition**: One commodity futures, options, or physical trade executed on an exchange or OTC

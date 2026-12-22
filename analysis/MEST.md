@@ -35,7 +35,7 @@ one MEST.
 
 ## Why MEST Matters
 
-The Big Number (~73,750 TPS) counts **transactions** — the user-visible
+The Big Number (~98,500 TPS) counts **transactions** — the user-visible
 economic events. But every transaction is the tip of an iceberg. Below the
 waterline, each transaction triggers a cascade of bilateral state changes
 across multiple institutions, ledgers, and jurisdictions.
@@ -234,7 +234,7 @@ in the global economy — generates the following MEST cascade:
 
 
                         /\
-                       /  \            ~73,750 TPS
+                       /  \            ~98,500 TPS
                       /    \           The Big Number
                      / TXNS \          (user-visible events)
                     /────────\
@@ -269,10 +269,10 @@ generated per transaction and explain the cascade.
 | # | Category | Avg TPS | MEST Mult | MEST/s | Cascade Summary |
 |---|----------|---------|-----------|--------|-----------------|
 | 1 | Consumer Cards | 24,501 | 7 | 171,507 | Auth → clearing → interchange → issuer settle → acquirer settle → merchant credit → statement/rewards |
-| 2 | Digital Wallets | 19,660 | 5 | 98,300 | Wallet debit → payment rail (card or bank) → merchant credit → wallet statement → platform fee. Fewer hops than cards when wallet-to-wallet |
+| 2 | Digital Wallets | 53,272 | 5 | 266,362 | Wallet debit → payment rail (card or bank) → merchant credit → wallet statement → platform fee. Fewer hops than cards when wallet-to-wallet |
 | 3 | Bank Transfers | 15,338 | 5 | 76,690 | Origination → batch/queue → clearing house → sender debit → receiver credit. Real-time (UPI/FedNow) compress but don't eliminate steps |
-| 4 | ETD (Derivatives) | 9,505 | 10 | 95,050 | Order → match → trade report → CCP novation → margin calc (x2 legs) → netting → settlement instruction → cash settle → regulatory report |
-| 5 | Equity Markets | 3,500 | 10 | 35,000 | Order → match → trade report → CCP novation → netting → settlement instruction → CSD DvP → buyer custody credit → seller custody debit → regulatory report |
+| 4 | ETD (Derivatives) | 6,511 | 10 | 65,113 | Order → match → trade report → CCP novation → margin calc (x2 legs) → netting → settlement instruction → cash settle → regulatory report |
+| 5 | Equity Markets | 1,950 | 10 | 19,502 | Order → match → trade report → CCP novation → netting → settlement instruction → CSD DvP → buyer custody credit → seller custody debit → regulatory report |
 | 6 | CEX (Crypto) | 3,210 | 4 | 12,840 | Order → match → buyer balance credit → seller balance debit. Internal ledger, minimal downstream. Withdrawal adds 2-3 more |
 | 7 | Bill Payments | 3,012 | 4 | 12,048 | Biller presentment → payment initiation → underlying rail (card/bank) debit → biller credit. Most downstream MESTs in the rail |
 | 8 | E-Commerce | 1,823 | 3 | 5,469 | Cart checkout → payment rail invocation → order fulfillment record. Payment cascade counted in cards/bank; e-commerce adds commerce-layer MESTs |
@@ -284,9 +284,9 @@ generated per transaction and explain the cascade.
 | 14 | In-Game Microtx | 475 | 3 | 1,425 | Payment rail charge → platform credit virtual currency → developer revenue share. Payment cascade counted in cards |
 | 15 | Insurance Premiums | 444 | 5 | 2,220 | Premium collection → policy ledger update → reinsurance cession (if applicable) → reserve adjustment → regulatory solvency report |
 | 16 | L1/L2 Blockchain | 415 | 2 | 830 | On-chain state change is inherently bilateral (sender + receiver). Validator consensus is internal. Cross-chain bridges add 1-2 |
-| 17 | Commodities | 330 | 9 | 2,970 | Order → match → trade report → CCP novation → margin calc → netting → settlement → warehouse receipt/delivery notice (physical) → regulatory report |
+| 17 | Commodities | 206 | 9 | *(in ETD)* | Order → match → trade report → CCP novation → margin calc → netting → settlement → warehouse receipt/delivery notice (physical) → regulatory report |
 | 18 | P2P Transfers | 270 | 3 | 810 | Sender debit → platform ledger → receiver credit. If bank-backed: adds bank debit + bank credit |
-| 19 | Forex | 127 | 8 | 1,016 | Order → match → trade confirm → CLS/PvP submission → netting → settlement leg 1 (pay currency) → settlement leg 2 (receive currency) → nostro reconciliation |
+| 19 | Forex | 87.9 | 8 | 703 | Order → match → trade confirm → CLS/PvP submission → netting → settlement leg 1 (pay currency) → settlement leg 2 (receive currency) → nostro reconciliation |
 | 20 | Game Sales | 92 | 3 | 276 | Platform purchase → payment rail charge → developer revenue share/royalty |
 | 21 | Remittances | 57 | 7 | 399 | Send order → FX conversion → correspondent bank debit → correspondent bank credit → receiving bank credit → beneficiary credit → compliance/SAR record |
 | 22 | Interbank RTGS | 50.1 | 3 | 150 | Sending bank debit → central bank ledger transfer → receiving bank credit. Already a settlement-layer MEST |
@@ -317,7 +317,8 @@ state change between a unique pair of parties.
 | Gaming | 1,701 | Microtx (1,425), Sales (276) |
 | Government | 5,075 | Government Payments (5,075) |
 | Emerging | 4,639 | IoT (4,614), RWA (14), AI (11) |
-| **Total** | **~544,750** | |
+| **Total (v1)** | **~544,750** | |
+| **Total (v2, 2026-12-22)** | **~664,000** | Wallets +168K, ETD -30K, equities -15K, commodities removed as a subset of ETD |
 
 ### The MEST Number
 
@@ -326,14 +327,14 @@ state change between a unique pair of parties.
 ║                                                                ║
 ║   The global economy generates approximately                   ║
 ║                                                                ║
-║                ~545,000 MEST per second                         ║
+║                ~664,000 MEST per second                         ║
 ║                                                                ║
-║   That is ~17.2 trillion bilateral state changes per year.     ║
+║   That is ~20.9 trillion bilateral state changes per year.     ║
 ║                                                                ║
-║   The Big Number (73,750 TPS) captures only ~14% of the       ║
+║   The Big Number (98,500 TPS) captures only ~15% of the       ║
 ║   actual bilateral state-change volume.                        ║
 ║                                                                ║
-║   Global average MEST multiplier: ~7.4x                        ║
+║   Global average MEST multiplier: ~6.7x                        ║
 ║                                                                ║
 ╚════════════════════════════════════════════════════════════════╝
 ```
@@ -342,9 +343,9 @@ state change between a unique pair of parties.
 
 | Scenario | MEST/s | Annual | Notes |
 |----------|--------|--------|-------|
-| Conservative (low multipliers) | ~410,000 | ~12.9T | Minimum plausible cascade depth |
-| Central estimate | ~545,000 | ~17.2T | Best estimates per category |
-| Expansive (high multipliers) | ~720,000 | ~22.7T | Including edge cases, compliance, audit |
+| Conservative (low multipliers) | ~500,000 | ~15.8T | Minimum plausible cascade depth |
+| Central estimate | ~664,000 | ~20.9T | Best estimates per category |
+| Expansive (high multipliers) | ~877,000 | ~27.7T | Including edge cases, compliance, audit |
 
 ---
 

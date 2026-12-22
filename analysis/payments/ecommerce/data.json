@@ -20,7 +20,8 @@
       "value": 57500000000,
       "source": "Derived — see workings/calculations.md#c3",
       "url": "",
-      "confidence": "medium"
+      "confidence": "medium",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": 6330000000000,

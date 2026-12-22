@@ -27,7 +27,8 @@
       "value": 5300000,
       "source": "Segmented model: IRD 3.1M + CDS 0.6M + Equity OTC 1.2M + Commodity OTC 0.4M. Excl. FX derivatives. Equity OTC revised via workings/equity-otc-model.md",
       "url": "https://www.isda.org/2025/02/20/swapsinfo-full-year-2024-and-the-fourth-quarter-of-2024/",
-      "confidence": "medium"
+      "confidence": "medium",
+      "unit": "transactions"
     },
     "annual_volume_incl_fx": {
       "value": 10300000,

@@ -7,6 +7,8 @@ nav_order: 2
 
 # Digital Wallets & Mobile Payments — Transaction Volume Analysis
 
+> **Correction, 2026-12-22 (v1 history).** China is 1.34T transactions (PBOC, 2024), not 280B. The global total is 1.68T (53,272 TPS), not 620B (19,660 TPS). The China sections and history below predate this fix. See [the audit](../../BIG_NUMBER_AUDIT.md).
+
 > Part of the [Universe of Finance](../../../README.md) project.
 
 ## Executive Summary

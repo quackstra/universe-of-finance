@@ -4,9 +4,9 @@
 
 ## The Big Number
 
-**De-Duplicated Global Financial TPS: ~73,750**
+**De-Duplicated Global Financial TPS: ~98,500**
 
-*Range: 67,000–83,000 TPS. Programmatic validation via `tools/big_number.py`.*
+*90% range: 83,000–101,000 TPS. Restated 2026-12-22, see [the audit](BIG_NUMBER_AUDIT.md). Programmatic validation via `tools/big_number.py`.*
 *Coordinated global peak: ~147,000–246,000 TPS ([Peak TPS Analysis](PEAK_TPS.md)).*
 *Run 6: Full 29-category reconciliation with 5 new payment categories and revised estimates.*
 
@@ -16,9 +16,9 @@
 
 | # | Category | Avg TPS | Peak TPS | Annual Txns | Annual Value | Confidence | Overlap |
 |---|----------|---------|----------|-------------|--------------|------------|---------|
-| 1 | [Consumer Cards](payments/consumer-cards/REPORT.md) | 24,501 | 61,250 | 772.7B | $51.9T | 🟢 91 | Primary rail |
-| 2 | [Digital Wallets](payments/digital-wallets/REPORT.md) | 19,660 | 45,000 | 620B | $15.6T | 🟡 67 | ~10% card overlap |
-| 3 | [Bank Transfers](payments/bank-transfers/REPORT.md) | 15,338 | 27,500 | 484B | — | 🟢 78 | Primary rail |
+| 1 | [Consumer Cards](payments/consumer-cards/REPORT.md) | 24,503 | 61,250 | 772.7B | $51.9T | 🟢 91 | Primary rail |
+| 2 | [Digital Wallets](payments/digital-wallets/REPORT.md) | 53,272 | — | 1.68T | $15.6T | 🟡 67 | ~10% card overlap |
+| 3 | [Bank Transfers](payments/bank-transfers/REPORT.md) | 15,348 | 27,500 | 484B | — | 🟢 78 | Primary rail |
 | 4 | [Bill Payments](payments/bill-payments/REPORT.md) | ~3,012 | — | ~95B | — | 🟡 48 | 90% overlap |
 | 5 | [E-Commerce](payments/ecommerce/REPORT.md) | ~1,800 | — | ~57.5B | $6.3T | 🟡 67 | 95% overlap |
 | 6 | [ATM Withdrawals](payments/atm-withdrawals/REPORT.md) | ~1,557 | — | ~49.1B | $7.7T | 🟡 52 | **Zero** overlap |
@@ -32,10 +32,10 @@
 
 | # | Category | Avg TPS | Peak TPS | Annual Txns | Annual Value | Confidence | Notes |
 |---|----------|---------|----------|-------------|--------------|------------|-------|
-| 12 | [Exchange-Traded Derivatives](traditional-finance/etd/REPORT.md) | ~9,500 | ~57,000 | 205.3B | — | 🟢 88 | India NSE = ~50% |
-| 13 | [Equity Markets](traditional-finance/equity-markets/REPORT.md) | ~3,500 | ~80,000 | 61.5B | $106.5T | 🟢 86 | India 28% by count |
-| 14 | [Commodities](traditional-finance/commodities/REPORT.md) | ~330 | — | ~10.4B | — | 🟢 74 | Exchange-traded only |
-| 15 | [Foreign Exchange](traditional-finance/forex/REPORT.md) | ~127 | — | ~4B | $2,500T+ | 🟡 58 | Incl. 8M retail/day |
+| 12 | [Exchange-Traded Derivatives](traditional-finance/etd/REPORT.md) | 6,511 | ~57,000 | 205.3B contracts | — | 🟢 88 | India NSE = ~50% |
+| 13 | [Equity Markets](traditional-finance/equity-markets/REPORT.md) | 1,950 | ~80,000 | 61.5B | $106.5T | 🟢 86 | India 28% by count |
+| 14 | [Commodities](traditional-finance/commodities/REPORT.md) | 206 | — | 6.5B contracts, all inside ETD | — | 🟢 74 | Exchange-traded only |
+| 15 | [Foreign Exchange](traditional-finance/forex/REPORT.md) | 87.9 | — | 2.8B | $2,500T+ | 🟡 58 | Incl. 8M retail/day |
 | 16 | [Fixed Income](traditional-finance/fixed-income/REPORT.md) | ~10.5 | — | ~332M | $145T outstanding | 🟡 60 | Incl. 219M repo |
 | 17 | [OTC Derivatives](traditional-finance/otc-derivatives/REPORT.md) | ~0.17 | — | ~5.3M | $665T notional | 🟡 68 | Excl. FX derivatives |
 
@@ -107,7 +107,7 @@ These categories overlap — the [Overlap Matrix](OVERLAP_MATRIX.md) details de-
 
 ### MEST Framework
 
-- **[MEST Overview](MEST.md)** — Mutual Economic State Transitions (~545K/s, 7.4× multiplier)
+- **[MEST Overview](MEST.md)** — Mutual Economic State Transitions (~664K/s, 6.7× multiplier)
 - **[MEST Advantage](MEST_ADVANTAGE.md)** — DLT compression thesis (crypto cuts MESTs 60–80%)
 - **[MEST by Country](MEST_BY_COUNTRY.md)** — Per-country MEST multipliers
 - **[MESTcv — Condensation Value](MESTCV.md)** — the value of condensing MEST (~$0.6–1.9T/yr net)

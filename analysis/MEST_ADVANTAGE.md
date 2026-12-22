@@ -7,6 +7,8 @@ nav_order: 4
 
 # The MEST Advantage: Why Distributed Ledgers Compress Financial Infrastructure
 
+> **Correction, 2026-12-22 (v1 history).** This page was built on the v1 Big Number (73,750 TPS) and has not been restated. The current figure is ~98,500 TPS. See [the audit](BIG_NUMBER_AUDIT.md).
+
 > Every financial transaction generates a cascade of bilateral state changes.
 > Traditional finance averages 7.4 of them per transaction. Blockchain-native
 > systems average 2-4. This gap — the MEST Advantage — is the fundamental

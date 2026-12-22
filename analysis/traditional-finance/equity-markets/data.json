@@ -2,11 +2,11 @@
   "category": "Equity Markets (Stock Exchanges)",
   "slug": "equity-markets",
   "sector": "Traditional Finance",
-  "last_updated": "2026-03-26",
+  "last_updated": "2026-12-22",
   "current": {
     "avg_tps": {
-      "value": 3500,
-      "source": "",
+      "value": 1950,
+      "source": "Calendar average: annual_volume / 31,536,000 s",
       "url": "",
       "confidence": "medium"
     },
@@ -20,7 +20,8 @@
       "value": 61500000000,
       "source": "Triangulated from WFE Dec 2024 monthly data, H1 2024 APAC totals, and 2023 baseline + growth rates",
       "url": "https://www.world-exchanges.org/our-work/articles/wfe-market-highlights-fy-2024",
-      "confidence": "medium"
+      "confidence": "medium",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": 106530000000000,
@@ -29,7 +30,7 @@
       "confidence": "high"
     },
     "daily_volume": {
-      "value": 168493150,
+      "value": 168493151,
       "source": "Derived: annual_volume / 365",
       "url": "",
       "confidence": "medium"
