@@ -41,7 +41,7 @@ parties need to agree that something happened to something of value, that is
 one MEST.</p>
 <hr/>
 <h2 id="why-mest-matters">Why MEST Matters</h2>
-<p>The Big Number (~73,750 TPS) counts <strong>transactions</strong> — the user-visible
+<p>The Big Number (~98,500 TPS) counts <strong>transactions</strong> — the user-visible
 economic events. But every transaction is the tip of an iceberg. Below the
 waterline, each transaction triggers a cascade of bilateral state changes
 across multiple institutions, ledgers, and jurisdictions.</p>
@@ -269,7 +269,7 @@ in the global economy — generates the following MEST cascade:</p>
 
 
                         /\
-                       /  \            ~73,750 TPS
+                       /  \            ~98,500 TPS
                       /    \           The Big Number
                      / TXNS \          (user-visible events)
                     /────────\
@@ -319,9 +319,9 @@ generated per transaction and explain the cascade.</p>
 <tr>
 <td>2</td>
 <td>Digital Wallets</td>
-<td>19,660</td>
+<td>53,272</td>
 <td>5</td>
-<td>98,300</td>
+<td>266,362</td>
 <td>Wallet debit → payment rail (card or bank) → merchant credit → wallet statement → platform fee. Fewer hops than cards when wallet-to-wallet</td>
 </tr>
 <tr>
@@ -335,17 +335,17 @@ generated per transaction and explain the cascade.</p>
 <tr>
 <td>4</td>
 <td>ETD (Derivatives)</td>
-<td>9,505</td>
+<td>6,511</td>
 <td>10</td>
-<td>95,050</td>
+<td>65,113</td>
 <td>Order → match → trade report → CCP novation → margin calc (x2 legs) → netting → settlement instruction → cash settle → regulatory report</td>
 </tr>
 <tr>
 <td>5</td>
 <td>Equity Markets</td>
-<td>3,500</td>
+<td>1,950</td>
 <td>10</td>
-<td>35,000</td>
+<td>19,502</td>
 <td>Order → match → trade report → CCP novation → netting → settlement instruction → CSD DvP → buyer custody credit → seller custody debit → regulatory report</td>
 </tr>
 <tr>
@@ -439,9 +439,9 @@ generated per transaction and explain the cascade.</p>
 <tr>
 <td>17</td>
 <td>Commodities</td>
-<td>330</td>
+<td>206</td>
 <td>9</td>
-<td>2,970</td>
+<td><em>(in ETD)</em></td>
 <td>Order → match → trade report → CCP novation → margin calc → netting → settlement → warehouse receipt/delivery notice (physical) → regulatory report</td>
 </tr>
 <tr>
@@ -455,9 +455,9 @@ generated per transaction and explain the cascade.</p>
 <tr>
 <td>19</td>
 <td>Forex</td>
-<td>127</td>
+<td>87.9</td>
 <td>8</td>
-<td>1,016</td>
+<td>703</td>
 <td>Order → match → trade confirm → CLS/PvP submission → netting → settlement leg 1 (pay currency) → settlement leg 2 (receive currency) → nostro reconciliation</td>
 </tr>
 <tr>
@@ -593,9 +593,14 @@ state change between a unique pair of parties.</p>
 <td>IoT (4,614), RWA (14), AI (11)</td>
 </tr>
 <tr>
-<td><strong>Total</strong></td>
+<td><strong>Total (v1)</strong></td>
 <td><strong>~544,750</strong></td>
 <td></td>
+</tr>
+<tr>
+<td><strong>Total (v2, 2026-12-22)</strong></td>
+<td><strong>~664,000</strong></td>
+<td>Wallets +168K, ETD -30K, equities -15K, commodities removed as a subset of ETD</td>
 </tr>
 </tbody>
 </table>
@@ -604,14 +609,14 @@ state change between a unique pair of parties.</p>
 ║                                                                ║
 ║   The global economy generates approximately                   ║
 ║                                                                ║
-║                ~545,000 MEST per second                         ║
+║                ~664,000 MEST per second                         ║
 ║                                                                ║
-║   That is ~17.2 trillion bilateral state changes per year.     ║
+║   That is ~20.9 trillion bilateral state changes per year.     ║
 ║                                                                ║
-║   The Big Number (73,750 TPS) captures only ~14% of the       ║
+║   The Big Number (98,500 TPS) captures only ~15% of the       ║
 ║   actual bilateral state-change volume.                        ║
 ║                                                                ║
-║   Global average MEST multiplier: ~7.4x                        ║
+║   Global average MEST multiplier: ~6.7x                        ║
 ║                                                                ║
 ╚════════════════════════════════════════════════════════════════╝
 </code></pre>
@@ -628,20 +633,20 @@ state change between a unique pair of parties.</p>
 <tbody>
 <tr>
 <td>Conservative (low multipliers)</td>
-<td>~410,000</td>
-<td>~12.9T</td>
+<td>~500,000</td>
+<td>~15.8T</td>
 <td>Minimum plausible cascade depth</td>
 </tr>
 <tr>
 <td>Central estimate</td>
-<td>~545,000</td>
-<td>~17.2T</td>
+<td>~664,000</td>
+<td>~20.9T</td>
 <td>Best estimates per category</td>
 </tr>
 <tr>
 <td>Expansive (high multipliers)</td>
-<td>~720,000</td>
-<td>~22.7T</td>
+<td>~877,000</td>
+<td>~27.7T</td>
 <td>Including edge cases, compliance, audit</td>
 </tr>
 </tbody>

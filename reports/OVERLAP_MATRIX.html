@@ -23,7 +23,12 @@
 <strong>Last Updated</strong>: 2026-03-28 (Run 6 — full 29-category reconciliation)</p>
 </blockquote>
 <h2 id="the-big-number-de-duplicated">The Big Number (De-Duplicated)</h2>
-<p><strong>Estimated Global Financial TPS: ~73,750</strong> (non-overlapping, all 29 categories)</p>
+<p><strong>Estimated Global Financial TPS: ~98,500</strong> (non-overlapping, all 29 categories, restated 2026-12-22)</p>
+<blockquote>
+<p>The sector tables below are the v1 (Run 6) reconciliation, which totalled 73,750 (v1 history).
+The current overlap rules are the <code>DEDUCTIONS</code> table in <code>tools/big_number.py</code>; run it for current
+figures. What changed and why: <a href="/universe-of-finance/reports/BIG_NUMBER_AUDIT.html">the audit</a>.</p>
+</blockquote>
 <p>This is derived by summing de-duplicated TPS across all 7 sectors, accounting for
 overlaps within payments, subsets within digital assets, and the settlement-vs-trading
 boundary in banking.</p>
@@ -482,7 +487,7 @@ Includes commerce layers but de-duplicates payment overlaps.</p>
 <tr>
 <td>Economic Transaction TPS</td>
 <td>67,000</td>
-<td>73,750</td>
+<td>73,750 (v1 history)</td>
 <td>83,000</td>
 </tr>
 </tbody>
@@ -602,7 +607,7 @@ categories with deductions. All three figures are internally consistent.</p>
 </li>
 <li>
 <p><strong>The overlap problem is material but manageable</strong>: Raw sum across all 29 categories
-   yields ~89,300 TPS. De-duplication reduces this by ~17% to ~73,750.
+   yields ~89,300 TPS. De-duplication reduces this by ~17% to ~73,750 (v1 history).
    The biggest single overlap is <a class="xref" href="/universe-of-finance/reports/deep-dives/india/REPORT.html">UPI</a> (172B transactions in both wallets and bank transfers).</p>
 </li>
 <li>

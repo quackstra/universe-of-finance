@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>We Audited Our Own Big Number — Universe of Finance</title>
+<meta name="description" content="For nine months this project said the world runs on 73,750 financial transactions per second. On 22 December 2026 we checked that figure against its own inputs. It was wrong in fou">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/universe-of-finance/assets/report.css">
+</head>
+<body>
+<div class="topbar"><div class="inner">
+  <div class="brand"><a href="/universe-of-finance/">Universe of Finance</a></div>
+  <a class="home-link" href="/universe-of-finance/">← Interactive dashboard</a>
+</div></div>
+<div class="wrap">
+  <div class="crumb"><a href="/universe-of-finance/">Dashboard</a></div>
+  <div class="report-head"><span class="kind">Analysis</span><h1>We Audited Our Own Big Number</h1></div>
+  
+  
+  <article class="article">
+<div class="toc"><div class="toc-title">On this page</div><ul><li><a href="#what-changed">What changed</a></li><li><a href="#the-four-errors">The four errors</a></li><li><a href="#what-we-still-dont-know">What we still don't know</a></li><li><a href="#what-has-not-been-restated">What has not been restated</a></li><li><a href="#why-nobody-noticed">Why nobody noticed</a></li></ul></div><p>For nine months this project said the world runs on <strong>73,750 financial transactions per second</strong>.
+On 22 December 2026 we checked that figure against its own inputs. It was wrong in four ways.
+The corrected figure is <strong>~98,500</strong>, with a 90% range of 83,000 to 101,000.</p>
+<h2 id="what-changed">What changed</h2>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th style="text-align: right;">Change (TPS)</th>
+<th style="text-align: right;">Running total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Published v1 (tool output)</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">73,716</td>
+</tr>
+<tr>
+<td>Derivatives moved to a calendar clock</td>
+<td style="text-align: right;">−2,994</td>
+<td style="text-align: right;">70,722</td>
+</tr>
+<tr>
+<td>Equities moved to a calendar clock</td>
+<td style="text-align: right;">−1,550</td>
+<td style="text-align: right;">69,172</td>
+</tr>
+<tr>
+<td>Forex moved to a calendar clock</td>
+<td style="text-align: right;">−39</td>
+<td style="text-align: right;">69,133</td>
+</tr>
+<tr>
+<td>Commodities removed, already inside derivatives</td>
+<td style="text-align: right;">−330</td>
+<td style="text-align: right;">68,803</td>
+</tr>
+<tr>
+<td>China wallets corrected from 280B to 1,340B a year</td>
+<td style="text-align: right;">+33,612</td>
+<td style="text-align: right;">102,415</td>
+</tr>
+<tr>
+<td>China wallet payments funded by UnionPay cards removed</td>
+<td style="text-align: right;">−3,916</td>
+<td style="text-align: right;">98,499</td>
+</tr>
+<tr>
+<td>Rounding in stored rates</td>
+<td style="text-align: right;">+12</td>
+<td style="text-align: right;"><strong>98,511</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-four-errors">The four errors</h2>
+<h3 id="1-chinas-wallets-were-undercounted-almost-fivefold">1. China's wallets were undercounted almost fivefold</h3>
+<p>We used 280B payments a year, credited to the People's Bank of <a class="xref" href="/universe-of-finance/reports/deep-dives/china/REPORT.html">China</a> (PBOC) through a secondary
+source. PBOC's <a href="https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/5589365/2025021417373037368.pdf">2024 annual payment report</a>
+says non-bank payment institutions, the group that includes Alipay and WeChat Pay, processed
+<strong>1.34 trillion</strong> online payments:</p>
+<blockquote>
+<p>2024 年，非银行支付机构处理网络支付业务 1.34 万亿笔，金额 331.68 万亿元。</p>
+</blockquote>
+<p>The 280B matches no line we found in that report. The nearest is mobile payments made through
+<em>banks</em>, at 211B. Our own capsule said the wallet count was "harder to extract", and a dashboard
+hypothesis said finding it would take a forensic audit. It is one sentence in a public PDF.
+PBOC's <a href="https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/2026021217345429754/2026021217343023236.pdf">2025 report</a>
+gives 1.33 trillion, so 2024 was not a one-off.</p>
+<h3 id="2-the-total-mixed-two-clocks">2. The total mixed two clocks</h3>
+<p>Derivatives, equities, <a class="xref" href="/universe-of-finance/reports/traditional-finance/commodities/REPORT.html">commodities</a> and <a class="xref" href="/universe-of-finance/reports/traditional-finance/forex/REPORT.html">forex</a> were divided by trading hours or trading days.
+Nearly everything else was divided by all 31.5 million seconds in a year. Those rates cannot be added together.
+Every rate is now the annual total divided by 31,536,000.</p>
+<h3 id="3-commodities-were-counted-twice">3. Commodities were counted twice</h3>
+<p>The commodities capsule was calculated as about 3% of the Futures Industry Association (FIA)
+derivatives total. That same total was already counted in full as derivatives.</p>
+<h3 id="4-crypto-exchange-volume-and-rate-disagreed">4. Crypto exchange volume and rate disagreed</h3>
+<p>The stored rate, 3,210 TPS, had wash trading removed. The stored annual volume, 120B, did not.
+The rate was right, so the volume is now 101.2B. This did not move the total.</p>
+<p>Our first pass at this audit got it backwards and "corrected" the rate upwards. Reading the
+capsule's workings caught it.</p>
+<h2 id="what-we-still-dont-know">What we still don't know</h2>
+<ul>
+<li><strong>How much China wallet volume overlaps with cards.</strong> PBOC doesn't publish it. We assume half
+  of UnionPay's 247B card payments were started in a wallet. The low case removes all of
+  UnionPay, and counts only the 1.03T payments cleared through NetsUnion, the wallet-to-bank
+  clearing house.</li>
+<li><strong>What a China wallet payment is.</strong> Since 2023 PBOC's count includes transfers as well as
+  purchases. No split is published.</li>
+<li><strong>How many derivatives trades there are.</strong> FIA counts contracts, and one trade can cover many.
+  6,511 TPS is an upper bound. Our low case assumes five contracts per trade, which is a guess.</li>
+<li><strong>133B "other wallets".</strong> This was a plug with no source, and still is.</li>
+</ul>
+<p>Wallets drive <strong>83%</strong> of the remaining uncertainty, so that is where the next research should go.
+The range draws each category independently. If the errors all pointed the same way, the total
+could be anywhere from 67,000 to 113,000.</p>
+<h2 id="what-has-not-been-restated">What has not been restated</h2>
+<p>Country shares, peak load, scenarios, the 2015–2025 growth series, the <a class="xref" href="/universe-of-finance/reports/MEST.html">MEST</a> cost papers and the
+DLT comparison still use v1. Each page now says so. The growth series matters most: PBOC's
+<a href="https://www.pbc.gov.cn/en/3688241/3688663/3688681/3861364/2025080817511210684/index.html">2019 report</a>
+already showed 720B wallet payments, against 180B for the whole world in our history. The
+"6.7× in a decade" claim should not be quoted until that is rebuilt.</p>
+<p>MEST was updated by arithmetic only, from 545,000 to 664,000 per second. Its multipliers are
+hand-counted and have not been checked against real transactions.</p>
+<p>The base year stays 2024. It dates quickly: FIA reports that
+<a href="https://www.fia.org/marketvoice/articles/global-etd-trading-fell-2025-india-crackdown-hits-options-volume">2025 derivatives volume fell 42%</a>
+to 119.3B contracts.</p>
+<h2 id="why-nobody-noticed">Why nobody noticed</h2>
+<p>The validation step checked that a source field was filled in. It never checked that the source
+said what we claimed, that the units matched, or that the rates shared a clock. Fourteen research
+runs added new pages on top of the errors.</p>
+<p><code>tools/number_gates.py</code> now runs on every change and fails the build when:</p>
+<ul>
+<li>a rate doesn't equal its annual total divided by the seconds in a year</li>
+<li>a total doesn't say what it counts</li>
+<li>something declared a subset still adds to the headline</li>
+<li>a reviewed input has no quote and direct link</li>
+<li>a page quotes a headline the data no longer supports</li>
+</ul>
+<p>These gates would have caught the clock error. They would have caught commodities only if its
+overlap had been declared, and it wasn't. They could not have caught the China error by
+themselves: that took opening the source.</p>
+<p>Reproduce it:</p>
+<pre><code class="language-bash">python3 tools/big_number.py                 # the total
+python3 tools/big_number.py --error-budget  # what drives the uncertainty
+python3 tools/number_gates.py               # the gates
+</code></pre>
+  </article>
+  <div class="related"><h3>Related in this repository</h3><div class="links"><a href="/universe-of-finance/">← Dashboard</a></div></div>
+  <div class="report-foot">Generated from <a href="https://github.com/quackstra/universe-of-finance/blob/main/analysis/BIG_NUMBER_AUDIT.md">analysis/BIG_NUMBER_AUDIT.md</a> ·
+    <a href="/universe-of-finance/">Universe of Finance</a> · numbers link to their calculations and sources.</div>
+</div>
+</body></html>
