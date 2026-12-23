@@ -78,11 +78,8 @@ could be anywhere from 67,000 to 113,000.
 
 ## What has not been restated
 
-Country shares, peak load, scenarios, the 2015–2025 growth series, the MEST cost papers and the
-DLT comparison still use v1. Each page now says so. The growth series matters most: PBOC's
-[2019 report](https://www.pbc.gov.cn/en/3688241/3688663/3688681/3861364/2025080817511210684/index.html)
-already showed 720B wallet payments, against 180B for the whole world in our history. The
-"6.7× in a decade" claim should not be quoted until that is rebuilt.
+Country shares, peak load, scenarios, the MEST cost papers and the DLT comparison still use v1.
+Each page now says so.
 
 MEST was updated by arithmetic only, from 545,000 to 664,000 per second. Its multipliers are
 hand-counted and have not been checked against real transactions.
@@ -90,6 +87,22 @@ hand-counted and have not been checked against real transactions.
 The base year stays 2024. It dates quickly: FIA reports that
 [2025 derivatives volume fell 42%](https://www.fia.org/marketvoice/articles/global-etd-trading-fell-2025-india-crackdown-hits-options-volume)
 to 119.3B contracts.
+
+## The growth series, rebuilt
+
+v1 said gross throughput grew 6.7× from 2015 to 2025. Rebuilt from published yearly counts, the
+de-duplicated total grew **about 5.6× from 2015 to 2024**, from ~17,700 to ~98,500 TPS. That is
+about 21% a year. China's wallets supply 45% of the increase. Without them, growth is 3.85×.
+
+The rebuild found two more v1 errors. Card payments for 2021 were given as 467B, which is
+Nilson's figure for 2020. Real-time payments for 2019 to 2022 were labelled "ACI Worldwide" but
+did not match ACI's published counts: 105B against 70.3B in 2020, for example.
+
+It also found a weak input inside the headline. The 378B real-time payments for 2024 is **our own
+estimate**: ACI's 266.2B for 2023, times 1.42. ACI did not publish it. We have relabelled it and
+left the headline unchanged until a published 2024 count is found.
+
+See [the series](timeseries/TIMESERIES.md) for the method and its limits.
 
 ## Why nobody noticed
 
@@ -115,4 +128,5 @@ Reproduce it:
 python3 tools/big_number.py                 # the total
 python3 tools/big_number.py --error-budget  # what drives the uncertainty
 python3 tools/number_gates.py               # the gates
+python3 tools/growth_series.py              # the yearly series
 ```

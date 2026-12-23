@@ -12,7 +12,7 @@ That's ~3.1 trillion transactions per year flowing through the world's financial
 
 > **Restated 22 December 2026.** v1 said 73,750 TPS and was wrong in four ways.
 > [We audited our own Big Number](analysis/BIG_NUMBER_AUDIT.md) shows each error and the fix.
-> Country shares, peak load, scenarios and the growth series still use the v1 base.
+> Country shares, peak load and scenarios still use the v1 base.
 
 **Coordinated global peak: ~147,000–246,000 TPS** (flash crash on a busy quarter-end).
 
@@ -56,8 +56,8 @@ See [`analysis/TTR.md`](analysis/TTR.md) for the full framework and [`analysis/T
 |------|-------|
 | Categories measured | **29** across 7 sectors |
 | Confidence scores | 34–91 (median 62) |
-| Time-series | 2015–2025 (10 years, all categories) |
-| Growth rate | v1 series, being rebuilt (undercounts China wallets) |
+| Time-series | 2015–2024 total (v2), 2015–2025 by category (v1) |
+| Growth rate | **~5.6×** from 2015 to 2024, about 21% a year, de-duplicated ([how](analysis/timeseries/TIMESERIES.md)) |
 | Data points | 29 capsules × ~12 data fields each |
 
 ## TPS Leaderboard

@@ -41,72 +41,72 @@
   "historic": [
     {
       "year": 2015,
-      "annual_volume": 227000000000,
+      "annual_volume": 226960000000,
       "avg_tps": 7197,
-      "source": "Nilson Report projected",
+      "source": "Nilson Report, six global networks (2016 less the reported 30.21B increase)",
       "confidence": "medium"
     },
     {
       "year": 2016,
-      "annual_volume": 260000000000,
-      "avg_tps": 8243,
-      "source": "Interpolated",
-      "confidence": "low"
+      "annual_volume": 257170000000,
+      "avg_tps": 8155,
+      "source": "Nilson Report, six global networks",
+      "confidence": "high"
     },
     {
       "year": 2017,
-      "annual_volume": 300000000000,
-      "avg_tps": 9512,
-      "source": "Derived from Visa FY2017 111.2B @ ~37% share",
-      "confidence": "medium"
+      "annual_volume": 295650000000,
+      "avg_tps": 9375,
+      "source": "Nilson Report, six global networks",
+      "confidence": "high"
     },
     {
       "year": 2018,
-      "annual_volume": 346000000000,
-      "avg_tps": 10971,
-      "source": "Interpolated",
-      "confidence": "low"
+      "annual_volume": 368920000000,
+      "avg_tps": 11698,
+      "source": "Nilson Report, six global networks",
+      "confidence": "high"
     },
     {
       "year": 2019,
-      "annual_volume": 398000000000,
-      "avg_tps": 12620,
-      "source": "Interpolated",
-      "confidence": "low"
+      "annual_volume": 441200000000,
+      "avg_tps": 13990,
+      "source": "Nilson Report, six global networks (2020 divided by its reported 6.0% growth)",
+      "confidence": "medium"
     },
     {
       "year": 2020,
-      "annual_volume": 380000000000,
-      "avg_tps": 12049,
-      "source": "Estimated (COVID dip ~-4.5%)",
-      "confidence": "low"
+      "annual_volume": 467650000000,
+      "avg_tps": 14829,
+      "source": "Nilson Report, six global networks",
+      "confidence": "high"
     },
     {
       "year": 2021,
-      "annual_volume": 467000000000,
-      "avg_tps": 14805,
-      "source": "Derived: Nilson 2022 adjusted for 24.5% growth",
+      "annual_volume": 581300000000,
+      "avg_tps": 18433,
+      "source": "Nilson Report, six global networks (2022 divided by its reported 7.5% growth)",
       "confidence": "medium"
     },
     {
       "year": 2022,
       "annual_volume": 624860000000,
-      "avg_tps": 19812,
-      "source": "Nilson Report",
+      "avg_tps": 19814,
+      "source": "Nilson Report, six global networks",
       "confidence": "high"
     },
     {
       "year": 2023,
-      "annual_volume": 687190000000,
-      "avg_tps": 21788,
-      "source": "Nilson Report / derived",
-      "confidence": "high"
+      "annual_volume": 687500000000,
+      "avg_tps": 21800,
+      "source": "Nilson Report, six global networks (2024 divided by its reported 12.4% growth)",
+      "confidence": "medium"
     },
     {
       "year": 2024,
       "annual_volume": 772730000000,
-      "avg_tps": 24501,
-      "source": "Nilson Report",
+      "avg_tps": 24503,
+      "source": "Nilson Report, six global networks",
       "confidence": "high"
     }
   ],
