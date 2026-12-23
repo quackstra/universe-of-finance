@@ -1,0 +1,245 @@
+{
+  "about": "Observed yearly counts, in billions, behind the v2 growth series. status: published = stated by the source; derived = computed from a published figure and growth rate; estimate = ours.",
+  "china_wallets": {
+    "source": "People's Bank of China annual payment system reports, online payments by non-bank payment institutions",
+    "break": "From 2023 transfers are uniformly included, counts are de-duplicated between institutions, and the note excluding red packets is gone. PBOC gives 2023 growth as 17.02% on a comparable basis; the raw figures show 20.1%.",
+    "years": {
+      "2015": {
+        "value": 82.145,
+        "status": "published",
+        "url": "https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/3b54058fe68245f8a8eb23c0de8abcc1/2016040516460945647.pdf"
+      },
+      "2016": {
+        "value": 163.902,
+        "status": "published",
+        "url": "https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/9cf25cbb74414f0ba92977e9ad87f476/2017031521165247927.pdf"
+      },
+      "2017": {
+        "value": 286.747,
+        "status": "published",
+        "url": "https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/1463131e1d0b4ec0ac7b08066250fded/2019111317450170148.pdf"
+      },
+      "2018": {
+        "value": 530.61,
+        "status": "published",
+        "url": "https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/eb9aa2f3661044a1976d20f8e41fba1b/2019111315220962373.pdf"
+      },
+      "2019": {
+        "value": 719.998,
+        "status": "published",
+        "url": "https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/6768c19cde4f4cc2b294a1b935322fce/2020031714061362010.pdf"
+      },
+      "2020": {
+        "value": 827.297,
+        "status": "published",
+        "url": "https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/c7dbe7905aaa43938fe822c00d2955a2/2021032414491874847.pdf"
+      },
+      "2021": {
+        "value": 1028.322,
+        "status": "published",
+        "url": "https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/7b9eb4ec383649579dca889786ac9fe7/2022040208524555827.pdf"
+      },
+      "2022": {
+        "value": 1024.181,
+        "status": "published",
+        "url": "https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/b047593663be445889c11db0864d60fb/2023032018190253922.pdf"
+      },
+      "2023": {
+        "value": 1230,
+        "status": "published",
+        "url": "https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/e65053157ab14b9abf06bc9b18badb3a/2024032815235914509.pdf"
+      },
+      "2024": {
+        "value": 1340,
+        "status": "published",
+        "url": "https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/5589365/2025021417373037368.pdf"
+      }
+    }
+  },
+  "cards": {
+    "source": "Nilson Report, purchase transactions on the six global card networks",
+    "years": {
+      "2015": {
+        "value": 226.96,
+        "status": "derived",
+        "note": "2016 less the reported 30.21B increase",
+        "url": "https://nilsonreport.com/articles/global-cards-2016/"
+      },
+      "2016": {
+        "value": 257.17,
+        "status": "published",
+        "url": "https://nilsonreport.com/articles/global-cards-2016/"
+      },
+      "2017": {
+        "value": 295.65,
+        "status": "published",
+        "url": "https://nilsonreport.com/articles/global-cards-2017/"
+      },
+      "2018": {
+        "value": 368.92,
+        "status": "published",
+        "url": "https://nilsonreport.com/articles/global-cards-2018/"
+      },
+      "2019": {
+        "value": 441.2,
+        "status": "derived",
+        "note": "2020 divided by its reported 6.0% growth",
+        "url": "https://nilsonreport.com/articles/global-network-card-results-in-2020/"
+      },
+      "2020": {
+        "value": 467.65,
+        "status": "published",
+        "url": "https://nilsonreport.com/articles/global-network-card-results-in-2020/"
+      },
+      "2021": {
+        "value": 581.3,
+        "status": "derived",
+        "note": "2022 divided by its reported 7.5% growth",
+        "url": "https://nilsonreport.com/articles/global-network-card-results-worldwide-2022/"
+      },
+      "2022": {
+        "value": 624.86,
+        "status": "published",
+        "url": "https://nilsonreport.com/articles/global-network-card-results-worldwide-2022/"
+      },
+      "2023": {
+        "value": 687.5,
+        "status": "derived",
+        "note": "2024 divided by its reported 12.4% growth",
+        "url": "https://nilsonreport.com/articles/global-network-card-results-worldwide-2024/"
+      },
+      "2024": {
+        "value": 772.73,
+        "status": "published",
+        "url": "https://nilsonreport.com/articles/global-network-card-results-worldwide-2024/"
+      }
+    }
+  },
+  "real_time_payments": {
+    "source": "ACI Worldwide, Prime Time for Real-Time reports",
+    "years": {
+      "2015": {
+        "value": 16,
+        "status": "estimate",
+        "note": "v1 back-extrapolation"
+      },
+      "2016": {
+        "value": 21,
+        "status": "estimate",
+        "note": "v1 interpolation"
+      },
+      "2017": {
+        "value": 28,
+        "status": "estimate",
+        "note": "Interpolated between 2016 and 2019"
+      },
+      "2018": {
+        "value": 37.5,
+        "status": "estimate",
+        "note": "Interpolated between 2016 and 2019"
+      },
+      "2019": {
+        "value": 50.0,
+        "status": "published",
+        "url": "https://www.businesswire.com/news/home/20210329005045/en"
+      },
+      "2020": {
+        "value": 70.3,
+        "status": "published",
+        "url": "https://www.businesswire.com/news/home/20210329005045/en"
+      },
+      "2021": {
+        "value": 119.5,
+        "status": "derived",
+        "note": "2022 divided by its reported 63.2% growth",
+        "url": "https://investor.aciworldwide.com/node/24241/pdf"
+      },
+      "2022": {
+        "value": 195.0,
+        "status": "published",
+        "url": "https://investor.aciworldwide.com/node/24241/pdf"
+      },
+      "2023": {
+        "value": 266.2,
+        "status": "published",
+        "url": "https://www.businesswire.com/news/home/20240429624485/en"
+      },
+      "2024": {
+        "value": 378,
+        "status": "estimate",
+        "note": "2023 times 1.42. ACI has not published this number."
+      }
+    }
+  },
+  "batch_transfers": {
+    "source": "2024 value from the bank-transfers capsule, carried back at US ACH growth (over 24B in 2015 to 33.6B in 2024)",
+    "status": "estimate",
+    "value_2024": 106,
+    "ach_2015": 24.0,
+    "ach_2024": 33.6,
+    "url": "https://www.nacha.org/sites/default/files/2025-01/FY24-ACH-Network-Infographic.pdf"
+  },
+  "unionpay_share_of_cards_pct": {
+    "source": "Nilson Report via press coverage; years between are interpolated",
+    "years": {
+      "2014": {
+        "value": 10.1,
+        "status": "published",
+        "note": "5.45% credit + 4.65% debit",
+        "url": "https://www.businesswire.com/news/home/20150406005740/en/3463236/Nilson-Report-UnionPay-Debit-Cards-Popular-Global"
+      },
+      "2016": {
+        "value": 14.9,
+        "status": "published",
+        "note": "7.59% credit + 7.32% debit",
+        "url": "https://www.scoop.co.nz/stories/BU1705/S00653/spending-topped-20-trillion-on-credit-card-worldwide.htm"
+      },
+      "2022": {
+        "value": 34,
+        "status": "published",
+        "url": "https://www.globenewswire.com/news-release/2023/05/24/2675643/0/en/Payment-Card-Volume-Topped-40-Trillion-Worldwide-in-2022.html"
+      },
+      "2024": {
+        "value": 32,
+        "status": "estimate",
+        "note": "247B of 772.73B, consumer-cards capsule"
+      }
+    }
+  },
+  "other_wallets": {
+    "source": "No source. Follows v1's world wallet total, used only for its shape.",
+    "status": "estimate",
+    "years": {
+      "2015": {
+        "value": 38.0
+      },
+      "2016": {
+        "value": 54.0
+      },
+      "2017": {
+        "value": 79.0
+      },
+      "2018": {
+        "value": 117.0
+      },
+      "2019": {
+        "value": 180.0
+      },
+      "2020": {
+        "value": 220.0
+      },
+      "2021": {
+        "value": 310.0
+      },
+      "2022": {
+        "value": 410.0
+      },
+      "2023": {
+        "value": 490.0
+      },
+      "2024": {
+        "value": 620.0
+      }
+    }
+  }
+}

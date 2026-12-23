@@ -49,12 +49,5 @@ jobs:
 
       - name: Commit archived version
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add versions/
-          if git diff --cached --quiet; then
-            echo "No changes to commit"
-          else
-            git commit -m "[Chore] Archive dashboard v${{ steps.meta.outputs.run_num }} (${{ steps.meta.outputs.sha_short }})"
-            git push
-          fi
+          tools/ci_commit_push.sh "[Chore] Archive dashboard v${{ steps.meta.outputs.run_num }} (${{ steps.meta.outputs.sha_short }})"

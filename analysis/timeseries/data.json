@@ -1,5 +1,6 @@
 {
   "metadata": {
+    "status": "v1 history. digital-wallets, consumer-cards, bank-transfers and global_totals are superseded by growth_net.json; 2025 values are mostly projections.",
     "title": "Universe of Finance — Annual TPS Time-Series 2015-2025",
     "description": "Machine-readable time-series for all 24 categories covering annual average TPS and annual transaction counts from 2015 to 2025 (current/estimated).",
     "generated": "2026-03-28",

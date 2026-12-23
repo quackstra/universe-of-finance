@@ -5,9 +5,63 @@ grand_parent: Explore
 nav_order: 2
 ---
 
-# Universe of Finance — Time-Series 2015-2025
+# Universe of Finance — Growth 2015–2024
 
-> **Correction, 2026-12-22 (v1 history).** The China wallet history here is far too low: PBOC reported 720B wallet payments in 2019, against 180B for the whole world on this page. Do not quote the growth rate until it is rebuilt. See [the audit](../BIG_NUMBER_AUDIT.md).
+De-duplicated global financial throughput grew **about 5.6×** in nine years, from ~17,700 to
+~98,500 transactions per second. That is about 21% a year.
+
+| Year | Total TPS | China wallets | Everything else |
+|---|---:|---:|---:|
+| 2015 | 17,730 | 2,155 | 15,574 |
+| 2016 | 21,307 | 4,590 | 16,716 |
+| 2017 | 27,058 | 8,246 | 18,812 |
+| 2018 | 37,559 | 15,583 | 21,976 |
+| 2019 | 46,601 | 21,123 | 25,479 |
+| 2020 | 52,339 | 24,187 | 28,152 |
+| 2021 | 66,827 | 29,771 | 37,056 |
+| 2022 | 70,354 | 29,112 | 41,242 |
+| 2023 | 83,795 | 35,410 | 48,385 |
+| 2024 | 98,511 | 38,575 | 59,936 |
+
+China's wallets supply 45% of the increase. Everything else grew 3.85×.
+
+## How it is built
+
+The 2024 point is the Big Number. Earlier years use the same de-duplication rules.
+
+| Input | Source | Coverage |
+|---|---|---|
+| China wallets | [PBOC annual reports](https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/5589365/2025021417373037368.pdf), one per year | Published for all ten years |
+| Cards | [Nilson Report](https://nilsonreport.com/articles/global-network-card-results-worldwide-2024/) | Published for six years, derived from published growth rates for four |
+| Real-time payments | [ACI Worldwide](https://www.businesswire.com/news/home/20240429624485/en) | Published for 2019, 2020, 2022 and 2023, derived for 2021, our estimates for 2015–2018 and 2024 |
+| Batch transfers | 2024 total carried back at [US ACH](https://www.nacha.org/sites/default/files/2025-01/FY24-ACH-Network-Infographic.pdf) growth | Estimate |
+| Everything else | 2024 net value, following each category's v1 history | Mixed quality |
+
+Every figure, link and status is in [`growth_inputs.json`](growth_inputs.json). Results by category
+are in [`growth_net.json`](growth_net.json). Run `python3 tools/growth_series.py` to rebuild them.
+
+## What could move it
+
+- **"Other wallets" has no source.** It is a plug in 2024 and a guess before that. If it never
+  grew, the multiple would be 4.6× instead of 5.6×. This is the largest unknown we tested.
+- **Wallet and card overlap.** Assuming none or all of UnionPay's payments start in a wallet gives
+  5.6× or 5.5×.
+- **PBOC changed its definition in 2023.** Transfers are now uniformly included and counts are
+  de-duplicated between institutions. PBOC puts 2023 growth at 17.0% on a comparable basis,
+  against 20.1% from the raw figures. We use the raw figures.
+- **Derivatives count contracts, not trades**, as in the Big Number.
+
+2025 is left out because most categories have only projections for it. The two big published counts
+moved down: China wallets to [1.33 trillion](https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/2026021217345429754/2026021217343023236.pdf)
+and derivatives to [119.3B contracts](https://www.fia.org/marketvoice/articles/global-etd-trading-fell-2025-india-crackdown-hits-options-volume).
+Card payments [rose 7.1%](https://nilsonreport.com/articles/global-network-card-results-worldwide-2025/).
+
+---
+
+# v1 history: category tables
+
+> **Superseded, 2026-12-22 (v1 history).** Do not quote the totals, wallet, card or bank transfer
+> figures below. The 2025 column is mostly projections. See [the audit](../BIG_NUMBER_AUDIT.md).
 
 > Annual average TPS and transaction counts for all 24 categories, compiled from
 > per-category capsule data with gap-filling via interpolation and back-extrapolation.

@@ -48,46 +48,74 @@
   },
   "historic": [
     {
+      "year": 2015,
+      "annual_volume": 82145000000,
+      "avg_tps": 2605,
+      "source": "China only: PBOC, non-bank payment institutions",
+      "confidence": "high"
+    },
+    {
+      "year": 2016,
+      "annual_volume": 163902000000,
+      "avg_tps": 5197,
+      "source": "China only: PBOC, non-bank payment institutions",
+      "confidence": "high"
+    },
+    {
+      "year": 2017,
+      "annual_volume": 286747000000,
+      "avg_tps": 9093,
+      "source": "China only: PBOC, non-bank payment institutions",
+      "confidence": "high"
+    },
+    {
+      "year": 2018,
+      "annual_volume": 530610000000,
+      "avg_tps": 16826,
+      "source": "China only: PBOC, non-bank payment institutions",
+      "confidence": "high"
+    },
+    {
       "year": 2019,
-      "annual_volume": 180000000000,
-      "avg_tps": 5710,
-      "source": "Aggregated estimates",
-      "confidence": "medium"
+      "annual_volume": 719998000000,
+      "avg_tps": 22831,
+      "source": "China only: PBOC, non-bank payment institutions",
+      "confidence": "high"
     },
     {
       "year": 2020,
-      "annual_volume": 220000000000,
-      "avg_tps": 6980,
-      "source": "Aggregated estimates",
-      "confidence": "medium"
+      "annual_volume": 827297000000,
+      "avg_tps": 26233,
+      "source": "China only: PBOC, non-bank payment institutions",
+      "confidence": "high"
     },
     {
       "year": 2021,
-      "annual_volume": 310000000000,
-      "avg_tps": 9830,
-      "source": "Aggregated estimates",
-      "confidence": "medium"
+      "annual_volume": 1028322000000,
+      "avg_tps": 32608,
+      "source": "China only: PBOC, non-bank payment institutions",
+      "confidence": "high"
     },
     {
       "year": 2022,
-      "annual_volume": 410000000000,
-      "avg_tps": 13000,
-      "source": "Aggregated estimates",
-      "confidence": "medium"
+      "annual_volume": 1024181000000,
+      "avg_tps": 32477,
+      "source": "China only: PBOC, non-bank payment institutions",
+      "confidence": "high"
     },
     {
       "year": 2023,
-      "annual_volume": 490000000000,
-      "avg_tps": 15540,
-      "source": "Aggregated estimates",
-      "confidence": "medium"
+      "annual_volume": 1230000000000,
+      "avg_tps": 39003,
+      "source": "China only: PBOC, non-bank payment institutions",
+      "confidence": "high"
     },
     {
       "year": 2024,
-      "annual_volume": 620000000000,
-      "avg_tps": 19660,
-      "source": "Worldpay GPR + platform data",
-      "confidence": "medium"
+      "annual_volume": 1340000000000,
+      "avg_tps": 42491,
+      "source": "China only: PBOC, non-bank payment institutions",
+      "confidence": "high"
     }
   ],
   "projections": {

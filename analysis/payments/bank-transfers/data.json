@@ -18,7 +18,7 @@
     },
     "annual_volume": {
       "value": 484000000000,
-      "source": "",
+      "source": "378B real-time (our estimate: ACI 2023 count of 266.2B x 1.42; not published by ACI) + 106B batch ACH + 0.4B RTGS",
       "url": "https://investor.aciworldwide.com/news-releases/news-release-details/global-real-time-payments-growth-sustainable-new-use-cases-push",
       "confidence": "medium",
       "unit": "transactions"
@@ -38,53 +38,74 @@
   },
   "historic": [
     {
+      "year": 2015,
+      "annual_volume": 16000000000,
+      "avg_tps": 507,
+      "source": "Real-time payments only: ACI Worldwide (v1 back-extrapolation)",
+      "confidence": "low"
+    },
+    {
+      "year": 2016,
+      "annual_volume": 21000000000,
+      "avg_tps": 666,
+      "source": "Real-time payments only: ACI Worldwide (v1 interpolation)",
+      "confidence": "low"
+    },
+    {
+      "year": 2017,
+      "annual_volume": 28000000000,
+      "avg_tps": 888,
+      "source": "Real-time payments only: ACI Worldwide (Interpolated between 2016 and 2019)",
+      "confidence": "low"
+    },
+    {
       "year": 2018,
-      "annual_volume": 50000000000,
-      "avg_tps": 1585,
-      "source": "ACI Worldwide Global RTP",
-      "confidence": "medium"
+      "annual_volume": 37500000000,
+      "avg_tps": 1189,
+      "source": "Real-time payments only: ACI Worldwide (Interpolated between 2016 and 2019)",
+      "confidence": "low"
     },
     {
       "year": 2019,
-      "annual_volume": 75000000000,
-      "avg_tps": 2378,
-      "source": "ACI Worldwide Global RTP",
-      "confidence": "medium"
+      "annual_volume": 50000000000,
+      "avg_tps": 1585,
+      "source": "Real-time payments only: ACI Worldwide",
+      "confidence": "high"
     },
     {
       "year": 2020,
-      "annual_volume": 105000000000,
-      "avg_tps": 3330,
-      "source": "ACI Worldwide Global RTP",
-      "confidence": "medium"
+      "annual_volume": 70300000000,
+      "avg_tps": 2229,
+      "source": "Real-time payments only: ACI Worldwide",
+      "confidence": "high"
     },
     {
       "year": 2021,
-      "annual_volume": 145000000000,
-      "avg_tps": 4598,
-      "source": "ACI Worldwide Global RTP",
+      "annual_volume": 119500000000,
+      "avg_tps": 3789,
+      "source": "Real-time payments only: ACI Worldwide (2022 divided by its reported 63.2% growth)",
       "confidence": "medium"
     },
     {
       "year": 2022,
-      "annual_volume": 188000000000,
-      "avg_tps": 5961,
-      "source": "ACI Worldwide Global RTP",
-      "confidence": "medium"
+      "annual_volume": 195000000000,
+      "avg_tps": 6183,
+      "source": "Real-time payments only: ACI Worldwide",
+      "confidence": "high"
     },
     {
       "year": 2023,
       "annual_volume": 266200000000,
       "avg_tps": 8441,
-      "source": "ACI Worldwide Global RTP",
-      "confidence": "medium"
+      "source": "Real-time payments only: ACI Worldwide",
+      "confidence": "high"
     },
     {
       "year": 2024,
       "annual_volume": 378000000000,
       "avg_tps": 11986,
-      "source": "ACI Worldwide Global RTP",
-      "confidence": "medium"
+      "source": "Real-time payments only: ACI Worldwide (2023 times 1.42. ACI has not published this number.)",
+      "confidence": "low"
     }
   ],
   "projections": {

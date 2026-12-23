@@ -13,9 +13,10 @@ capsules. No new counted categories; Sovereign Wealth added as a value-not-count
 ### Tier 0: Finish the v2 restatement (added 2026-12-22)
 
 0. The Big Number is now ~98,500 (v1 was 73,750). See `analysis/BIG_NUMBER_AUDIT.md`. This closes
-   Tier 1 item 1 below. Still on v1, in order: the 2015–2025 growth series (PBOC annual reports
-   have the China history), country shares, peak load, scenarios, MEST cost papers. The largest
-   open unknown is how much China wallet volume is funded by UnionPay cards.
+   Tier 1 item 1 below. The growth series is rebuilt for 2015–2024 (`tools/growth_series.py`). Still on v1, in order:
+   country shares, peak load, scenarios, MEST cost papers. Inputs to source next: a published 2024
+   real-time payments count (378B is our estimate), the 133B "other wallets" plug, and how much
+   China wallet volume is funded by UnionPay cards.
 
 ### Tier 1: Resolve the Big Number reconciliation (carried from Run 13)
 

@@ -22,3 +22,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 tools/number_gates.py
+      - run: python3 tools/growth_series.py --check

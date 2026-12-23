@@ -26,7 +26,7 @@ Analyses that span all 29 categories, examining the global financial system as a
 
 ## Time-Series
 
-- [TPS Time-Series](../analysis/timeseries/TIMESERIES.html) — 2015--2025 annual TPS for all 29 categories. Global gross TPS grew 6.7x in a decade.
+- [TPS Time-Series](../analysis/timeseries/TIMESERIES.html) — De-duplicated global TPS grew about 5.6x from 2015 to 2024.
 - [MEST Time-Series](../analysis/timeseries/MEST_TIMESERIES.html) — Historical MEST progression, tracking how the state-change burden evolves alongside transaction growth.
 
 ## MEST
