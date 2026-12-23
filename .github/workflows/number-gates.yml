@@ -23,3 +23,5 @@ jobs:
           python-version: "3.12"
       - run: python3 tools/number_gates.py
       - run: python3 tools/growth_series.py --check
+      - run: python3 tools/opacity_rates.py --check
+      - run: python3 tools/opacity_risk.py --check

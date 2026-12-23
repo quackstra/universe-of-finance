@@ -58,6 +58,7 @@ See [`analysis/TTR.md`](analysis/TTR.md) for the full framework and [`analysis/T
 | Confidence scores | 34–91 (median 62) |
 | Time-series | 2015–2024 total (v2), 2015–2025 by category (v1) |
 | Growth rate | **~5.6×** from 2015 to 2024, about 21% a year, de-duplicated ([how](analysis/timeseries/TIMESERIES.md)) |
+| Opacity Risk Index | v0.1, 142 countries: who is most exposed to unrecorded activity ([method](opacity-risk.md)) |
 | Data points | 29 capsules × ~12 data fields each |
 
 ## TPS Leaderboard

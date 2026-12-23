@@ -35,6 +35,7 @@ Browse by sector — each page links to individual category reports, methodologi
 Analyses that span all sectors and categories. See the [full cross-cutting index](explore/cross-cutting.html) for descriptions.
 
 - [Overlap Matrix](analysis/OVERLAP_MATRIX.html) — How we de-duplicate the Big Number
+- [Opacity Risk Index](opacity-risk/) — Who is most exposed to what can't be seen (v0.1)
 - [Confidence Scorecard](analysis/CONFIDENCE_SCORECARD.html) — 0--100 scores for all 29 categories
 - [Peak TPS](analysis/PEAK_TPS.html) — When does global infrastructure max out?
 - [Scenarios](analysis/SCENARIOS.html) — Recession, pandemic, and crypto winter stress tests

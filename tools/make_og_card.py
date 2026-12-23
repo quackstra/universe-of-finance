@@ -31,8 +31,8 @@ def font(name, size):
 def headline_pct() -> int:
     d = json.loads(OPACITY.read_text())
     cats = d["categories"]
-    tot = sum(c["tps"] for c in cats)
-    op60 = sum(c["tps"] for c in cats if c["opacity"] >= 60)
+    tot = sum(c["net_tps"] for c in cats)
+    op60 = sum(c["net_tps"] for c in cats if c["opacity"] >= 60)
     return round(100 * op60 / tot)
 
 
