@@ -18,7 +18,7 @@
   
   
   <article class="article">
-<div class="toc"><div class="toc-title">On this page</div><ul><li><a href="#what-changed">What changed</a></li><li><a href="#the-four-errors">The four errors</a></li><li><a href="#what-we-still-dont-know">What we still don't know</a></li><li><a href="#what-has-not-been-restated">What has not been restated</a></li><li><a href="#why-nobody-noticed">Why nobody noticed</a></li></ul></div><p>For nine months this project said the world runs on <strong>73,750 financial transactions per second</strong>.
+<div class="toc"><div class="toc-title">On this page</div><ul><li><a href="#what-changed">What changed</a></li><li><a href="#the-four-errors">The four errors</a></li><li><a href="#what-we-still-dont-know">What we still don't know</a></li><li><a href="#what-has-not-been-restated">What has not been restated</a></li><li><a href="#the-growth-series-rebuilt">The growth series, rebuilt</a></li><li><a href="#why-nobody-noticed">Why nobody noticed</a></li></ul></div><p>For nine months this project said the world runs on <strong>73,750 financial transactions per second</strong>.
 On 22 December 2026 we checked that figure against its own inputs. It was wrong in four ways.
 The corrected figure is <strong>~98,500</strong>, with a 90% range of 83,000 to 101,000.</p>
 <h2 id="what-changed">What changed</h2>
@@ -115,16 +115,24 @@ capsule's workings caught it.</p>
 The range draws each category independently. If the errors all pointed the same way, the total
 could be anywhere from 67,000 to 113,000.</p>
 <h2 id="what-has-not-been-restated">What has not been restated</h2>
-<p>Country shares, peak load, scenarios, the 2015–2025 growth series, the <a class="xref" href="/universe-of-finance/reports/MEST.html">MEST</a> cost papers and the
-DLT comparison still use v1. Each page now says so. The growth series matters most: PBOC's
-<a href="https://www.pbc.gov.cn/en/3688241/3688663/3688681/3861364/2025080817511210684/index.html">2019 report</a>
-already showed 720B wallet payments, against 180B for the whole world in our history. The
-"6.7× in a decade" claim should not be quoted until that is rebuilt.</p>
+<p>Country shares, peak load, scenarios, the <a class="xref" href="/universe-of-finance/reports/MEST.html">MEST</a> cost papers and the DLT comparison still use v1.
+Each page now says so.</p>
 <p>MEST was updated by arithmetic only, from 545,000 to 664,000 per second. Its multipliers are
 hand-counted and have not been checked against real transactions.</p>
 <p>The base year stays 2024. It dates quickly: FIA reports that
 <a href="https://www.fia.org/marketvoice/articles/global-etd-trading-fell-2025-india-crackdown-hits-options-volume">2025 derivatives volume fell 42%</a>
 to 119.3B contracts.</p>
+<h2 id="the-growth-series-rebuilt">The growth series, rebuilt</h2>
+<p>v1 said gross throughput grew 6.7× from 2015 to 2025. Rebuilt from published yearly counts, the
+de-duplicated total grew <strong>about 5.6× from 2015 to 2024</strong>, from ~17,700 to ~98,500 TPS. That is
+about 21% a year. China's wallets supply 45% of the increase. Without them, growth is 3.85×.</p>
+<p>The rebuild found two more v1 errors. Card payments for 2021 were given as 467B, which is
+Nilson's figure for 2020. Real-time payments for 2019 to 2022 were labelled "ACI Worldwide" but
+did not match ACI's published counts: 105B against 70.3B in 2020, for example.</p>
+<p>It also found a weak input inside the headline. The 378B real-time payments for 2024 is <strong>our own
+estimate</strong>: ACI's 266.2B for 2023, times 1.42. ACI did not publish it. We have relabelled it and
+left the headline unchanged until a published 2024 count is found.</p>
+<p>See <a href="/universe-of-finance/reports/timeseries/TIMESERIES.html">the series</a> for the method and its limits.</p>
 <h2 id="why-nobody-noticed">Why nobody noticed</h2>
 <p>The validation step checked that a source field was filled in. It never checked that the source
 said what we claimed, that the units matched, or that the rates shared a clock. Fourteen research
@@ -144,6 +152,7 @@ themselves: that took opening the source.</p>
 <pre><code class="language-bash">python3 tools/big_number.py                 # the total
 python3 tools/big_number.py --error-budget  # what drives the uncertainty
 python3 tools/number_gates.py               # the gates
+python3 tools/growth_series.py              # the yearly series
 </code></pre>
   </article>
   <div class="related"><h3>Related in this repository</h3><div class="links"><a href="/universe-of-finance/">← Dashboard</a></div></div>

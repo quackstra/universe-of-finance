@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TPS Time Series — Universe of Finance</title>
-<meta name="description" content="Correction, 2026-12-22 (v1 history). The China wallet history here is far too low: PBOC reported 720B wallet payments in 2019, against 180B for the whole world on this page. Do no">
+<meta name="description" content="De-duplicated global financial throughput grew about 5.6× in nine years, from ~17,700 to ~98,500 transactions per second. That is about 21% a year. Year Total TPS China wallets Eve">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/universe-of-finance/assets/report.css">
@@ -18,8 +18,141 @@
   
   
   <article class="article">
-<div class="toc"><div class="toc-title">On this page</div><ul><li><a href="#summary-table-all-24-categories">Summary Table: All 24 Categories</a></li><li><a href="#growth-leaderboard-fastest-growing-categories-cagr-2020-2025">Growth Leaderboard: Fastest-Growing Categories (CAGR 2020-2025)</a></li><li><a href="#decline-watch-shrinking-or-stagnant-categories">Decline Watch: Shrinking or Stagnant Categories</a></li><li><a href="#regime-changes-non-linear-growth-patterns">Regime Changes: Non-Linear Growth Patterns</a></li><li><a href="#the-big-number-estimated-global-financial-tps-over-time">The Big Number: Estimated Global Financial TPS Over Time</a></li><li><a href="#concentration-analysis">Concentration Analysis</a></li><li><a href="#data-quality-notes">Data Quality Notes</a></li></ul></div><blockquote>
-<p><strong>Correction, 2026-12-22 (v1 history).</strong> The <a class="xref" href="/universe-of-finance/reports/deep-dives/china/REPORT.html">China</a> wallet history here is far too low: PBOC reported 720B wallet payments in 2019, against 180B for the whole world on this page. Do not quote the growth rate until it is rebuilt. See <a href="/universe-of-finance/reports/BIG_NUMBER_AUDIT.html">the audit</a>.</p>
+<div class="toc"><div class="toc-title">On this page</div><ul><li><a href="#how-it-is-built">How it is built</a></li><li><a href="#what-could-move-it">What could move it</a></li><li><a href="#summary-table-all-24-categories">Summary Table: All 24 Categories</a></li><li><a href="#growth-leaderboard-fastest-growing-categories-cagr-2020-2025">Growth Leaderboard: Fastest-Growing Categories (CAGR 2020-2025)</a></li><li><a href="#decline-watch-shrinking-or-stagnant-categories">Decline Watch: Shrinking or Stagnant Categories</a></li><li><a href="#regime-changes-non-linear-growth-patterns">Regime Changes: Non-Linear Growth Patterns</a></li><li><a href="#the-big-number-estimated-global-financial-tps-over-time">The Big Number: Estimated Global Financial TPS Over Time</a></li><li><a href="#concentration-analysis">Concentration Analysis</a></li><li><a href="#data-quality-notes">Data Quality Notes</a></li></ul></div><p>De-duplicated global financial throughput grew <strong>about 5.6×</strong> in nine years, from ~17,700 to
+~98,500 transactions per second. That is about 21% a year.</p>
+<table>
+<thead>
+<tr>
+<th>Year</th>
+<th style="text-align: right;">Total TPS</th>
+<th style="text-align: right;">China wallets</th>
+<th style="text-align: right;">Everything else</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2015</td>
+<td style="text-align: right;">17,730</td>
+<td style="text-align: right;">2,155</td>
+<td style="text-align: right;">15,574</td>
+</tr>
+<tr>
+<td>2016</td>
+<td style="text-align: right;">21,307</td>
+<td style="text-align: right;">4,590</td>
+<td style="text-align: right;">16,716</td>
+</tr>
+<tr>
+<td>2017</td>
+<td style="text-align: right;">27,058</td>
+<td style="text-align: right;">8,246</td>
+<td style="text-align: right;">18,812</td>
+</tr>
+<tr>
+<td>2018</td>
+<td style="text-align: right;">37,559</td>
+<td style="text-align: right;">15,583</td>
+<td style="text-align: right;">21,976</td>
+</tr>
+<tr>
+<td>2019</td>
+<td style="text-align: right;">46,601</td>
+<td style="text-align: right;">21,123</td>
+<td style="text-align: right;">25,479</td>
+</tr>
+<tr>
+<td>2020</td>
+<td style="text-align: right;">52,339</td>
+<td style="text-align: right;">24,187</td>
+<td style="text-align: right;">28,152</td>
+</tr>
+<tr>
+<td>2021</td>
+<td style="text-align: right;">66,827</td>
+<td style="text-align: right;">29,771</td>
+<td style="text-align: right;">37,056</td>
+</tr>
+<tr>
+<td>2022</td>
+<td style="text-align: right;">70,354</td>
+<td style="text-align: right;">29,112</td>
+<td style="text-align: right;">41,242</td>
+</tr>
+<tr>
+<td>2023</td>
+<td style="text-align: right;">83,795</td>
+<td style="text-align: right;">35,410</td>
+<td style="text-align: right;">48,385</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">98,511</td>
+<td style="text-align: right;">38,575</td>
+<td style="text-align: right;">59,936</td>
+</tr>
+</tbody>
+</table>
+<p><a class="xref" href="/universe-of-finance/reports/deep-dives/china/REPORT.html">China</a>'s wallets supply 45% of the increase. Everything else grew 3.85×.</p>
+<h2 id="how-it-is-built">How it is built</h2>
+<p>The 2024 point is the Big Number. Earlier years use the same de-duplication rules.</p>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Source</th>
+<th>Coverage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>China wallets</td>
+<td><a href="https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/5589365/2025021417373037368.pdf">PBOC annual reports</a>, one per year</td>
+<td>Published for all ten years</td>
+</tr>
+<tr>
+<td>Cards</td>
+<td><a href="https://nilsonreport.com/articles/global-network-card-results-worldwide-2024/">Nilson Report</a></td>
+<td>Published for six years, derived from published growth rates for four</td>
+</tr>
+<tr>
+<td>Real-time payments</td>
+<td><a href="https://www.businesswire.com/news/home/20240429624485/en">ACI Worldwide</a></td>
+<td>Published for 2019, 2020, 2022 and 2023, derived for 2021, our estimates for 2015–2018 and 2024</td>
+</tr>
+<tr>
+<td>Batch transfers</td>
+<td>2024 total carried back at <a href="https://www.nacha.org/sites/default/files/2025-01/FY24-ACH-Network-Infographic.pdf">US ACH</a> growth</td>
+<td>Estimate</td>
+</tr>
+<tr>
+<td>Everything else</td>
+<td>2024 net value, following each category's v1 history</td>
+<td>Mixed quality</td>
+</tr>
+</tbody>
+</table>
+<p>Every figure, link and status is in <a href="growth_inputs.json"><code>growth_inputs.json</code></a>. Results by category
+are in <a href="growth_net.json"><code>growth_net.json</code></a>. Run <code>python3 tools/growth_series.py</code> to rebuild them.</p>
+<h2 id="what-could-move-it">What could move it</h2>
+<ul>
+<li><strong>"Other wallets" has no source.</strong> It is a plug in 2024 and a guess before that. If it never
+  grew, the multiple would be 4.6× instead of 5.6×. This is the largest unknown we tested.</li>
+<li><strong>Wallet and card overlap.</strong> Assuming none or all of UnionPay's payments start in a wallet gives
+  5.6× or 5.5×.</li>
+<li><strong>PBOC changed its definition in 2023.</strong> Transfers are now uniformly included and counts are
+  de-duplicated between institutions. PBOC puts 2023 growth at 17.0% on a comparable basis,
+  against 20.1% from the raw figures. We use the raw figures.</li>
+<li><strong>Derivatives count contracts, not trades</strong>, as in the Big Number.</li>
+</ul>
+<p>2025 is left out because most categories have only projections for it. The two big published counts
+moved down: China wallets to <a href="https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/2026021217345429754/2026021217343023236.pdf">1.33 trillion</a>
+and derivatives to <a href="https://www.fia.org/marketvoice/articles/global-etd-trading-fell-2025-india-crackdown-hits-options-volume">119.3B contracts</a>.
+Card payments <a href="https://nilsonreport.com/articles/global-network-card-results-worldwide-2025/">rose 7.1%</a>.</p>
+<hr/>
+<h1 id="v1-history-category-tables">v1 history: category tables</h1>
+<blockquote>
+<p><strong>Superseded, 2026-12-22 (v1 history).</strong> Do not quote the totals, wallet, card or bank transfer
+figures below. The 2025 column is mostly projections. See <a href="/universe-of-finance/reports/BIG_NUMBER_AUDIT.html">the audit</a>.</p>
 <p>Annual average TPS and transaction counts for all 24 categories, compiled from
 per-category capsule data with gap-filling via interpolation and back-extrapolation.</p>
 </blockquote>
