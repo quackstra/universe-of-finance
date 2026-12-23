@@ -7,6 +7,8 @@ nav_order: 6
 
 # The Cost of MEST by Sector — and the Blockchain Disruption Threshold
 
+> **Correction, 2026-12-22 (v1 history).** This page was built on the v1 Big Number (73,750 TPS) and has not been restated. The current figure is ~98,500 TPS. See [the audit](BIG_NUMBER_AUDIT.md).
+
 > Not all MESTs cost the same. A gaming microtransaction's state change is an
 > internal database write costing a hundredth of a cent; a securities settlement's
 > is an irrevocable, custody-bearing, regulator-reported transfer costing dollars.

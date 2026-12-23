@@ -29,7 +29,8 @@
       "source": "Revised ATV model: mobile $5.00, PC $8.00, console $12.00. Revenue: mobile $82B, PC $8B, console $15B = $105B / weighted ATV. New all-app IAP average of $1.08 pushed mobile ATV down. Roblox ($6.6B bookings, 1.8M daily payers) and Steam ($4.4B DLC+microtx) provide platform anchors. See workings/confidence-uplift-run7.md.",
       "url": "",
       "confidence": "low",
-      "note": "Range: 14-24B. Central 17B. Revised up from 15B after mobile ATV correction from $7.60 to $5.00 increased mobile transaction count."
+      "note": "Range: 14-24B. Central 17B. Revised up from 15B after mobile ATV correction from $7.60 to $5.00 increased mobile transaction count.",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": 114000000000,

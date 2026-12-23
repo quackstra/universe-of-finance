@@ -4,6 +4,8 @@ title: "Scenarios"
 
 # Macro Scenario Stress Tests — How the Big Number Shifts
 
+> **Correction, 2026-12-22 (v1 history).** This page was built on the v1 Big Number (73,750 TPS) and has not been restated. The current figure is ~98,500 TPS. See [the audit](BIG_NUMBER_AUDIT.md).
+
 > Modelling the ~70,700 TPS Big Number under three macro stress scenarios.
 
 **Author**: Market Research Analyst + Emerging Tech Forecaster (Run 5)

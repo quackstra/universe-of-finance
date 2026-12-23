@@ -29,7 +29,8 @@
       "source": "ILO 2026: 3.6B employed, 2.1B informal (58%). Nacha 2025: 7.31B commercial direct deposits (US). ADP (26M workers/500K employers) + Paychex (1/11 US private sector) cross-check yields US midpoint ~4.0B. UK ONS: 30.3M payrolled employees. See workings/confidence-uplift-run9.md.",
       "url": "",
       "confidence": "low",
-      "note": "Range: 25-37B. Central 31B. Four US methods (BLS frequency, Nacha share, provider extrapolation, direct deposit rate) converge on 3.3-5.1B. US revised to 4.0B midpoint (from 4.68B)."
+      "note": "Range: 25-37B. Central 31B. Four US methods (BLS frequency, Nacha share, provider extrapolation, direct deposit rate) converge on 3.3-5.1B. US revised to 4.0B midpoint (from 4.68B).",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": 32000000000000,

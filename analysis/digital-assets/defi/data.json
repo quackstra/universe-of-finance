@@ -32,7 +32,8 @@
       "value": null,
       "source": "",
       "url": "",
-      "confidence": "low"
+      "confidence": "low",
+      "unit": "transactions"
     }
   },
   "historic": [

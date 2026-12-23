@@ -6,6 +6,7 @@ Reads all 29 normalized data.json files and computes de-duplicated global financ
 
 import argparse
 import json
+import random
 import sys
 from pathlib import Path
 
@@ -23,9 +24,11 @@ DEDUCTIONS = {
         "deductions": [
             {"amount": 172_000_000_000, "reason": "UPI counted in bank-transfers"},
             {"amount": 40_000_000_000, "reason": "Card-rail overlay (Apple Pay etc.)"},
+            {"amount": 123_500_000_000, "reason": "China wallet payments funded by UnionPay cards: assumed half of the 247B UnionPay count in consumer-cards"},
         ],
     },
     "ecommerce": {"type": "pct", "pct": 95, "reason": "~95% settles on card/wallet/bank rails"},
+    "commodities": {"type": "exclude", "reason": "Full subset of ETD (derived as ~3% of the FIA total)"},
     "defi": {"type": "exclude", "reason": "Full subset of L1/L2 blockchain transactions"},
     "stablecoins": {"type": "exclude", "reason": "Full subset of L1/L2 blockchain transactions"},
     "government-payments": {"type": "pct", "pct": 60, "reason": "~60% flows via ACH/bank transfers"},
@@ -42,15 +45,11 @@ DEDUCTIONS = {
     "atm-withdrawals": {"type": "pct", "pct": 0, "reason": "0% overlap — unique cash-out events, not counted elsewhere"},
 }
 
-# Run 5 revised estimates: override avg_tps for categories where the
-# data.json primary field is conservative but the revised figure is more accurate.
-# These overrides apply BEFORE deductions.
-REVISED_TPS_OVERRIDES = {
-    "forex": 127,            # Was ~40 (institutional-only); revised incl. retail: ~127
-    "fixed-income": 10.5,    # Was ~3.6 (cash bonds only); revised incl. repo: ~10.5
-}
-
 SECONDS_PER_YEAR = 31_536_000
+
+# Default +/- range by confidence score, used when a capsule has no reviewed
+# `range_net`. These widths are a judgement call, not a measurement.
+DEFAULT_WIDTH = [(80, 0.10), (65, 0.25), (0, 0.50)]
 
 
 def load_all_categories() -> list[dict]:
@@ -80,7 +79,8 @@ def get_val(cat: dict, field: str):
     Special handling:
     - BNPL uses avg_tps_installment instead of avg_tps (installment-level counting)
     - BNPL uses annual_volume_installments instead of annual_volume
-    - Forex/fixed-income have REVISED_TPS_OVERRIDES applied
+    - avg_tps is always annual_volume / SECONDS_PER_YEAR, so every category is on
+      the same calendar clock. Stored avg_tps is only a fallback (no volume).
     """
     slug = cat.get("slug", "")
 
@@ -94,13 +94,71 @@ def get_val(cat: dict, field: str):
             return v if v is not None else 0
 
     v = cat.get("current", {}).get(field, {}).get("value")
-    val = v if v is not None else 0
+    if field == "avg_tps":
+        volume = get_val(cat, "annual_volume")
+        if volume:
+            return volume / SECONDS_PER_YEAR
+    return v if v is not None else 0
 
-    # Apply TPS overrides for categories with revised Run 5 estimates
-    if field == "avg_tps" and slug in REVISED_TPS_OVERRIDES:
-        val = REVISED_TPS_OVERRIDES[slug]
 
-    return val
+def net_range(cat: dict, effective_tps: float) -> tuple[float, float, bool]:
+    """Low/high TPS after overlaps, and whether the range was reviewed."""
+    reviewed = cat["current"].get("annual_volume", {}).get("range_net")
+    if reviewed:
+        return reviewed["low"] / SECONDS_PER_YEAR, reviewed["high"] / SECONDS_PER_YEAR, True
+    score = cat.get("confidence", {}).get("score", 0)
+    width = next(w for floor, w in DEFAULT_WIDTH if score >= floor)
+    return effective_tps * (1 - width), effective_tps * (1 + width), False
+
+
+def simulate(categories: list[dict], draws: int = 20_000, seed: int = 1) -> dict:
+    """Monte Carlo the total from triangular low/mid/high per category.
+
+    Categories are drawn independently, which understates the spread if errors
+    are correlated. `all_low`/`all_high` give the fully correlated bounds.
+    """
+    effective = {
+        c["slug"]: c["effective_tps"]
+        for s in compute_deduped(categories)["by_sector"].values()
+        for c in s["categories"]
+    }
+    rows = []
+    for cat in categories:
+        mid = effective[cat["slug"]]
+        if mid:
+            low, high, reviewed = net_range(cat, mid)
+            rows.append((cat["slug"], low, mid, high, reviewed))
+    rng = random.Random(seed)
+    totals = sorted(
+        sum(rng.triangular(low, high, mid) for _, low, mid, high, _ in rows)
+        for _ in range(draws)
+    )
+
+    def variance(low, mid, high):
+        return (low**2 + mid**2 + high**2 - low * mid - low * high - mid * high) / 18
+
+    total_var = sum(variance(low, mid, high) for _, low, mid, high, _ in rows)
+    return {
+        "p5": totals[int(draws * 0.05)],
+        "p50": totals[draws // 2],
+        "p95": totals[int(draws * 0.95)],
+        "all_low": sum(r[1] for r in rows),
+        "all_high": sum(r[3] for r in rows),
+        "error_budget": sorted(
+            (
+                {
+                    "slug": slug,
+                    "low": low,
+                    "mid": mid,
+                    "high": high,
+                    "reviewed": reviewed,
+                    "share_of_variance": variance(low, mid, high) / total_var,
+                }
+                for slug, low, mid, high, reviewed in rows
+            ),
+            key=lambda r: -r["share_of_variance"],
+        ),
+    }
 
 
 def compute_raw(categories: list[dict]) -> dict:
@@ -306,7 +364,7 @@ def run_sensitivity(categories: list[dict]):
     tests = [
         ("E-commerce overlap 90% (vs 95%)", "ecommerce", {"type": "pct", "pct": 90, "reason": "test"}),
         ("E-commerce overlap 100%", "ecommerce", {"type": "exclude", "reason": "test"}),
-        ("Digital wallets -100B (vs -212B)", "digital-wallets", {"type": "flat_vol", "deductions": [{"amount": 100_000_000_000, "reason": "test"}]}),
+        ("Digital wallets -212B (no UnionPay overlap)", "digital-wallets", {"type": "flat_vol", "deductions": [{"amount": 212_000_000_000, "reason": "test"}]}),
         ("Government -40% (vs -60%)", "government-payments", {"type": "pct", "pct": 40, "reason": "test"}),
         ("IoT -50% (vs -75%)", "iot-m2m", {"type": "pct", "pct": 50, "reason": "test"}),
         ("Include gaming full TPS", "gaming-microtx", None),
@@ -346,6 +404,7 @@ def main():
     parser = argparse.ArgumentParser(description="Universe of Finance — Big Number Calculator")
     parser.add_argument("--raw", action="store_true", help="Raw sum without deduplication")
     parser.add_argument("--json", action="store_true", help="JSON output")
+    parser.add_argument("--error-budget", action="store_true", help="Which categories drive the uncertainty")
     parser.add_argument("--sensitivity", action="store_true", help="Sensitivity analysis")
     args = parser.parse_args()
 
@@ -371,6 +430,7 @@ def main():
                 "deductions_applied": len(deduped["deduction_log"]),
             },
             "categories_loaded": len(categories),
+            "uncertainty": simulate(categories),
         }
         print(json.dumps(output, indent=2))
         return
@@ -378,6 +438,16 @@ def main():
     if args.raw:
         result = compute_raw(categories)
         print_table(result, "RAW TOTALS (no deduplication)")
+    elif args.error_budget:
+        sim = simulate(categories)
+        print(f"90% range {fmt_tps(sim['p5'])} - {fmt_tps(sim['p95'])} TPS (median {fmt_tps(sim['p50'])})")
+        print(f"All low / all high: {fmt_tps(sim['all_low'])} - {fmt_tps(sim['all_high'])} TPS\n")
+        print(f"{'Category':24s} {'Low':>8s} {'Mid':>8s} {'High':>8s} {'Variance':>9s}  Range")
+        for row in sim["error_budget"]:
+            print(
+                f"{row['slug']:24s} {fmt_tps(row['low']):>8s} {fmt_tps(row['mid']):>8s} {fmt_tps(row['high']):>8s}"
+                f" {row['share_of_variance']:>8.1%}  {'reviewed' if row['reviewed'] else 'default'}"
+            )
     elif args.sensitivity:
         run_sensitivity(categories)
     else:

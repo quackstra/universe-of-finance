@@ -28,7 +28,8 @@
       "source": "Refined bottom-up: US 4.1B (IRS 165M returns 2025 + Nacha 1.43B gov direct deposits + SSA), India 7.4B (DBT 6.4B FY26 dashboard + GST 240M), EU 5.0B, UK 0.5B (HMRC 12M SA), Brazil 0.7B, China 3.8B, Japan 0.7B, RoW 8.5B. See workings/confidence-uplift-run7.md.",
       "url": "",
       "confidence": "medium",
-      "note": "Range: 29-33B (narrowed from 28-38B). Four triangulation methods converge: bottom-up country (30.7B), GDP top-down (29B), payment system cross-check (33B), India DBT anchor (30B)."
+      "note": "Range: 29-33B (narrowed from 28-38B). Four triangulation methods converge: bottom-up country (30.7B), GDP top-down (29B), payment system cross-check (33B), India DBT anchor (30B).",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": 27500000000000,

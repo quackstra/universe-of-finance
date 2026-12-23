@@ -7,6 +7,8 @@ nav_order: 4
 
 # MEST by Country — Per-Country Multiplier Analysis
 
+> **Correction, 2026-12-22 (v1 history).** This page was built on the v1 Big Number (73,750 TPS) and has not been restated. The current figure is ~98,500 TPS. See [the audit](BIG_NUMBER_AUDIT.md).
+
 > Every transaction is an iceberg. But the depth of the iceberg depends on
 > where you are standing. India's bank-to-bank UPI creates shallow cascades.
 > America's card-heavy economy creates deep ones. This analysis maps the

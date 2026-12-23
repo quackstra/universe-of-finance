@@ -26,7 +26,8 @@
       "value": 8500000000,
       "source": "Aggregated: Zelle 3.6B + Venmo 2.3B + Cash App 1.5B + PayPal P2P 0.3B + non-US 0.8B",
       "url": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": 2800000000000,

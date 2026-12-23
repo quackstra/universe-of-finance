@@ -28,7 +28,8 @@
       "source": "Derived from BIS CPMI data, ECB H1+H2 2024, RBI monthly data (Jan 2025: 488.3M), and ATMIA/Datos Insights estimates",
       "url": "https://data.bis.org/topics/CPMI_CT",
       "confidence": "medium",
-      "note": "Cash withdrawals represent ~56-60% of all ATM transactions (86.7B total). Run 9 revision: India reduced to 5.7B (RBI shows -7.4% YoY), EU reduced to 7.2B (ECB faster adoption)."
+      "note": "Cash withdrawals represent ~56-60% of all ATM transactions (86.7B total). Run 9 revision: India reduced to 5.7B (RBI shows -7.4% YoY), EU reduced to 7.2B (ECB faster adoption).",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": 7600000000000,

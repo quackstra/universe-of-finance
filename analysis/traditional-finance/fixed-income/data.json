@@ -2,14 +2,13 @@
   "category": "Fixed Income / Bond Markets",
   "slug": "fixed-income",
   "sector": "Traditional Finance",
-  "last_updated": "2026-03-28",
+  "last_updated": "2026-12-22",
   "current": {
     "avg_tps": {
-      "value": 3.6,
-      "source": "Bottom-up segmented model: 112.9M cash bond trades/year. See workings/count-triangulation.md",
+      "value": 10.52,
+      "source": "Calendar average: annual_volume / 31,536,000 s",
       "url": "",
-      "confidence": "medium",
-      "note": "Cash bonds only. Including repo: ~10.5 TPS."
+      "confidence": "medium"
     },
     "avg_tps_incl_repo": {
       "value": 10.5,
@@ -31,10 +30,11 @@
       "note": "Outstanding value, not annual turnover"
     },
     "annual_volume": {
-      "value": 112900000,
-      "source": "Segmented model: US 79.1M (TRACE + MSRB + Treasury est.) + Europe 13.8M + APAC/EM 20M. Cash bonds only.",
+      "value": 331636000,
+      "source": "Cash bonds + repo. See segments and annual_volume_incl_repo",
       "url": "",
-      "confidence": "medium"
+      "confidence": "medium",
+      "unit": "transactions"
     },
     "annual_volume_incl_repo": {
       "value": 331636000,
@@ -47,8 +47,8 @@
       }
     },
     "daily_volume": {
-      "value": 448016,
-      "source": "112.9M / 252 trading days. Cash bonds only.",
+      "value": 908592,
+      "source": "Derived: annual_volume / 365",
       "url": "",
       "confidence": "medium"
     },

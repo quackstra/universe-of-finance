@@ -77,8 +77,10 @@ are unusually heavy.
 2. **Read `notes/research_agenda.md`** — the planned work queue for this run
 3. **Run `./run.sh scout`** — refresh the backlog to see current state
 4. **Check `analysis/README.md`** — see what's already done
-5. **Plan the session** — select which capsules to produce, following
-   inside-out priority from the research agenda
+5. **Run `python3 tools/big_number.py --error-budget`** — see which categories
+   drive the uncertainty in the Big Number
+6. **Plan the session** — start with the biggest line in the error budget, then
+   follow the research agenda
 
 If no `last_session.md` exists (first run), start from the top of the
 scout backlog, targeting current-year TPS for the highest-volume categories.
@@ -92,7 +94,7 @@ Execute research following inside-out priority:
    b. Collect data, compute metrics, cite sources
    c. Write findings to the appropriate analysis files
    d. Generate charts where useful
-   e. Run validation gates
+   e. Run validation gates, including `python3 tools/number_gates.py`
    f. Commit the capsule
 
 2. Track capsule count. Continue expanding outward until at least **48

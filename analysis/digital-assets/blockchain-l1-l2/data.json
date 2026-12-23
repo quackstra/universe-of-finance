@@ -29,7 +29,8 @@
       "source": "Derived from adjusted daily estimates: ~35.9M x 365. Solana filtered from ~60M to ~13-24M/day (vote/failed/MEV removal). See workings/solana-filter.md.",
       "url": "",
       "confidence": "medium",
-      "note": "Range: 11-15B. Solana vote transactions, failed transactions, and MEV spam removed per Run 3 analysis."
+      "note": "Range: 11-15B. Solana vote transactions, failed transactions, and MEV spam removed per Run 3 analysis.",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": null,

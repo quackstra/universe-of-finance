@@ -34,7 +34,8 @@
       "value": 187000000,
       "source": "140M over 9 months (Nevermined) annualized to ~187M. x402 cumulative: 161.32M with 417K buyers and 83K sellers. See workings/confidence-uplift-run10.md.",
       "url": "https://nevermined.ai/blog/ai-agent-payment-statistics",
-      "confidence": "low"
+      "confidence": "low",
+      "unit": "transactions"
     }
   },
   "historic": [

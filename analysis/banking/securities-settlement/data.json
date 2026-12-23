@@ -20,7 +20,8 @@
       "value": 1400000000,
       "source": "DTCC count estimated from DTC daily avg (1.3M) and ATP annual (350M). Clearstream annualized from 5-month YTD. T2S from ECB growth reports. Overlap exists between Euroclear/Clearstream and T2S for euro securities.",
       "url": "https://www.dtcc.com/annuals/2024/files/DTCC-Annual-Report-2024-Print.pdf",
-      "confidence": "medium"
+      "confidence": "medium",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": 5000000000000000,

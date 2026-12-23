@@ -2,14 +2,13 @@
   "category": "Centralised Crypto Exchanges",
   "slug": "cex",
   "sector": "Digital Assets",
-  "last_updated": "2026-03-28",
+  "last_updated": "2026-12-22",
   "current": {
     "avg_tps": {
-      "value": 3210,
-      "source": "Regional wash trading model: 6 geographic regions with region-specific wash rates. See workings/regional-wash-model.md",
+      "value": 3209,
+      "source": "Calendar average: annual_volume / 31,536,000 s",
       "url": "",
-      "confidence": "medium",
-      "note": "Central estimate from regional model. Range: 2,890-3,450. 20.6% blended wash trading reduction from reported ~4,050 TPS. Tier model cross-check: 3,040 TPS (25% blended). Regional model is primary."
+      "confidence": "medium"
     },
     "wash_adjusted": {
       "reported_tps": 4050,
@@ -181,13 +180,19 @@
       "confidence": "medium"
     },
     "annual_volume": {
-      "value": 120000000000,
-      "source": "Estimated: ~300-400M trades/day x 365",
+      "value": 101200000000,
+      "source": "Wash-adjusted: reported ~4,050 TPS less 20.6% blended wash trading. The previous 120B was unadjusted.",
       "url": "",
-      "confidence": "low"
+      "confidence": "low",
+      "unit": "transactions",
+      "range_net": {
+        "low": 91139040000,
+        "high": 108799200000,
+        "basis": "Regional wash model range. See workings/regional-wash-model.md"
+      }
     },
     "daily_volume": {
-      "value": 328767123,
+      "value": 277260274,
       "source": "Derived: annual_volume / 365",
       "url": "",
       "confidence": "low"

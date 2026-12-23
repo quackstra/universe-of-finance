@@ -7,6 +7,8 @@ nav_order: 3
 
 # Foreign Exchange (FX) — Transaction Volume Analysis
 
+> **Correction, 2026-12-22 (v1 history).** Average TPS including retail is 87.9 on a calendar clock (11M trades a day, 252 days). Earlier pages used 127 or 150. See [the audit](../../BIG_NUMBER_AUDIT.md).
+
 > **Category**: Traditional Finance | **Priority**: #4
 > **Last Updated**: 2026-03-26
 > **Transaction Definition**: One FX trade (spot, forward, swap, or option) executed between two counterparties

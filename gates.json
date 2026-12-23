@@ -1,0 +1,40 @@
+{
+  "capsules": "analysis/*/*/data.json",
+  "id_key": "slug",
+  "compute": ["python3", "tools/big_number.py", "--json"],
+  "gates": {
+    "clock": {
+      "rate": "current.avg_tps.value",
+      "total": "current.annual_volume.value",
+      "seconds_per_year": 31536000,
+      "tolerance": 0.02
+    },
+    "units": {
+      "path": "current.annual_volume.unit",
+      "expected": "transactions",
+      "exceptions": {"etd": "contracts", "commodities": "contracts"}
+    },
+    "subsets": {
+      "path": "overlap.overlap_type",
+      "value": "full_subset",
+      "rows": "uncertainty.error_budget"
+    },
+    "evidence": {
+      "path": "current.annual_volume.evidence",
+      "required": ["digital-wallets"],
+      "minimum": 1
+    },
+    "headline": {
+      "values": [
+        {
+          "computed": "deduped.total_tps",
+          "quoted": 98500,
+          "round_to": 500,
+          "pages": ["README.md", "index.html", "about.md", "explore.md", "_config.yml", "analysis/README.md", "analysis/OVERLAP_MATRIX.md"]
+        }
+      ],
+      "retired": ["73,750", "73750", "73,716", "76,900"],
+      "history_marker": "v1"
+    }
+  }
+}

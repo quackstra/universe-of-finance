@@ -7,6 +7,8 @@ nav_order: 4
 
 # Exchange-Traded Derivatives (ETD)
 
+> **Correction, 2026-12-22 (v1 history).** Average TPS is 6,511 on a calendar clock, not ~9,500. These are contracts, not trades, so it is an upper bound. FIA reports 2025 volume fell 42% to 119.3B contracts. See [the audit](../../BIG_NUMBER_AUDIT.md).
+
 > **Category**: Traditional Finance | **Priority**: #3
 > **Last Updated**: 2026-03-26
 > **Transaction Definition**: One standardised futures or options contract traded on a regulated exchange

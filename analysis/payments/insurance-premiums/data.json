@@ -29,7 +29,8 @@
       "source": "Bottom-up model: global policies in force × payment frequency",
       "url": "",
       "confidence": "medium",
-      "note": "Range: 12-16B. Central estimate 14B."
+      "note": "Range: 12-16B. Central estimate 14B.",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": 7200000000000,

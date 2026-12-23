@@ -5,16 +5,20 @@
 
 ## The Big Number
 
-### **~73,750 de-duplicated global financial TPS**
+### **~98,500 de-duplicated global financial TPS**
 
-That's ~2.3 trillion transactions per year flowing through the world's financial infrastructure.
-Range: 67,000–83,000 TPS depending on overlap assumptions.
+That's ~3.1 trillion transactions per year flowing through the world's financial infrastructure.
+90% range: 83,000–101,000 TPS, simulated from a low, mid and high for every category.
+
+> **Restated 22 December 2026.** v1 said 73,750 TPS and was wrong in four ways.
+> [We audited our own Big Number](analysis/BIG_NUMBER_AUDIT.md) shows each error and the fix.
+> Country shares, peak load, scenarios and the growth series still use the v1 base.
 
 **Coordinated global peak: ~147,000–246,000 TPS** (flash crash on a busy quarter-end).
 
 ## The MEST Number
 
-### **~545,000 Mutual Economic State Transitions per second**
+### **~664,000 Mutual Economic State Transitions per second**
 
 Every transaction triggers a cascade of bilateral state changes — authorization events, clearing legs, settlement instructions, custody updates, reconciliation entries, regulatory reports. A single card swipe generates ~7 MESTs. An OTC derivative trade generates ~12.
 
@@ -22,11 +26,11 @@ Every transaction triggers a cascade of bilateral state changes — authorizatio
 
 | Metric | Value |
 |--------|-------|
-| Global MEST/s | **~545,000** (range: 410K–720K) |
-| MEST multiplier | **7.4×** the Big Number |
-| Annual MESTs | **~17.2 trillion** |
+| Global MEST/s | **~664,000** (range: 500K–877K) |
+| MEST multiplier | **6.7×** the Big Number |
+| Annual MESTs | **~20.9 trillion** |
 | Highest multiplier | OTC Derivatives (12×) |
-| Highest total MESTs | Consumer Cards (~171K MEST/s) |
+| Highest total MESTs | Digital Wallets (~266K MEST/s) |
 | Crypto MEST advantage | 60-80% fewer state changes per economic event |
 
 See [`analysis/MEST.md`](analysis/MEST.md) for the full framework.
@@ -53,31 +57,31 @@ See [`analysis/TTR.md`](analysis/TTR.md) for the full framework and [`analysis/T
 | Categories measured | **29** across 7 sectors |
 | Confidence scores | 34–91 (median 62) |
 | Time-series | 2015–2025 (10 years, all categories) |
-| Growth rate | **6.7× in a decade** (12,900 → 86,900 gross TPS) |
+| Growth rate | v1 series, being rebuilt (undercounts China wallets) |
 | Data points | 29 capsules × ~12 data fields each |
 
 ## TPS Leaderboard
 
 | # | Category | Avg TPS | Annual Txns | Sector |
 |---|----------|---------|-------------|--------|
-| 1 | Consumer Cards | 24,501 | 772.7B | Payments |
-| 2 | Digital Wallets | 19,660 | 620B | Payments |
-| 3 | Bank Transfers | 15,338 | 484B | Payments |
-| 4 | ETD (Derivatives) | 9,500 | 205.3B | Traditional Finance |
-| 5 | Equity Markets | 3,500 | 61.5B | Traditional Finance |
-| 6 | CEX (Crypto) | 3,210 | ~101B | Digital Assets |
-| 7 | Bill Payments | 3,012 | ~95B | Payments |
-| 8 | E-Commerce | 1,800 | ~57.5B | Payments |
-| 9 | ATM Withdrawals | 1,557 | ~49.1B | Payments |
+| 1 | Digital Wallets | 53,272 | 1.68T | Payments |
+| 2 | Consumer Cards | 24,503 | 772.7B | Payments |
+| 3 | Bank Transfers | 15,348 | 484B | Payments |
+| 4 | ETD (Derivatives, contracts) | 6,511 | 205.3B | Traditional Finance |
+| 5 | Bill Payments | 3,234 | 102B | Payments |
+| 6 | CEX (Crypto) | 3,209 | 101.2B | Digital Assets |
+| 7 | Equity Markets | 1,950 | 61.5B | Traditional Finance |
+| 8 | E-Commerce | 1,823 | 57.5B | Payments |
+| 9 | ATM Withdrawals | 1,538 | 48.5B | Payments |
 | 10 | IoT & M2M | 1,538 | 48.5B | Emerging |
 
-The top 3 categories (cards + wallets + bank transfers) account for **~80% of global financial TPS**.
+The top 3 categories (cards + wallets + bank transfers) account for **~84% of global financial TPS** after overlaps.
 
 ## Key Findings
 
-- **Payments dominate**: 75% of global TPS is payment transactions
+- **Payments dominate**: 87% of global TPS is payment transactions
 - **India is everywhere**: #1 in equity trades (28% of global), #1 in real-time payments (UPI), growing fast in cards (RuPay)
-- **Double-counting is ~14%**: Smaller than expected. UPI (172B txns) is the biggest single overlap
+- **Double-counting is ~17%** of the raw total. UPI (172B txns) is the biggest single overlap
 - **Gaming and e-commerce are commerce layers, not payment layers**: 82% and 95% of their transactions are already counted in cards/bank transfers
 - **BNPL is a transaction multiplier**: Each purchase creates 3.6× payment events on underlying rails
 - **ATM is the only declining category**: -3% CAGR, down from 63B peak — the slow death of cash
@@ -131,7 +135,7 @@ universe-of-finance/
 | **Government** (1) | Tax & Government Payments | ~1,000 |
 | **Emerging** (3) | IoT/M2M, RWA Tokenisation, AI Agents | ~1,540 |
 
-*Note: Gross TPS sums include overlaps. De-duplicated total is ~73,750 TPS.*
+*Note: Gross TPS sums include overlaps. De-duplicated total is ~98,500 TPS. Sector sums here are v1.*
 
 ## Research Methodology
 
@@ -189,7 +193,7 @@ Global gross TPS grew **6.7×** from 2015 to 2025. Fastest growers (2020-25 CAGR
 - **[Time-Series](analysis/timeseries/TIMESERIES.md)** — 2015-2025 data for all categories
 - **[Peak TPS Analysis](analysis/PEAK_TPS.md)** — When does the world's financial infrastructure max out?
 - **[Scenario Analysis](analysis/SCENARIOS.md)** — What happens in a recession, pandemic, or crypto winter?
-- **[MEST Framework](analysis/MEST.md)** — Mutual Economic State Transitions (~545K/s)
+- **[MEST Framework](analysis/MEST.md)** — Mutual Economic State Transitions (~664K/s)
 - **[USA Deep Dive](analysis/deep-dives/usa/REPORT.md)** — TradFi dominance + card-heavy payments
 - **[India Deep Dive](analysis/deep-dives/india/REPORT.md)** — 17.4% of global TPS on 3.5% of GDP
 - **[China Opacity Report](analysis/deep-dives/china/REPORT.md)** — The ±6,000 TPS blind spot

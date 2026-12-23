@@ -28,7 +28,8 @@
       "source": "Derived: game purchases (2.13B) + subscription renewals (0.76B)",
       "url": "",
       "confidence": "low",
-      "note": "Transaction count estimated from revenue / ASP + subscription renewal frequency."
+      "note": "Transaction count estimated from revenue / ASP + subscription renewal frequency.",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": 60200000000,

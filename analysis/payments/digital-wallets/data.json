@@ -2,11 +2,11 @@
   "category": "Digital Wallets & Mobile Payments",
   "slug": "digital-wallets",
   "sector": "Payments",
-  "last_updated": "2026-03-26",
+  "last_updated": "2026-12-22",
   "current": {
     "avg_tps": {
-      "value": 19660,
-      "source": "Derived from aggregated platform data (UPI + China + M-Pesa + others)",
+      "value": 53272,
+      "source": "Calendar average: annual_volume / 31,536,000 s",
       "url": "https://worldpay.globalpaymentsreport.com/",
       "confidence": "medium"
     },
@@ -17,16 +17,27 @@
       "confidence": "low"
     },
     "daily_volume": {
-      "value": 1700000000,
-      "source": "Derived: 620B annual / 365 days",
+      "value": 4602739726,
+      "source": "Derived: annual_volume / 365",
       "url": null,
       "confidence": "medium"
     },
     "annual_volume": {
-      "value": 620000000000,
-      "source": "Aggregated: UPI 172B + China 280B + M-Pesa 30B + Apple Pay 5B + others 133B",
-      "url": null,
-      "confidence": "medium"
+      "value": 1680000000000,
+      "source": "China 1,340B (PBOC, non-bank payment institutions, 2024) + UPI 172B + M-Pesa 30B + Apple Pay 5B + others 133B (unsourced plug)",
+      "url": "https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/5589365/2025021417373037368.pdf",
+      "confidence": "medium",
+      "unit": "transactions",
+      "evidence": {
+        "quote": "2024 年，非银行支付机构处理网络支付业务 1.34 万亿笔，金额 331.68 万亿元。",
+        "url": "https://nanjing.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/5589365/2025021417373037368.pdf",
+        "checked": "2026-12-22"
+      },
+      "range_net": {
+        "low": 788000000000,
+        "high": 1535000000000,
+        "basis": "Net of overlaps. Low: only the 1.03T China payments cleared through NetsUnion, minus all 247B UnionPay and 56B China bank transfers counted elsewhere, others plug -50%. High: full 1.34T with no UnionPay overlap, plug +50%."
+      }
     },
     "annual_value_usd": {
       "value": 15600000000000,

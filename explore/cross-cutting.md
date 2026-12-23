@@ -10,7 +10,8 @@ Analyses that span all 29 categories, examining the global financial system as a
 
 ## Overlap & De-duplication
 
-- [Overlap Matrix](../analysis/OVERLAP_MATRIX.html) — Maps double-counting across all category pairs. The key input for converting gross TPS (~86,900) to the de-duplicated Big Number (~73,750).
+- [We Audited Our Own Big Number](../analysis/BIG_NUMBER_AUDIT.html) — What v1 got wrong, the fixes, and what is still unknown.
+- [Overlap Matrix](../analysis/OVERLAP_MATRIX.html) — Maps double-counting across all category pairs. The key input for converting gross TPS (~118,300) to the de-duplicated Big Number (~98,500).
 - [Confidence Scorecard](../analysis/CONFIDENCE_SCORECARD.html) — 0--100 confidence scores for every category estimate, with explicit methodology for each rating.
 
 ## Peak & Stress

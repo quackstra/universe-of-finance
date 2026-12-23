@@ -1,5 +1,7 @@
 # Growth Analysis: Cross-Sector Trends 2015-2025
 
+> **Correction, 2026-12-22 (v1 history).** This analysis uses the v1 history, which undercounts China wallets. Do not quote the growth rate until it is rebuilt. See [the audit](../BIG_NUMBER_AUDIT.md).
+
 > Comparative analysis of growth rates, structural trends, and regime changes
 > across all 24 categories in the Universe of Finance.
 

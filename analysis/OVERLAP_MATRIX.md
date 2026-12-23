@@ -9,7 +9,11 @@ title: "Overlap Matrix"
 
 ## The Big Number (De-Duplicated)
 
-**Estimated Global Financial TPS: ~73,750** (non-overlapping, all 29 categories)
+**Estimated Global Financial TPS: ~98,500** (non-overlapping, all 29 categories, restated 2026-12-22)
+
+> The sector tables below are the v1 (Run 6) reconciliation, which totalled 73,750 (v1 history).
+> The current overlap rules are the `DEDUCTIONS` table in `tools/big_number.py`; run it for current
+> figures. What changed and why: [the audit](BIG_NUMBER_AUDIT.md).
 
 This is derived by summing de-duplicated TPS across all 7 sectors, accounting for
 overlaps within payments, subsets within digital assets, and the settlement-vs-trading
@@ -184,7 +188,7 @@ Includes commerce layers but de-duplicates payment overlaps.
 | Metric | Low Estimate | Central | High Estimate |
 |--------|-------------|---------|---------------|
 | Payment Infrastructure TPS | 66,000 | 72,900 | 82,000 |
-| Economic Transaction TPS | 67,000 | 73,750 | 83,000 |
+| Economic Transaction TPS | 67,000 | 73,750 (v1 history) | 83,000 |
 
 The ~870 TPS gap between Method A and Method B reflects commerce/activity layers
 (gaming, government, IoT) that generate real economic events but whose
@@ -278,7 +282,7 @@ categories with deductions. All three figures are internally consistent.
    (cards, bank transfers, wallets, ATM, bills, payroll, BNPL, insurance). Trading, settlement, and everything else is 25%.
 
 2. **The overlap problem is material but manageable**: Raw sum across all 29 categories
-   yields ~89,300 TPS. De-duplication reduces this by ~17% to ~73,750.
+   yields ~89,300 TPS. De-duplication reduces this by ~17% to ~73,750 (v1 history).
    The biggest single overlap is UPI (172B transactions in both wallets and bank transfers).
 
 3. **ATM withdrawals are a significant overlooked category**: At ~1,557 TPS with zero

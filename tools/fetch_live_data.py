@@ -89,7 +89,7 @@ def feed_ethereum() -> dict:
 
 
 def feed_solana() -> dict:
-    """Public RPC getRecentPerformanceSamples — includes vote txns (flagged)."""
+    """Public RPC getRecentPerformanceSamples — included vote txns until Alpenglow (2026-10-21)."""
     url = "https://api.mainnet-beta.solana.com"
     samples = _rpc(url, "getRecentPerformanceSamples", [1])["result"]
     s = samples[0]
@@ -103,7 +103,7 @@ def feed_solana() -> dict:
         "method": "ledger",
         "source_url": url,
         "period_covered": f"{period}s performance sample",
-        "note": "includes consensus vote txns",
+        "note": "votes left the transaction count at Alpenglow (2026-10-21); earlier totals include them",
     }
     if non_vote is not None:
         out["non_vote_tps"] = round(non_vote / period, 1)

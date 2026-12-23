@@ -4,6 +4,8 @@ title: "Peak TPS Analysis"
 
 # Peak TPS Analysis — Coordinated Global Maximum
 
+> **Correction, 2026-12-22 (v1 history).** This page was built on the v1 Big Number (73,750 TPS) and has not been restated. The current figure is ~98,500 TPS. See [the audit](BIG_NUMBER_AUDIT.md).
+
 > What happens when multiple categories hit peak load simultaneously?
 
 **Author**: Emerging Tech Forecaster + Market Research Analyst (Run 5)

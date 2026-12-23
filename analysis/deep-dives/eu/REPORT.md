@@ -6,6 +6,8 @@ grand_parent: Explore
 
 # European Union Deep Dive — Region-Level TPS Analysis
 
+> **Correction, 2026-12-22 (v1 history).** This page was built on the v1 Big Number (73,750 TPS) and has not been restated. The current figure is ~98,500 TPS. See [the audit](../../BIG_NUMBER_AUDIT.md).
+
 > Part of the [Universe of Finance](../../../README.md) project.
 > **Last Updated**: 2026-03-29
 

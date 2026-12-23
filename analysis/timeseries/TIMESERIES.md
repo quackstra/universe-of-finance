@@ -7,6 +7,8 @@ nav_order: 2
 
 # Universe of Finance — Time-Series 2015-2025
 
+> **Correction, 2026-12-22 (v1 history).** The China wallet history here is far too low: PBOC reported 720B wallet payments in 2019, against 180B for the whole world on this page. Do not quote the growth rate until it is rebuilt. See [the audit](../BIG_NUMBER_AUDIT.md).
+
 > Annual average TPS and transaction counts for all 24 categories, compiled from
 > per-category capsule data with gap-filling via interpolation and back-extrapolation.
 

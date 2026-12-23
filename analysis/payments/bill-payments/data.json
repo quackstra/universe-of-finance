@@ -29,7 +29,8 @@
       "source": "Revised bottom-up: utilities 43B, telecoms 37B (+2B from GSMA 5.8B unique subs), digital subscriptions 15B (+5B from streaming enumeration: Netflix 302M, Spotify 276M, etc.), rent 7B. Hard data anchors: US ACH 17.17B, EU SEPA DD 22.7B, UK BACS DD 5.0B, India BBPS 3.0B annualized, GSMA mobile money $99B in bill payments. See workings/confidence-uplift-run10.md.",
       "url": "",
       "confidence": "medium",
-      "note": "Range: 87-118B. Central 102B. Digital subscription uplift driven by top-9 streaming enumeration (962M billing accounts x 12 = 11.5B) + gaming/SaaS subs (~3.5B). Excludes insurance premiums."
+      "note": "Range: 87-118B. Central 102B. Digital subscription uplift driven by top-9 streaming enumeration (962M billing accounts x 12 = 11.5B) + gaming/SaaS subs (~3.5B). Excludes insurance premiums.",
+      "unit": "transactions"
     },
     "annual_value_usd": {
       "value": 6000000000000,

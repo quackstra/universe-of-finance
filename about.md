@@ -11,13 +11,13 @@ From Visa swipes to repo trades, UPI taps to video game loot boxes, we count the
 
 ## The Two Numbers
 
-### The Big Number: ~73,750 TPS
+### The Big Number: ~98,500 TPS
 
-The de-duplicated global financial throughput — roughly 2.3 trillion transactions per year flowing through the world's financial infrastructure. Range: 67,000--83,000 TPS depending on overlap assumptions. This counts distinct economic events: a card payment, a stock trade, a remittance.
+The de-duplicated global financial throughput — roughly 3.1 trillion transactions per year flowing through the world's financial infrastructure. 90% range: 83,000--101,000 TPS. Restated on 22 December 2026; see the [audit](reports/BIG_NUMBER_AUDIT.html). This counts distinct economic events: a card payment, a stock trade, a remittance.
 
-### The MEST Number: ~545,000/s
+### The MEST Number: ~664,000/s
 
-Monetary-Equivalent Settlement Throughput — the total bilateral state changes the financial system actually performs. Every transaction triggers a cascade: authorization, clearing, settlement, custody updates, reconciliation, regulatory reporting. A single card swipe generates ~7 MESTs. An OTC derivative trade generates ~12. The MEST multiplier across all categories averages **7.4x** the Big Number.
+Monetary-Equivalent Settlement Throughput — the total bilateral state changes the financial system actually performs. Every transaction triggers a cascade: authorization, clearing, settlement, custody updates, reconciliation, regulatory reporting. A single card swipe generates ~7 MESTs. An OTC derivative trade generates ~12. The MEST multiplier across all categories averages **6.7x** the Big Number.
 
 ## Methodology
 
