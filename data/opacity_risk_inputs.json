@@ -1,0 +1,8051 @@
+{
+ "sources": {
+  "informal_pct": "World Bank Informal Economy Database, DGE model: https://thedocs.worldbank.org/en/doc/37511318c092e6fd4ca3c60f0af0bea3-0350012021/related/informal-economy-database.xlsx",
+  "informal_pct_alt": "Same database, MIMIC model",
+  "gdp_usd": "World Bank indicator NY.GDP.MKTP.CD: https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+  "gdp_per_person_ppp": "World Bank indicator NY.GDP.PCAP.PP.CD: https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD",
+  "population": "World Bank indicator SP.POP.TOTL: https://data.worldbank.org/indicator/SP.POP.TOTL",
+  "statistics_score": "World Bank indicator IQ.SPI.OVRL: https://data.worldbank.org/indicator/IQ.SPI.OVRL",
+  "account_pct": "World Bank indicator FX.OWN.TOTL.ZS: https://data.worldbank.org/indicator/FX.OWN.TOTL.ZS",
+  "vulnerable_jobs_pct": "World Bank indicator SL.EMP.VULN.ZS: https://data.worldbank.org/indicator/SL.EMP.VULN.ZS",
+  "health_out_of_pocket_pct": "World Bank indicator SH.XPD.OOPC.CH.ZS: https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS",
+  "tax_pct_gdp": "World Bank indicator GC.TAX.TOTL.GD.ZS: https://data.worldbank.org/indicator/GC.TAX.TOTL.GD.ZS"
+ },
+ "account_pct_by_group": {
+  "World": {
+   "women": {
+    "value": 76.04,
+    "year": 2024
+   },
+   "men": {
+    "value": 80.41,
+    "year": 2024
+   },
+   "poorest_40": {
+    "value": 72.25,
+    "year": 2024
+   },
+   "richest_60": {
+    "value": 82.19,
+    "year": 2024
+   },
+   "age_15_24": {
+    "value": 67.4,
+    "year": 2024
+   },
+   "age_25_plus": {
+    "value": 81.1,
+    "year": 2024
+   },
+   "primary_or_less": {
+    "value": 68.79,
+    "year": 2024
+   },
+   "secondary_plus": {
+    "value": 85.2,
+    "year": 2024
+   }
+  },
+  "Sub-Saharan Africa": {
+   "women": {
+    "value": 52.3,
+    "year": 2024
+   },
+   "men": {
+    "value": 64.36,
+    "year": 2024
+   },
+   "poorest_40": {
+    "value": 47.19,
+    "year": 2024
+   },
+   "richest_60": {
+    "value": 65.38,
+    "year": 2024
+   },
+   "age_15_24": {
+    "value": 48.16,
+    "year": 2024
+   },
+   "age_25_plus": {
+    "value": 63.37,
+    "year": 2024
+   },
+   "primary_or_less": {
+    "value": 44.19,
+    "year": 2024
+   },
+   "secondary_plus": {
+    "value": 75.35,
+    "year": 2024
+   }
+  },
+  "South Asia": {
+   "women": {
+    "value": 82.94,
+    "year": 2024
+   },
+   "men": {
+    "value": 84.84,
+    "year": 2024
+   },
+   "poorest_40": {
+    "value": 80.77,
+    "year": 2024
+   },
+   "richest_60": {
+    "value": 85.97,
+    "year": 2024
+   },
+   "age_15_24": {
+    "value": 78.16,
+    "year": 2024
+   },
+   "age_25_plus": {
+    "value": 86.03,
+    "year": 2024
+   },
+   "primary_or_less": {
+    "value": 83.24,
+    "year": 2024
+   },
+   "secondary_plus": {
+    "value": 85.06,
+    "year": 2024
+   }
+  }
+ },
+ "countries": {
+  "ABW": {
+   "name": "Aruba",
+   "gdp_usd": {
+    "value": 4358268324.943,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 54296.13,
+    "year": 2025
+   },
+   "population": {
+    "value": 109545,
+    "year": 2025
+   }
+  },
+  "AFG": {
+   "name": "Afghanistan",
+   "gdp_usd": {
+    "value": 17778508875.74,
+    "year": 2024
+   },
+   "gdp_per_person_ppp": {
+    "value": 2236.199,
+    "year": 2024
+   },
+   "population": {
+    "value": 43844111,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 54.386,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 9.654,
+    "year": 2021
+   },
+   "vulnerable_jobs_pct": {
+    "value": 81.77,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 77.14,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 9.898,
+    "year": 2017
+   }
+  },
+  "AGO": {
+   "name": "Angola",
+   "gdp_usd": {
+    "value": 121273965486.524,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 10251.346,
+    "year": 2025
+   },
+   "population": {
+    "value": 39040039,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 58.152,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 29.318,
+    "year": 2014
+   },
+   "vulnerable_jobs_pct": {
+    "value": 66.267,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 32.547,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 7.588,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 40.386,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 46.523,
+    "year": 2020
+   }
+  },
+  "ALB": {
+   "name": "Albania",
+   "gdp_usd": {
+    "value": 30511562038.753,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 28193.839,
+    "year": 2025
+   },
+   "population": {
+    "value": 2349622,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 83.654,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 46.069,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 46.032,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 48.275,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 18.697,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 29.337,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 32.829,
+    "year": 2020
+   }
+  },
+  "AND": {
+   "name": "Andorra",
+   "gdp_usd": {
+    "value": 4571685776.706,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 79566.793,
+    "year": 2025
+   },
+   "population": {
+    "value": 82904,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 49.867,
+    "year": 2024
+   },
+   "health_out_of_pocket_pct": {
+    "value": 11.146,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 15.569,
+    "year": 2024
+   }
+  },
+  "ARE": {
+   "name": "United Arab Emirates",
+   "gdp_usd": {
+    "value": 614398363861.427,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 84729.892,
+    "year": 2025
+   },
+   "population": {
+    "value": 11513149,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 79.15,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 85.742,
+    "year": 2021
+   },
+   "vulnerable_jobs_pct": {
+    "value": 1.501,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 9.666,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 0.616,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 22.132,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 29.816,
+    "year": 2020
+   }
+  },
+  "ARG": {
+   "name": "Argentina",
+   "gdp_usd": {
+    "value": 685206867644.208,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 32616.26,
+    "year": 2025
+   },
+   "population": {
+    "value": 45851378,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 80.391,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 81.744,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 22.269,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 24.47,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 10.421,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 21.15,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 25.289,
+    "year": 2020
+   }
+  },
+  "ARM": {
+   "name": "Armenia",
+   "gdp_usd": {
+    "value": 29308526136.276,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 24731.921,
+    "year": 2025
+   },
+   "population": {
+    "value": 3086600,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 82.18,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 71.373,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 32.848,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 80.472,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 22.934,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 33.974,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 43.562,
+    "year": 2020
+   }
+  },
+  "ASM": {
+   "name": "American Samoa",
+   "gdp_usd": {
+    "value": 871000000,
+    "year": 2022
+   },
+   "population": {
+    "value": 46029,
+    "year": 2025
+   }
+  },
+  "ATG": {
+   "name": "Antigua and Barbuda",
+   "gdp_usd": {
+    "value": 2249425925.926,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 34835.105,
+    "year": 2025
+   },
+   "population": {
+    "value": 94209,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 63.211,
+    "year": 2024
+   },
+   "health_out_of_pocket_pct": {
+    "value": 20.808,
+    "year": 2023
+   }
+  },
+  "AUS": {
+   "name": "Australia",
+   "gdp_usd": {
+    "value": 1804898443663.63,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 72198.411,
+    "year": 2025
+   },
+   "population": {
+    "value": 27611026,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 88.971,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.01,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 9.125,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 15.849,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 23.485,
+    "year": 2022
+   },
+   "informal_pct": {
+    "value": 12.579,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 13.964,
+    "year": 2020
+   }
+  },
+  "AUT": {
+   "name": "Austria",
+   "gdp_usd": {
+    "value": 585552838971.49,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 77596.79,
+    "year": 2025
+   },
+   "population": {
+    "value": 9206585,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 89.348,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 99.508,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 7.852,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 16.465,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 25.478,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 9.147,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 10.119,
+    "year": 2020
+   }
+  },
+  "AZE": {
+   "name": "Azerbaijan",
+   "gdp_usd": {
+    "value": 75937647058.824,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 26121.137,
+    "year": 2025
+   },
+   "population": {
+    "value": 10243620,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 69.489,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 56.305,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 53.841,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 64.632,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 17.301,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 39.053,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 54.837,
+    "year": 2020
+   }
+  },
+  "BDI": {
+   "name": "Burundi",
+   "gdp_usd": {
+    "value": 3652227649.416,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 1248.305,
+    "year": 2025
+   },
+   "population": {
+    "value": 14390003,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 45.243,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 7.106,
+    "year": 2014
+   },
+   "vulnerable_jobs_pct": {
+    "value": 83.664,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 24.49,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 12.672,
+    "year": 2021
+   },
+   "informal_pct": {
+    "value": 36.47,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 41.184,
+    "year": 2020
+   }
+  },
+  "BEL": {
+   "name": "Belgium",
+   "gdp_usd": {
+    "value": 725466462859.646,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 74815.813,
+    "year": 2025
+   },
+   "population": {
+    "value": 11919402,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 87.259,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.237,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 11.036,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 21.51,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 22.96,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 20.22,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 22.074,
+    "year": 2020
+   }
+  },
+  "BEN": {
+   "name": "Benin",
+   "gdp_usd": {
+    "value": 29088701135.987,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 5685.975,
+    "year": 2025
+   },
+   "population": {
+    "value": 14814460,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 71.028,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 51.843,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 78.529,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 42.405,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 42.421,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 45.545,
+    "year": 2020
+   }
+  },
+  "BFA": {
+   "name": "Burkina Faso",
+   "gdp_usd": {
+    "value": 27627297461.318,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 3071.625,
+    "year": 2025
+   },
+   "population": {
+    "value": 24074580,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 76.368,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 51.427,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 80.555,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 43.822,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 18.683,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 30.887,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 37.393,
+    "year": 2020
+   }
+  },
+  "BGD": {
+   "name": "Bangladesh",
+   "gdp_usd": {
+    "value": 456319229255.578,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 10153.708,
+    "year": 2025
+   },
+   "population": {
+    "value": 175686899,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 71.638,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 43.284,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 57.348,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 79.307,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 7.642,
+    "year": 2021
+   },
+   "informal_pct": {
+    "value": 25.726,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 34.009,
+    "year": 2020
+   }
+  },
+  "BGR": {
+   "name": "Bulgaria",
+   "gdp_usd": {
+    "value": 131374927524.045,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 44675.213,
+    "year": 2025
+   },
+   "population": {
+    "value": 6430284,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 83.554,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 84.724,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 6.922,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 35.504,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 20.572,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 27.756,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 32.73,
+    "year": 2020
+   }
+  },
+  "BHR": {
+   "name": "Bahrain",
+   "gdp_usd": {
+    "value": 48965725531.915,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 70868.628,
+    "year": 2025
+   },
+   "population": {
+    "value": 1603260,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 51.961,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 82.322,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 0.749,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 28.656,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 2.823,
+    "year": 2020
+   },
+   "informal_pct": {
+    "value": 14.499,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 22.359,
+    "year": 2020
+   }
+  },
+  "BHS": {
+   "name": "Bahamas, The",
+   "gdp_usd": {
+    "value": 17218700000,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 46120.285,
+    "year": 2025
+   },
+   "population": {
+    "value": 403033,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 51.257,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 15.943,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 27.484,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 17.055,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 23.756,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 31.277,
+    "year": 2020
+   }
+  },
+  "BIH": {
+   "name": "Bosnia and Herzegovina",
+   "gdp_usd": {
+    "value": 33509972470.072,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 26553.852,
+    "year": 2025
+   },
+   "population": {
+    "value": 3140095,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 68.559,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 77.459,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 18.11,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 30.961,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 20.221,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 28.401,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 31.027,
+    "year": 2020
+   }
+  },
+  "BLR": {
+   "name": "Belarus",
+   "gdp_usd": {
+    "value": 93397215864.198,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 34728.595,
+    "year": 2025
+   },
+   "population": {
+    "value": 9082690,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 77.198,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 81.156,
+    "year": 2017
+   },
+   "vulnerable_jobs_pct": {
+    "value": 6.327,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 28.482,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 13.039,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 36.768,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 43.1,
+    "year": 2020
+   }
+  },
+  "BLZ": {
+   "name": "Belize",
+   "gdp_usd": {
+    "value": 3334451637.977,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 14849.361,
+    "year": 2025
+   },
+   "population": {
+    "value": 422924,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 67.684,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 67.968,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 29.842,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 26.781,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 21.349,
+    "year": 2017
+   },
+   "informal_pct": {
+    "value": 40.399,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 46.757,
+    "year": 2020
+   }
+  },
+  "BMU": {
+   "name": "Bermuda",
+   "gdp_usd": {
+    "value": 9420000000,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 122932.366,
+    "year": 2025
+   },
+   "population": {
+    "value": 64555,
+    "year": 2025
+   }
+  },
+  "BOL": {
+   "name": "Bolivia",
+   "gdp_usd": {
+    "value": 64768947525.326,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 12873.039,
+    "year": 2025
+   },
+   "population": {
+    "value": 12581843,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 70.232,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 56.849,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 62.69,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 27.316,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 54.874,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 64.165,
+    "year": 2020
+   }
+  },
+  "BRA": {
+   "name": "Brazil",
+   "gdp_usd": {
+    "value": 2279920092492.13,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 23433.29,
+    "year": 2025
+   },
+   "population": {
+    "value": 212812405,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 82.308,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 86.381,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 26.085,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 26.231,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 15.569,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 33.377,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 40.016,
+    "year": 2020
+   }
+  },
+  "BRB": {
+   "name": "Barbados",
+   "gdp_usd": {
+    "value": 8016550000,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 25905.533,
+    "year": 2025
+   },
+   "population": {
+    "value": 282623,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 61.739,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 18.802,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 49.493,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 23.384,
+    "year": 2016
+   },
+   "informal_pct": {
+    "value": 23.866,
+    "year": 2020
+   }
+  },
+  "BRN": {
+   "name": "Brunei Darussalam",
+   "gdp_usd": {
+    "value": 14997074782.329,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 92718.622,
+    "year": 2025
+   },
+   "population": {
+    "value": 466330,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 61.438,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 4.478,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 7.412,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 28.457,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 33.373,
+    "year": 2020
+   }
+  },
+  "BTN": {
+   "name": "Bhutan",
+   "gdp_usd": {
+    "value": 3654054510.011,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 19750.873,
+    "year": 2025
+   },
+   "population": {
+    "value": 796682,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 57.972,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 33.666,
+    "year": 2014
+   },
+   "vulnerable_jobs_pct": {
+    "value": 69.029,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 25.463,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 12.285,
+    "year": 2020
+   },
+   "informal_pct": {
+    "value": 22.831,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 27.744,
+    "year": 2020
+   }
+  },
+  "BWA": {
+   "name": "Botswana",
+   "gdp_usd": {
+    "value": 19926211678.712,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 20697.91,
+    "year": 2025
+   },
+   "population": {
+    "value": 2562122,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 64.211,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 61.438,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 25.61,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 4.259,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 22.42,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 25.67,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 31.015,
+    "year": 2020
+   }
+  },
+  "CAF": {
+   "name": "Central African Republic",
+   "gdp_usd": {
+    "value": 4816325530.559,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 2044.281,
+    "year": 2025
+   },
+   "population": {
+    "value": 5513282,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 46.842,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 13.746,
+    "year": 2017
+   },
+   "vulnerable_jobs_pct": {
+    "value": 79.422,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 45.023,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 5.327,
+    "year": 2021
+   },
+   "informal_pct": {
+    "value": 44.76,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 43.72,
+    "year": 2020
+   }
+  },
+  "CAN": {
+   "name": "Canada",
+   "gdp_usd": {
+    "value": 2321181506741.59,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 66782.702,
+    "year": 2025
+   },
+   "population": {
+    "value": 41651653,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 92.359,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.405,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 9.555,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 15.277,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 13.666,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 13.894,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 15.952,
+    "year": 2020
+   }
+  },
+  "CHE": {
+   "name": "Switzerland",
+   "gdp_usd": {
+    "value": 1043529899250.92,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 102567.234,
+    "year": 2025
+   },
+   "population": {
+    "value": 9087659,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 88.713,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.412,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 9.597,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 22.027,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 9.562,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 7.91,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 8.521,
+    "year": 2020
+   }
+  },
+  "CHI": {
+   "name": "Channel Islands",
+   "gdp_usd": {
+    "value": 12507320838.393,
+    "year": 2023
+   },
+   "population": {
+    "value": 168466,
+    "year": 2025
+   },
+   "vulnerable_jobs_pct": {
+    "value": 4.173,
+    "year": 2025
+   }
+  },
+  "CHL": {
+   "name": "Chile",
+   "gdp_usd": {
+    "value": 357371159574.862,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 37774.088,
+    "year": 2025
+   },
+   "population": {
+    "value": 19859921,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 89.379,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 85.069,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 20.926,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 39.148,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 18.265,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 15.384,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 19.443,
+    "year": 2020
+   }
+  },
+  "CHN": {
+   "name": "China",
+   "gdp_usd": {
+    "value": 19498039388042.6,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 29333.331,
+    "year": 2025
+   },
+   "population": {
+    "value": 1406585000,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 57.927,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 89.383,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 33.399,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 32.174,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 7.018,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 8.019,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 11.642,
+    "year": 2020
+   }
+  },
+  "CIV": {
+   "name": "Cote d'Ivoire",
+   "gdp_usd": {
+    "value": 99773555666.199,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 8208.909,
+    "year": 2025
+   },
+   "population": {
+    "value": 32711547,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 70.201,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 57.568,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 69.431,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 31.993,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 13.037,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 37.657,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 39.331,
+    "year": 2020
+   }
+  },
+  "CMR": {
+   "name": "Cameroon",
+   "gdp_usd": {
+    "value": 59240956793.795,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 5802.707,
+    "year": 2025
+   },
+   "population": {
+    "value": 29879337,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 66.047,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 60.874,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 67.559,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 67.651,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 11.342,
+    "year": 2021
+   },
+   "informal_pct": {
+    "value": 28.054,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 30.126,
+    "year": 2020
+   }
+  },
+  "COD": {
+   "name": "Congo, Dem. Rep.",
+   "gdp_usd": {
+    "value": 92833570213.06,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 1918.942,
+    "year": 2025
+   },
+   "population": {
+    "value": 112832473,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 46.281,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 39.214,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 81.514,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 38.004,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 10.662,
+    "year": 2022
+   },
+   "informal_pct": {
+    "value": 42.106,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 44.341,
+    "year": 2020
+   }
+  },
+  "COG": {
+   "name": "Congo, Rep.",
+   "gdp_usd": {
+    "value": 16306633778.765,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 7248.444,
+    "year": 2025
+   },
+   "population": {
+    "value": 6484437,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 38.871,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 55.576,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 75.894,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 27.971,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 6.509,
+    "year": 2021
+   },
+   "informal_pct": {
+    "value": 38.406,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 52.466,
+    "year": 2020
+   }
+  },
+  "COL": {
+   "name": "Colombia",
+   "gdp_usd": {
+    "value": 457095462916.268,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 22624.852,
+    "year": 2025
+   },
+   "population": {
+    "value": 53425635,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 83.438,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 57.059,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 42.961,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 14.737,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 15.22,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 28.658,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 36.739,
+    "year": 2020
+   }
+  },
+  "COM": {
+   "name": "Comoros",
+   "gdp_usd": {
+    "value": 1795766564.236,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 4236.55,
+    "year": 2025
+   },
+   "population": {
+    "value": 882847,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 50.504,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 45.459,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 56.845,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 56.567,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 41.091,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 37.146,
+    "year": 2020
+   }
+  },
+  "CPV": {
+   "name": "Cabo Verde",
+   "gdp_usd": {
+    "value": 3056630435.325,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 12165.299,
+    "year": 2025
+   },
+   "population": {
+    "value": 527326,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 59.874,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 34.257,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 25.74,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 18.386,
+    "year": 2020
+   },
+   "informal_pct": {
+    "value": 29.004,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 37.198,
+    "year": 2020
+   }
+  },
+  "CRI": {
+   "name": "Costa Rica",
+   "gdp_usd": {
+    "value": 102904921157.478,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 33814.77,
+    "year": 2025
+   },
+   "population": {
+    "value": 5152950,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 90.985,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 71.353,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 23.362,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 24.126,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 13.46,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 20.502,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 25.865,
+    "year": 2020
+   }
+  },
+  "CUB": {
+   "name": "Cuba",
+   "gdp_usd": {
+    "value": 107352000000,
+    "year": 2020
+   },
+   "population": {
+    "value": 10937203,
+    "year": 2025
+   },
+   "vulnerable_jobs_pct": {
+    "value": 19.322,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 16.582,
+    "year": 2023
+   }
+  },
+  "CUW": {
+   "name": "Curacao",
+   "gdp_usd": {
+    "value": 3820443872.595,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 35202.298,
+    "year": 2025
+   },
+   "population": {
+    "value": 157060,
+    "year": 2025
+   }
+  },
+  "CYM": {
+   "name": "Cayman Islands",
+   "gdp_usd": {
+    "value": 8116592466.37,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 96049.811,
+    "year": 2025
+   },
+   "population": {
+    "value": 75844,
+    "year": 2025
+   }
+  },
+  "CYP": {
+   "name": "Cyprus",
+   "gdp_usd": {
+    "value": 43294241719.772,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 67814.578,
+    "year": 2025
+   },
+   "population": {
+    "value": 1370754,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 85.057,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 96.126,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 8.383,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 17.943,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 22.934,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 25.165,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 28.625,
+    "year": 2020
+   }
+  },
+  "CZE": {
+   "name": "Czechia",
+   "gdp_usd": {
+    "value": 391026962800.475,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 60344.327,
+    "year": 2025
+   },
+   "population": {
+    "value": 10912670,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 87.01,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 92.283,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 13.499,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 14.064,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 18.648,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 16.659,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 17.569,
+    "year": 2020
+   }
+  },
+  "DEU": {
+   "name": "Germany",
+   "gdp_usd": {
+    "value": 5118495916654.89,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 76387.253,
+    "year": 2025
+   },
+   "population": {
+    "value": 83522129,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 90.055,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.298,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 4.344,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 10.707,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 10.747,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 14.825,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 15.626,
+    "year": 2020
+   }
+  },
+  "DJI": {
+   "name": "Djibouti",
+   "gdp_usd": {
+    "value": 4489378395.35,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 8321.502,
+    "year": 2025
+   },
+   "population": {
+    "value": 1184076,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 38.108,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 30.289,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 28.841,
+    "year": 2023
+   }
+  },
+  "DMA": {
+   "name": "Dominica",
+   "gdp_usd": {
+    "value": 738200000,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 22861.347,
+    "year": 2025
+   },
+   "population": {
+    "value": 65871,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 40.707,
+    "year": 2024
+   },
+   "health_out_of_pocket_pct": {
+    "value": 29.326,
+    "year": 2023
+   }
+  },
+  "DNK": {
+   "name": "Denmark",
+   "gdp_usd": {
+    "value": 470948359667.358,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 84733.309,
+    "year": 2025
+   },
+   "population": {
+    "value": 6009169,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 92.05,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.651,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 5.395,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 13.869,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 32.703,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 16.094,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 17.09,
+    "year": 2020
+   }
+  },
+  "DOM": {
+   "name": "Dominican Republic",
+   "gdp_usd": {
+    "value": 127407463759.043,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 28721.096,
+    "year": 2025
+   },
+   "population": {
+    "value": 11520487,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 75.216,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 64.778,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 37.994,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 25.056,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 14.641,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 26.008,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 29.739,
+    "year": 2020
+   }
+  },
+  "DZA": {
+   "name": "Algeria",
+   "gdp_usd": {
+    "value": 287031225987.736,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 18586.261,
+    "year": 2025
+   },
+   "population": {
+    "value": 47435312,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 55.237,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 35.29,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 25.556,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 45.002,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 27.669,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 32.218,
+    "year": 2020
+   }
+  },
+  "ECU": {
+   "name": "Ecuador",
+   "gdp_usd": {
+    "value": 130320560400,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 16756.654,
+    "year": 2025
+   },
+   "population": {
+    "value": 18289896,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 79.858,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 64.505,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 50.118,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 30.888,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 13.089,
+    "year": 2022
+   },
+   "informal_pct": {
+    "value": 27.331,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 33.356,
+    "year": 2020
+   }
+  },
+  "EGY": {
+   "name": "Egypt, Arab Rep.",
+   "gdp_usd": {
+    "value": 365254631390.544,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 20204.013,
+    "year": 2025
+   },
+   "population": {
+    "value": 118365995,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 78.138,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 43.113,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 23.944,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 57.195,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 12.519,
+    "year": 2015
+   },
+   "informal_pct": {
+    "value": 29.328,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 31.582,
+    "year": 2020
+   }
+  },
+  "ERI": {
+   "name": "Eritrea",
+   "population": {
+    "value": 3607003,
+    "year": 2025
+   },
+   "vulnerable_jobs_pct": {
+    "value": 47.893,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 48.446,
+    "year": 2023
+   },
+   "informal_pct_alt": {
+    "value": 40.221,
+    "year": 2020
+   }
+  },
+  "ESP": {
+   "name": "Spain",
+   "gdp_usd": {
+    "value": 1909685061758.43,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 59964.253,
+    "year": 2025
+   },
+   "population": {
+    "value": 49359198,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 91.823,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.381,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 10.073,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 20.855,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 14.895,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 20.579,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 23.405,
+    "year": 2020
+   }
+  },
+  "EST": {
+   "name": "Estonia",
+   "gdp_usd": {
+    "value": 47317799796.191,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 52465.866,
+    "year": 2025
+   },
+   "population": {
+    "value": 1365370,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 88.787,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.901,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 7.093,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 21.382,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 22.648,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 26.426,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 29.551,
+    "year": 2020
+   }
+  },
+  "ETH": {
+   "name": "Ethiopia",
+   "gdp_usd": {
+    "value": 126358758691.674,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 3621.675,
+    "year": 2025
+   },
+   "population": {
+    "value": 135472051,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 61.749,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 48.83,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 84.147,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 46.269,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 3.398,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 22.75,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 34.294,
+    "year": 2020
+   }
+  },
+  "FIN": {
+   "name": "Finland",
+   "gdp_usd": {
+    "value": 318410038365.098,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 66192.892,
+    "year": 2025
+   },
+   "population": {
+    "value": 5644426,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 90.371,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 99.843,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 9.462,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 14.095,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 25.314,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 15.827,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 17.834,
+    "year": 2020
+   }
+  },
+  "FJI": {
+   "name": "Fiji",
+   "gdp_usd": {
+    "value": 6175050852.857,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 16287.02,
+    "year": 2025
+   },
+   "population": {
+    "value": 933154,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 67.677,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 32.787,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 8.314,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 23.825,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 29.783,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 33.044,
+    "year": 2020
+   }
+  },
+  "FRA": {
+   "name": "France",
+   "gdp_usd": {
+    "value": 3379842729586.78,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 63974.445,
+    "year": 2025
+   },
+   "population": {
+    "value": 68997455,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 88.37,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 99.19,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 8.499,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 9.227,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 22.659,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 13.961,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 15.369,
+    "year": 2020
+   }
+  },
+  "FRO": {
+   "name": "Faroe Islands",
+   "gdp_usd": {
+    "value": 4452035447.803,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 85738.473,
+    "year": 2025
+   },
+   "population": {
+    "value": 54862,
+    "year": 2025
+   }
+  },
+  "FSM": {
+   "name": "Micronesia, Fed. Sts.",
+   "gdp_usd": {
+    "value": 514520300,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 4677.538,
+    "year": 2025
+   },
+   "population": {
+    "value": 113683,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 37.103,
+    "year": 2024
+   },
+   "health_out_of_pocket_pct": {
+    "value": 2.581,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 7.031,
+    "year": 2020
+   }
+  },
+  "GAB": {
+   "name": "Gabon",
+   "gdp_usd": {
+    "value": 23752244220.025,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 22383.009,
+    "year": 2025
+   },
+   "population": {
+    "value": 2593130,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 45.482,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 68.181,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 29.805,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 17.272,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 9.49,
+    "year": 2021
+   },
+   "informal_pct": {
+    "value": 45.979,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 49.732,
+    "year": 2020
+   }
+  },
+  "GBR": {
+   "name": "United Kingdom",
+   "gdp_usd": {
+    "value": 4008819486936.78,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 64693.121,
+    "year": 2025
+   },
+   "population": {
+    "value": 69502000,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 88.377,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 99.284,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 11.532,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 14.555,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 27.116,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 11.69,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 12.828,
+    "year": 2020
+   }
+  },
+  "GEO": {
+   "name": "Georgia",
+   "gdp_usd": {
+    "value": 39536648803.585,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 29682.011,
+    "year": 2025
+   },
+   "population": {
+    "value": 3935766,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 87.717,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 78.824,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 42.406,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 58.759,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 22.583,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 58.187,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 61.788,
+    "year": 2020
+   }
+  },
+  "GHA": {
+   "name": "Ghana",
+   "gdp_usd": {
+    "value": 114209908310.227,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 8610.28,
+    "year": 2025
+   },
+   "population": {
+    "value": 35064272,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 65.738,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 81.243,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 59.96,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 26.677,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 12.393,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 35.549,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 37.708,
+    "year": 2020
+   }
+  },
+  "GIB": {
+   "name": "Gibraltar",
+   "population": {
+    "value": 40126,
+    "year": 2025
+   }
+  },
+  "GIN": {
+   "name": "Guinea",
+   "gdp_usd": {
+    "value": 42451085899.514,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 7786.538,
+    "year": 2025
+   },
+   "population": {
+    "value": 15099727,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 49.913,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 36.048,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 79.169,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 54.416,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 30.351,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 35.555,
+    "year": 2020
+   }
+  },
+  "GMB": {
+   "name": "Gambia, The",
+   "gdp_usd": {
+    "value": 2801736134.524,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 3714.589,
+    "year": 2025
+   },
+   "population": {
+    "value": 2822093,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 67.014,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 38.161,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 63.509,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 33.783,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 40.013,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 47.738,
+    "year": 2020
+   }
+  },
+  "GNB": {
+   "name": "Guinea-Bissau",
+   "gdp_usd": {
+    "value": 2525431818.313,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 3282.165,
+    "year": 2025
+   },
+   "population": {
+    "value": 2249515,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 47.523,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 74.944,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 61.559,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 8.311,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 43.511,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 39.582,
+    "year": 2020
+   }
+  },
+  "GNQ": {
+   "name": "Equatorial Guinea",
+   "gdp_usd": {
+    "value": 12823210425.922,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 16133.106,
+    "year": 2025
+   },
+   "population": {
+    "value": 1938431,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 32.148,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 23.082,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 65.983,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 6.596,
+    "year": 2022
+   },
+   "informal_pct": {
+    "value": 24.842,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 34.543,
+    "year": 2020
+   }
+  },
+  "GRC": {
+   "name": "Greece",
+   "gdp_usd": {
+    "value": 280635521324.441,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 45457.901,
+    "year": 2025
+   },
+   "population": {
+    "value": 10369461,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 86.584,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 88.552,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 23.062,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 34.303,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 27.381,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 26.001,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 30.195,
+    "year": 2020
+   }
+  },
+  "GRD": {
+   "name": "Grenada",
+   "gdp_usd": {
+    "value": 1460345625.926,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 21791.162,
+    "year": 2025
+   },
+   "population": {
+    "value": 117303,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 50.81,
+    "year": 2024
+   },
+   "health_out_of_pocket_pct": {
+    "value": 48.481,
+    "year": 2023
+   }
+  },
+  "GRL": {
+   "name": "Greenland",
+   "gdp_usd": {
+    "value": 3326543974.392,
+    "year": 2023
+   },
+   "gdp_per_person_ppp": {
+    "value": 78905.58,
+    "year": 2023
+   },
+   "population": {
+    "value": 56831,
+    "year": 2025
+   }
+  },
+  "GTM": {
+   "name": "Guatemala",
+   "gdp_usd": {
+    "value": 123306008821.471,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 15197.083,
+    "year": 2025
+   },
+   "population": {
+    "value": 18687881,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 79.356,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 38.282,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 36.161,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 57.182,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 11.63,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 46.09,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 50.57,
+    "year": 2020
+   }
+  },
+  "GUM": {
+   "name": "Guam",
+   "gdp_usd": {
+    "value": 6910000000,
+    "year": 2022
+   },
+   "population": {
+    "value": 168999,
+    "year": 2025
+   },
+   "vulnerable_jobs_pct": {
+    "value": 11.752,
+    "year": 2025
+   }
+  },
+  "GUY": {
+   "name": "Guyana",
+   "gdp_usd": {
+    "value": 26764944844.125,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 97877.298,
+    "year": 2025
+   },
+   "population": {
+    "value": 835986,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 54.058,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 25.339,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 26.327,
+    "year": 2023
+   },
+   "informal_pct_alt": {
+    "value": 30.382,
+    "year": 2020
+   }
+  },
+  "HKG": {
+   "name": "Hong Kong SAR, China",
+   "gdp_usd": {
+    "value": 427062659202.166,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 80523.5,
+    "year": 2025
+   },
+   "population": {
+    "value": 7498900,
+    "year": 2025
+   },
+   "account_pct": {
+    "value": 97.308,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 5.761,
+    "year": 2025
+   }
+  },
+  "HND": {
+   "name": "Honduras",
+   "gdp_usd": {
+    "value": 39601409103.3,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 7871.091,
+    "year": 2025
+   },
+   "population": {
+    "value": 11005850,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 65.683,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 42.443,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 33.868,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 53.062,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 15.066,
+    "year": 2020
+   },
+   "informal_pct": {
+    "value": 43.309,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 48.129,
+    "year": 2020
+   }
+  },
+  "HRV": {
+   "name": "Croatia",
+   "gdp_usd": {
+    "value": 106247911303.786,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 51538.173,
+    "year": 2025
+   },
+   "population": {
+    "value": 3874993,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 85.05,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 92.64,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 6.346,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 9.377,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 21.01,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 28.424,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 30.645,
+    "year": 2020
+   }
+  },
+  "HTI": {
+   "name": "Haiti",
+   "gdp_usd": {
+    "value": 32077278491.041,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 3133.723,
+    "year": 2025
+   },
+   "population": {
+    "value": 11906095,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 38.744,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 32.621,
+    "year": 2017
+   },
+   "vulnerable_jobs_pct": {
+    "value": 76.036,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 52.404,
+    "year": 2023
+   },
+   "informal_pct_alt": {
+    "value": 55.118,
+    "year": 2020
+   }
+  },
+  "HUN": {
+   "name": "Hungary",
+   "gdp_usd": {
+    "value": 246490213513.054,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 49839.099,
+    "year": 2025
+   },
+   "population": {
+    "value": 9513965,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 87.872,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 86.961,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 7.829,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 23.06,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 22.743,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 22.462,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 22.85,
+    "year": 2020
+   }
+  },
+  "IDN": {
+   "name": "Indonesia",
+   "gdp_usd": {
+    "value": 1445642584144.51,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 17659.792,
+    "year": 2025
+   },
+   "population": {
+    "value": 285721236,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 82.345,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 56.328,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 49.956,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 31.084,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 14.878,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 17.852,
+    "year": 2020
+   }
+  },
+  "IMN": {
+   "name": "Isle of Man",
+   "gdp_usd": {
+    "value": 7576129932.794,
+    "year": 2023
+   },
+   "population": {
+    "value": 84118,
+    "year": 2025
+   }
+  },
+  "IND": {
+   "name": "India",
+   "gdp_usd": {
+    "value": 3908963178796.46,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 11825.249,
+    "year": 2025
+   },
+   "population": {
+    "value": 1463865525,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 73.718,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 89.025,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 71.584,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 43.885,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 6.918,
+    "year": 2022
+   },
+   "informal_pct": {
+    "value": 15.941,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 21.703,
+    "year": 2020
+   }
+  },
+  "IRL": {
+   "name": "Ireland",
+   "gdp_usd": {
+    "value": 680748080792.328,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 146527.779,
+    "year": 2025
+   },
+   "population": {
+    "value": 5475422,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 88.318,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.293,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 9.638,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 10.607,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 17.969,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 13.156,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 14.358,
+    "year": 2020
+   }
+  },
+  "IRN": {
+   "name": "Iran, Islamic Rep.",
+   "gdp_usd": {
+    "value": 443227989277.014,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 20085.516,
+    "year": 2025
+   },
+   "population": {
+    "value": 92417681,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 63.517,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 91.061,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 39.523,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 43.145,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 16.179,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 18.116,
+    "year": 2020
+   }
+  },
+  "IRQ": {
+   "name": "Iraq",
+   "gdp_usd": {
+    "value": 229225210891.748,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 12856.643,
+    "year": 2025
+   },
+   "population": {
+    "value": 47020774,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 53.983,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 30.161,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 27.141,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 53.982,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 1.459,
+    "year": 2019
+   }
+  },
+  "ISL": {
+   "name": "Iceland",
+   "gdp_usd": {
+    "value": 38470520937.569,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 83299.392,
+    "year": 2025
+   },
+   "population": {
+    "value": 391884,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 81.47,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 99.855,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 8.397,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 14.88,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 23.189,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 14.662,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 15.941,
+    "year": 2020
+   }
+  },
+  "ISR": {
+   "name": "Israel",
+   "gdp_usd": {
+    "value": 616594871568.678,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 60285.716,
+    "year": 2025
+   },
+   "population": {
+    "value": 10122800,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 90.294,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 89.269,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 7.701,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 20.486,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 23.242,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 19.196,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 20.218,
+    "year": 2020
+   }
+  },
+  "ITA": {
+   "name": "Italy",
+   "gdp_usd": {
+    "value": 2559414630840.19,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 62966.535,
+    "year": 2025
+   },
+   "population": {
+    "value": 58943146,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 90.931,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 86.019,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 14.35,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 22.31,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 25.505,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 26.133,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 29.833,
+    "year": 2020
+   }
+  },
+  "JAM": {
+   "name": "Jamaica",
+   "gdp_usd": {
+    "value": 22704903217.563,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 13306.979,
+    "year": 2025
+   },
+   "population": {
+    "value": 2837077,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 73.468,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 73.3,
+    "year": 2021
+   },
+   "vulnerable_jobs_pct": {
+    "value": 31.556,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 20.245,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 23.674,
+    "year": 2020
+   },
+   "informal_pct": {
+    "value": 32.359,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 37.611,
+    "year": 2020
+   }
+  },
+  "JOR": {
+   "name": "Jordan",
+   "gdp_usd": {
+    "value": 61610052535.211,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 12631.63,
+    "year": 2025
+   },
+   "population": {
+    "value": 11520684,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 78.813,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 46.457,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 7.857,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 34.468,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 15.52,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 15.034,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 18.841,
+    "year": 2020
+   }
+  },
+  "JPN": {
+   "name": "Japan",
+   "gdp_usd": {
+    "value": 4435162999976.94,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 55421.88,
+    "year": 2025
+   },
+   "population": {
+    "value": 123366734,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 90.993,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.524,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 7.487,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 12.236,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 10.206,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 10.436,
+    "year": 2020
+   }
+  },
+  "KAZ": {
+   "name": "Kazakhstan",
+   "gdp_usd": {
+    "value": 306329810665.31,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 44293.484,
+    "year": 2025
+   },
+   "population": {
+    "value": 20843754,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 84.893,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 87.049,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 24.789,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 27.642,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 11.892,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 35.473,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 38.389,
+    "year": 2020
+   }
+  },
+  "KEN": {
+   "name": "Kenya",
+   "gdp_usd": {
+    "value": 135941278878.815,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 7015.936,
+    "year": 2025
+   },
+   "population": {
+    "value": 57532493,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 73.355,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 90.12,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 63.826,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 24.246,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 14.063,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 25.925,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 30.67,
+    "year": 2020
+   }
+  },
+  "KGZ": {
+   "name": "Kyrgyz Republic",
+   "gdp_usd": {
+    "value": 22623752095.461,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 9219.514,
+    "year": 2025
+   },
+   "population": {
+    "value": 7343064,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 79.148,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 72.264,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 28.967,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 42.265,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 19.615,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 33.185,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 37.604,
+    "year": 2020
+   }
+  },
+  "KHM": {
+   "name": "Cambodia",
+   "gdp_usd": {
+    "value": 51267065842.964,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 8542.697,
+    "year": 2025
+   },
+   "population": {
+    "value": 17847982,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 63.014,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 39.031,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 52.321,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 60.601,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 12.204,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 34.988,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 44.198,
+    "year": 2020
+   }
+  },
+  "KIR": {
+   "name": "Kiribati",
+   "gdp_usd": {
+    "value": 382771502.64,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 3904.246,
+    "year": 2025
+   },
+   "population": {
+    "value": 136488,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 50.042,
+    "year": 2024
+   },
+   "health_out_of_pocket_pct": {
+    "value": 2.909,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 17.688,
+    "year": 2023
+   }
+  },
+  "KNA": {
+   "name": "St. Kitts and Nevis",
+   "gdp_usd": {
+    "value": 1173518518.519,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 36574.343,
+    "year": 2025
+   },
+   "population": {
+    "value": 46922,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 42.659,
+    "year": 2024
+   },
+   "health_out_of_pocket_pct": {
+    "value": 41.8,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 15.042,
+    "year": 2020
+   }
+  },
+  "KOR": {
+   "name": "Korea, Rep.",
+   "gdp_usd": {
+    "value": 1881747723984.24,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 63440.907,
+    "year": 2025
+   },
+   "population": {
+    "value": 51684564,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 91.567,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 96.895,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 17.687,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 33.738,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 13.256,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 22.521,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 26.039,
+    "year": 2020
+   }
+  },
+  "KWT": {
+   "name": "Kuwait",
+   "gdp_usd": {
+    "value": 157209026926.418,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 56467.727,
+    "year": 2025
+   },
+   "population": {
+    "value": 4865298,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 63.375,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 74.458,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 2.403,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 10.003,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 14.394,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 21.818,
+    "year": 2020
+   }
+  },
+  "LAO": {
+   "name": "Lao PDR",
+   "gdp_usd": {
+    "value": 18302970218.285,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 10411.934,
+    "year": 2025
+   },
+   "population": {
+    "value": 7873046,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 60.841,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 37.65,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 76.38,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 44.841,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 12.113,
+    "year": 2022
+   },
+   "informal_pct": {
+    "value": 19.996,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 28.066,
+    "year": 2020
+   }
+  },
+  "LBN": {
+   "name": "Lebanon",
+   "gdp_usd": {
+    "value": 36878382491.62,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 11984.706,
+    "year": 2025
+   },
+   "population": {
+    "value": 5849421,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 57.814,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 23.044,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 19.394,
+    "year": 2023
+   },
+   "health_out_of_pocket_pct": {
+    "value": 29.701,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 9.49,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 29.374,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 33.858,
+    "year": 2020
+   }
+  },
+  "LBR": {
+   "name": "Liberia",
+   "gdp_usd": {
+    "value": 5216000000,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 1981.695,
+    "year": 2025
+   },
+   "population": {
+    "value": 5731206,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 59.122,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 52.214,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 76.851,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 63.239,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 39.899,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 47.938,
+    "year": 2020
+   }
+  },
+  "LBY": {
+   "name": "Libya",
+   "gdp_usd": {
+    "value": 44553798501.515,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 17246.593,
+    "year": 2025
+   },
+   "population": {
+    "value": 7458555,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 34.751,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 33.119,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 21.594,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 19.177,
+    "year": 2023
+   },
+   "informal_pct_alt": {
+    "value": 36.157,
+    "year": 2020
+   }
+  },
+  "LCA": {
+   "name": "St. Lucia",
+   "gdp_usd": {
+    "value": 2656448148.148,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 28673.852,
+    "year": 2025
+   },
+   "population": {
+    "value": 180149,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 64.175,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 21.987,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 37.145,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 18.213,
+    "year": 2017
+   },
+   "informal_pct": {
+    "value": 36.044,
+    "year": 2020
+   }
+  },
+  "LIE": {
+   "name": "Liechtenstein",
+   "gdp_usd": {
+    "value": 8905764270.405,
+    "year": 2024
+   },
+   "population": {
+    "value": 41057,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 19.717,
+    "year": 2023
+   }
+  },
+  "LKA": {
+   "name": "Sri Lanka",
+   "gdp_usd": {
+    "value": 108825231840.617,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 17065.03,
+    "year": 2025
+   },
+   "population": {
+    "value": 21756000,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 74.575,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 81.692,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 39.244,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 54.811,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 9.879,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 32.881,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 41.933,
+    "year": 2020
+   }
+  },
+  "LSO": {
+   "name": "Lesotho",
+   "gdp_usd": {
+    "value": 2518975653.19,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 3242.97,
+    "year": 2025
+   },
+   "population": {
+    "value": 2363325,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 58.24,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 61.571,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 32.639,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 13.197,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 35.421,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 25.107,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 30.087,
+    "year": 2020
+   }
+  },
+  "LTU": {
+   "name": "Lithuania",
+   "gdp_usd": {
+    "value": 96175331564.953,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 57406.958,
+    "year": 2025
+   },
+   "population": {
+    "value": 2889128,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 89.361,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.995,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 10.356,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 31.425,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 21.65,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 27.233,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 29.31,
+    "year": 2020
+   }
+  },
+  "LUX": {
+   "name": "Luxembourg",
+   "gdp_usd": {
+    "value": 101157829491.107,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 156657.008,
+    "year": 2025
+   },
+   "population": {
+    "value": 686466,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 85.818,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.768,
+    "year": 2017
+   },
+   "vulnerable_jobs_pct": {
+    "value": 6.948,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 8.505,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 28.637,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 9.136,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 10.18,
+    "year": 2020
+   }
+  },
+  "LVA": {
+   "name": "Latvia",
+   "gdp_usd": {
+    "value": 49328176525.327,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 46682.302,
+    "year": 2025
+   },
+   "population": {
+    "value": 1852831,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 88.081,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 94.973,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 8.615,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 35.058,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 17.451,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 25.611,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 27.206,
+    "year": 2020
+   }
+  },
+  "MAC": {
+   "name": "Macao SAR, China",
+   "gdp_usd": {
+    "value": 51640823381.873,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 135847.97,
+    "year": 2025
+   },
+   "population": {
+    "value": 685900,
+    "year": 2025
+   },
+   "vulnerable_jobs_pct": {
+    "value": 3.326,
+    "year": 2025
+   },
+   "tax_pct_gdp": {
+    "value": 27.456,
+    "year": 2024
+   }
+  },
+  "MAF": {
+   "name": "St. Martin (French part)",
+   "gdp_usd": {
+    "value": 649206262.848,
+    "year": 2021
+   },
+   "population": {
+    "value": 24941,
+    "year": 2025
+   }
+  },
+  "MAR": {
+   "name": "Morocco",
+   "gdp_usd": {
+    "value": 183972813706.512,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 11215.325,
+    "year": 2025
+   },
+   "population": {
+    "value": 38430770,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 73.068,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 44.386,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 35.537,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 37.254,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 24.435,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 27.835,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 34.274,
+    "year": 2020
+   }
+  },
+  "MCO": {
+   "name": "Monaco",
+   "gdp_usd": {
+    "value": 11974544303.804,
+    "year": 2025
+   },
+   "population": {
+    "value": 38341,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 8.454,
+    "year": 2023
+   }
+  },
+  "MDA": {
+   "name": "Moldova",
+   "gdp_usd": {
+    "value": 20351796275.294,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 19856.283,
+    "year": 2025
+   },
+   "population": {
+    "value": 2377108,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 85.674,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 55.544,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 58.619,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 27.469,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 18.791,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 42.783,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 40.424,
+    "year": 2020
+   }
+  },
+  "MDG": {
+   "name": "Madagascar",
+   "gdp_usd": {
+    "value": 19478810485.927,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 1952.484,
+    "year": 2025
+   },
+   "population": {
+    "value": 32740678,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 57.497,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 24.45,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 84.415,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 27.422,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 10.945,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 35.74,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 44.117,
+    "year": 2020
+   }
+  },
+  "MDV": {
+   "name": "Maldives",
+   "gdp_usd": {
+    "value": 7742275184.538,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 28636.929,
+    "year": 2025
+   },
+   "population": {
+    "value": 529676,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 64.374,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 79.546,
+    "year": 2017
+   },
+   "vulnerable_jobs_pct": {
+    "value": 16.907,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 18.049,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 19.453,
+    "year": 2021
+   },
+   "informal_pct": {
+    "value": 22.729,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 31.033,
+    "year": 2020
+   }
+  },
+  "MEX": {
+   "name": "Mexico",
+   "gdp_usd": {
+    "value": 1835039399229.88,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 25902.328,
+    "year": 2025
+   },
+   "population": {
+    "value": 131946900,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 90.95,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 53.032,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 25.31,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 41.236,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 14.791,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 27.199,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 31.549,
+    "year": 2020
+   }
+  },
+  "MHL": {
+   "name": "Marshall Islands",
+   "gdp_usd": {
+    "value": 303160600,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 8866.623,
+    "year": 2025
+   },
+   "population": {
+    "value": 36282,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 43.54,
+    "year": 2024
+   },
+   "health_out_of_pocket_pct": {
+    "value": 1.053,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 17.156,
+    "year": 2020
+   }
+  },
+  "MKD": {
+   "name": "North Macedonia",
+   "gdp_usd": {
+    "value": 20222114609.882,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 29682.583,
+    "year": 2025
+   },
+   "population": {
+    "value": 1820509,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 87.173,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 84.255,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 12.336,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 39.572,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 17.528,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 32.694,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 34.068,
+    "year": 2020
+   }
+  },
+  "MLI": {
+   "name": "Mali",
+   "gdp_usd": {
+    "value": 30134169939.203,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 3502.702,
+    "year": 2025
+   },
+   "population": {
+    "value": 25198821,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 66.506,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 54.745,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 75.76,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 47.23,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 11.952,
+    "year": 2020
+   },
+   "informal_pct": {
+    "value": 31.706,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 40.192,
+    "year": 2020
+   }
+  },
+  "MLT": {
+   "name": "Malta",
+   "gdp_usd": {
+    "value": 27898853474.243,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 72347.447,
+    "year": 2025
+   },
+   "population": {
+    "value": 581252,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 83.847,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 96.558,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 10.073,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 30.926,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 24.119,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 24.527,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 26.023,
+    "year": 2020
+   }
+  },
+  "MMR": {
+   "name": "Myanmar",
+   "gdp_usd": {
+    "value": 84501873571.429,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 6011.535,
+    "year": 2025
+   },
+   "population": {
+    "value": 54850648,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 64.521,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 47.791,
+    "year": 2021
+   },
+   "vulnerable_jobs_pct": {
+    "value": 62.891,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 71.126,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 6.018,
+    "year": 2019
+   },
+   "informal_pct": {
+    "value": 22.088,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 49.597,
+    "year": 2020
+   }
+  },
+  "MNE": {
+   "name": "Montenegro",
+   "gdp_usd": {
+    "value": 9343898473.947,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 35849.686,
+    "year": 2025
+   },
+   "population": {
+    "value": 623115,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 73.892,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 75.412,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 14.281,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 26.332,
+    "year": 2023
+   }
+  },
+  "MNG": {
+   "name": "Mongolia",
+   "gdp_usd": {
+    "value": 25369107325.455,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 20775.313,
+    "year": 2025
+   },
+   "population": {
+    "value": 3572835,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 83.733,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.279,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 38.37,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 48.799,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 16.855,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 15.408,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 16.577,
+    "year": 2020
+   }
+  },
+  "MNP": {
+   "name": "Northern Mariana Islands",
+   "gdp_usd": {
+    "value": 1096000000,
+    "year": 2022
+   },
+   "population": {
+    "value": 43541,
+    "year": 2025
+   }
+  },
+  "MOZ": {
+   "name": "Mozambique",
+   "gdp_usd": {
+    "value": 23538139595.921,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 1703.91,
+    "year": 2025
+   },
+   "population": {
+    "value": 35631653,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 66.737,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 54.385,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 83.685,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 10.371,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 21.692,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 25.894,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 37.463,
+    "year": 2020
+   }
+  },
+  "MRT": {
+   "name": "Mauritania",
+   "gdp_usd": {
+    "value": 12358009683.181,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 7613.697,
+    "year": 2025
+   },
+   "population": {
+    "value": 5315065,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 58.448,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 27.314,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 53.349,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 43.774,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 30.518,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 32.639,
+    "year": 2020
+   }
+  },
+  "MUS": {
+   "name": "Mauritius",
+   "gdp_usd": {
+    "value": 17616574588.494,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 36238.866,
+    "year": 2025
+   },
+   "population": {
+    "value": 1243741,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 80.441,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 89.598,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 14.88,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 45.243,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 20.309,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 19.335,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 22.309,
+    "year": 2020
+   }
+  },
+  "MWI": {
+   "name": "Malawi",
+   "gdp_usd": {
+    "value": 14139877624.688,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 1910.008,
+    "year": 2025
+   },
+   "population": {
+    "value": 22216120,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 64.344,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 50.37,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 59.907,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 12.003,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 15.595,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 39.507,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 37.958,
+    "year": 2020
+   }
+  },
+  "MYS": {
+   "name": "Malaysia",
+   "gdp_usd": {
+    "value": 472730756806.516,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 41528.902,
+    "year": 2025
+   },
+   "population": {
+    "value": 35977838,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 84.991,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 88.692,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 21.887,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 37.094,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 12.425,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 26.788,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 30.493,
+    "year": 2020
+   }
+  },
+  "NAM": {
+   "name": "Namibia",
+   "gdp_usd": {
+    "value": 15080340653.528,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 11985.72,
+    "year": 2025
+   },
+   "population": {
+    "value": 3092816,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 55.664,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 72.919,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 29.936,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 7.492,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 33.872,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 24.658,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 30.36,
+    "year": 2020
+   }
+  },
+  "NCL": {
+   "name": "New Caledonia",
+   "gdp_usd": {
+    "value": 8643129545.153,
+    "year": 2025
+   },
+   "population": {
+    "value": 295333,
+    "year": 2025
+   },
+   "vulnerable_jobs_pct": {
+    "value": 14.161,
+    "year": 2025
+   }
+  },
+  "NER": {
+   "name": "Niger",
+   "gdp_usd": {
+    "value": 21229612234.772,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 2174.909,
+    "year": 2025
+   },
+   "population": {
+    "value": 27917831,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 70.465,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 14.827,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 83.73,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 51.48,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 35.663,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 38.978,
+    "year": 2020
+   }
+  },
+  "NGA": {
+   "name": "Nigeria",
+   "gdp_usd": {
+    "value": 290794361542.112,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 9531.611,
+    "year": 2025
+   },
+   "population": {
+    "value": 237527782,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 69.118,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 63.261,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 66.479,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 71.905,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 54.875,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 56.859,
+    "year": 2020
+   }
+  },
+  "NIC": {
+   "name": "Nicaragua",
+   "gdp_usd": {
+    "value": 22237175864.112,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 9283.907,
+    "year": 2025
+   },
+   "population": {
+    "value": 7007502,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 55.804,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 23.471,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 38.865,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 37.633,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 20.09,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 40.284,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 43.614,
+    "year": 2020
+   }
+  },
+  "NLD": {
+   "name": "Netherlands",
+   "gdp_usd": {
+    "value": 1322734530824.7,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 86665.266,
+    "year": 2025
+   },
+   "population": {
+    "value": 18087118,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 85.133,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 99.172,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 13.424,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 11.788,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 25.418,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 12.477,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 13.188,
+    "year": 2020
+   }
+  },
+  "NOR": {
+   "name": "Norway",
+   "gdp_usd": {
+    "value": 530755719438.879,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 104043.666,
+    "year": 2025
+   },
+   "population": {
+    "value": 5610870,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 94.143,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.556,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 4.166,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 13.687,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 24.542,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 16.475,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 19.345,
+    "year": 2020
+   }
+  },
+  "NPL": {
+   "name": "Nepal",
+   "gdp_usd": {
+    "value": 45489810283.113,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 6175.159,
+    "year": 2025
+   },
+   "population": {
+    "value": 29618118,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 60.368,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 59.991,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 76.978,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 59.388,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 13.945,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 31.245,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 35.147,
+    "year": 2020
+   }
+  },
+  "NRU": {
+   "name": "Naoero",
+   "gdp_usd": {
+    "value": 176040043.932,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 14200.487,
+    "year": 2025
+   },
+   "population": {
+    "value": 12025,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 47.94,
+    "year": 2024
+   },
+   "health_out_of_pocket_pct": {
+    "value": 0.732,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 21.42,
+    "year": 2024
+   }
+  },
+  "NZL": {
+   "name": "New Zealand",
+   "gdp_usd": {
+    "value": 264057413739.965,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 57350.363,
+    "year": 2025
+   },
+   "population": {
+    "value": 5324700,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 91.739,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 97.865,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 12.574,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 12.688,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 28.684,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 11.225,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 11.907,
+    "year": 2020
+   }
+  },
+  "OMN": {
+   "name": "Oman",
+   "gdp_usd": {
+    "value": 109726984321.35,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 42248.095,
+    "year": 2025
+   },
+   "population": {
+    "value": 5494691,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 59.221,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 69.536,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 3.813,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 6.311,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 15.487,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 21.122,
+    "year": 2020
+   }
+  },
+  "PAK": {
+   "name": "Pakistan",
+   "gdp_usd": {
+    "value": 408629049469.252,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 6577.428,
+    "year": 2025
+   },
+   "population": {
+    "value": 255219554,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 68.061,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 27.296,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 55.513,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 52.932,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 31.626,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 34.607,
+    "year": 2020
+   }
+  },
+  "PAN": {
+   "name": "Panama",
+   "gdp_usd": {
+    "value": 90698788152.633,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 43912.853,
+    "year": 2025
+   },
+   "population": {
+    "value": 4571189,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 77.733,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 64.095,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 37.873,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 40.455,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 7.725,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 44.006,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 60.244,
+    "year": 2020
+   }
+  },
+  "PER": {
+   "name": "Peru",
+   "gdp_usd": {
+    "value": 334854659181.893,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 18816.105,
+    "year": 2025
+   },
+   "population": {
+    "value": 34576665,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 81.981,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 59.31,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 47.514,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 26.983,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 15.919,
+    "year": 2021
+   },
+   "informal_pct": {
+    "value": 42.611,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 59.36,
+    "year": 2020
+   }
+  },
+  "PHL": {
+   "name": "Philippines",
+   "gdp_usd": {
+    "value": 487086127339.286,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 12576.987,
+    "year": 2025
+   },
+   "population": {
+    "value": 116786962,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 83.835,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 50.182,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 33.622,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 44.36,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 14.556,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 31.954,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 39.802,
+    "year": 2020
+   }
+  },
+  "PLW": {
+   "name": "Palau",
+   "gdp_usd": {
+    "value": 351677062.5,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 22977.992,
+    "year": 2025
+   },
+   "population": {
+    "value": 17663,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 60.954,
+    "year": 2024
+   },
+   "health_out_of_pocket_pct": {
+    "value": 12.102,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 18.081,
+    "year": 2020
+   }
+  },
+  "PNG": {
+   "name": "Papua New Guinea",
+   "gdp_usd": {
+    "value": 33105616141.173,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 5243.231,
+    "year": 2025
+   },
+   "population": {
+    "value": 10762817,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 43.627,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 71.155,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 8.554,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 14.581,
+    "year": 2025
+   },
+   "informal_pct_alt": {
+    "value": 33.344,
+    "year": 2020
+   }
+  },
+  "POL": {
+   "name": "Poland",
+   "gdp_usd": {
+    "value": 1041178199053.41,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 54591.448,
+    "year": 2025
+   },
+   "population": {
+    "value": 36415130,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 91.106,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 86.137,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 14.979,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 16.205,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 17.313,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 22.865,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 25.172,
+    "year": 2020
+   }
+  },
+  "PRI": {
+   "name": "Puerto Rico (US)",
+   "gdp_usd": {
+    "value": 129368484000,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 52195.553,
+    "year": 2025
+   },
+   "population": {
+    "value": 3184835,
+    "year": 2025
+   },
+   "account_pct": {
+    "value": 69.735,
+    "year": 2014
+   },
+   "vulnerable_jobs_pct": {
+    "value": 10.311,
+    "year": 2025
+   }
+  },
+  "PRK": {
+   "name": "Korea, Dem. People's Rep.",
+   "population": {
+    "value": 26571036,
+    "year": 2025
+   },
+   "vulnerable_jobs_pct": {
+    "value": 56.766,
+    "year": 2025
+   }
+  },
+  "PRT": {
+   "name": "Portugal",
+   "gdp_usd": {
+    "value": 348643001618.407,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 50637.389,
+    "year": 2025
+   },
+   "population": {
+    "value": 11405627,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 90.708,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 91.397,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 9.657,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 28.194,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 22.242,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 22.285,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 22.319,
+    "year": 2020
+   }
+  },
+  "PRY": {
+   "name": "Paraguay",
+   "gdp_usd": {
+    "value": 49278227554.334,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 20181.424,
+    "year": 2025
+   },
+   "population": {
+    "value": 7013078,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 74.208,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 60.917,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 36.086,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 36.323,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 11.197,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 33.664,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 36.515,
+    "year": 2020
+   }
+  },
+  "PSE": {
+   "name": "West Bank and Gaza",
+   "gdp_usd": {
+    "value": 17167100000,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 4999.713,
+    "year": 2025
+   },
+   "population": {
+    "value": 5413596,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 74.4,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 39.621,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 18.381,
+    "year": 2022
+   },
+   "health_out_of_pocket_pct": {
+    "value": 42.072,
+    "year": 2023
+   }
+  },
+  "PYF": {
+   "name": "French Polynesia",
+   "gdp_usd": {
+    "value": 6888999319.431,
+    "year": 2025
+   },
+   "population": {
+    "value": 282465,
+    "year": 2025
+   },
+   "vulnerable_jobs_pct": {
+    "value": 14.781,
+    "year": 2025
+   }
+  },
+  "QAT": {
+   "name": "Qatar",
+   "gdp_usd": {
+    "value": 215559590919.661,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 133382.873,
+    "year": 2025
+   },
+   "population": {
+    "value": 2873401,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 68.105,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 0.456,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 7.429,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 13.782,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 19.768,
+    "year": 2020
+   }
+  },
+  "ROU": {
+   "name": "Romania",
+   "gdp_usd": {
+    "value": 431700170005.307,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 51195.152,
+    "year": 2025
+   },
+   "population": {
+    "value": 19042237,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 91.045,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 71.337,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 13.046,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 22.961,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 16.13,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 25.762,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 30.834,
+    "year": 2020
+   }
+  },
+  "RUS": {
+   "name": "Russian Federation",
+   "gdp_usd": {
+    "value": 2561310169359.34,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 49568.141,
+    "year": 2025
+   },
+   "population": {
+    "value": 143513328,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 81.501,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 79.342,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 4.931,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 28.394,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 10.872,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 39.094,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 43.074,
+    "year": 2020
+   }
+  },
+  "RWA": {
+   "name": "Rwanda",
+   "gdp_usd": {
+    "value": 16372132985.451,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 4164.437,
+    "year": 2025
+   },
+   "population": {
+    "value": 14569341,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 72.602,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 50.02,
+    "year": 2017
+   },
+   "vulnerable_jobs_pct": {
+    "value": 39.356,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 4.1,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 12.692,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 26.567,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 37.682,
+    "year": 2020
+   }
+  },
+  "SAU": {
+   "name": "Saudi Arabia",
+   "gdp_usd": {
+    "value": 1273554666666.67,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 73848.616,
+    "year": 2025
+   },
+   "population": {
+    "value": 36973555,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 83.287,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 78.841,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 1.662,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 14.116,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 8.091,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 14.692,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 18.82,
+    "year": 2020
+   }
+  },
+  "SDN": {
+   "name": "Sudan",
+   "gdp_usd": {
+    "value": 60162634574.46,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 2192.272,
+    "year": 2025
+   },
+   "population": {
+    "value": 51662147,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 42.096,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 15.268,
+    "year": 2014
+   },
+   "vulnerable_jobs_pct": {
+    "value": 39.665,
+    "year": 2022
+   },
+   "health_out_of_pocket_pct": {
+    "value": 57.366,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 7.39,
+    "year": 2016
+   },
+   "informal_pct": {
+    "value": 27.985,
+    "year": 2020
+   }
+  },
+  "SEN": {
+   "name": "Senegal",
+   "gdp_usd": {
+    "value": 42486288397.526,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 6184.347,
+    "year": 2025
+   },
+   "population": {
+    "value": 18931966,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 81.414,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 76.461,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 62.982,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 44.326,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 17.082,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 36.502,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 42.071,
+    "year": 2020
+   }
+  },
+  "SGP": {
+   "name": "Singapore",
+   "gdp_usd": {
+    "value": 603869516998.738,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 163353.99,
+    "year": 2025
+   },
+   "population": {
+    "value": 6111175,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 88.319,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 97.972,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 9.296,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 25.419,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 13.56,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 10.773,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 12.296,
+    "year": 2020
+   }
+  },
+  "SLB": {
+   "name": "Solomon Islands",
+   "gdp_usd": {
+    "value": 1749572442.95,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 2787.617,
+    "year": 2025
+   },
+   "population": {
+    "value": 838645,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 51.032,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 68.653,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 3.16,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 23.274,
+    "year": 2024
+   },
+   "informal_pct_alt": {
+    "value": 31.721,
+    "year": 2020
+   }
+  },
+  "SLE": {
+   "name": "Sierra Leone",
+   "gdp_usd": {
+    "value": 7464157904.435,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 3716.894,
+    "year": 2025
+   },
+   "population": {
+    "value": 8819794,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 59.942,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 38.621,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 86.038,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 54.469,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 37.644,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 43.537,
+    "year": 2020
+   }
+  },
+  "SLV": {
+   "name": "El Salvador",
+   "gdp_usd": {
+    "value": 36708110000,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 14101.177,
+    "year": 2025
+   },
+   "population": {
+    "value": 6365503,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 73.74,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 43.404,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 30.823,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 32.494,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 21.796,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 40.714,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 45.482,
+    "year": 2020
+   }
+  },
+  "SMR": {
+   "name": "San Marino",
+   "gdp_usd": {
+    "value": 2027243193.512,
+    "year": 2023
+   },
+   "gdp_per_person_ppp": {
+    "value": 78810.338,
+    "year": 2023
+   },
+   "population": {
+    "value": 34109,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 13.092,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 17.269,
+    "year": 2023
+   }
+  },
+  "SOM": {
+   "name": "Somalia, Fed. Rep.",
+   "gdp_usd": {
+    "value": 13234000000,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 1659.453,
+    "year": 2025
+   },
+   "population": {
+    "value": 19654739,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 51.711,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 38.66,
+    "year": 2014
+   },
+   "vulnerable_jobs_pct": {
+    "value": 45.973,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 30.779,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 61004.926,
+    "year": 2024
+   }
+  },
+  "SRB": {
+   "name": "Serbia",
+   "gdp_usd": {
+    "value": 101547466035.235,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 34446.596,
+    "year": 2025
+   },
+   "population": {
+    "value": 6549901,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 80.489,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 83.254,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 23.894,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 32.139,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 23.893,
+    "year": 2022
+   }
+  },
+  "SSD": {
+   "name": "South Sudan",
+   "gdp_usd": {
+    "value": 11997800760.224,
+    "year": 2015
+   },
+   "gdp_per_person_ppp": {
+    "value": 1154.887,
+    "year": 2015
+   },
+   "population": {
+    "value": 12188788,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 27.122,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 5.831,
+    "year": 2021
+   },
+   "vulnerable_jobs_pct": {
+    "value": 80.263,
+    "year": 2023
+   },
+   "health_out_of_pocket_pct": {
+    "value": 27.145,
+    "year": 2023
+   }
+  },
+  "STP": {
+   "name": "Sao Tome and Principe",
+   "gdp_usd": {
+    "value": 971563700.555,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 6388.477,
+    "year": 2025
+   },
+   "population": {
+    "value": 240254,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 52.97,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 34.99,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 16.663,
+    "year": 2023
+   }
+  },
+  "SUR": {
+   "name": "Suriname",
+   "gdp_usd": {
+    "value": 4745177947.213,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 22992.182,
+    "year": 2025
+   },
+   "population": {
+    "value": 639850,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 58.625,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 18.376,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 19.717,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 32.954,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 37.651,
+    "year": 2020
+   }
+  },
+  "SVK": {
+   "name": "Slovak Republic",
+   "gdp_usd": {
+    "value": 154530066506.895,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 49303.095,
+    "year": 2025
+   },
+   "population": {
+    "value": 5414429,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 83.251,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 92.215,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 11.76,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 20.153,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 19.142,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 15.886,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 16.95,
+    "year": 2020
+   }
+  },
+  "SVN": {
+   "name": "Slovenia",
+   "gdp_usd": {
+    "value": 80421666006.998,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 59764.14,
+    "year": 2025
+   },
+   "population": {
+    "value": 2132979,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 91.087,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.747,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 10.605,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 11.745,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 20.967,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 24.083,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 25.392,
+    "year": 2020
+   }
+  },
+  "SWE": {
+   "name": "Sweden",
+   "gdp_usd": {
+    "value": 676540484618.291,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 73346.529,
+    "year": 2025
+   },
+   "population": {
+    "value": 10596620,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 92.661,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 98.565,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 6.874,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 13.381,
+    "year": 2024
+   },
+   "tax_pct_gdp": {
+    "value": 27.009,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 17.146,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 19.109,
+    "year": 2020
+   }
+  },
+  "SWZ": {
+   "name": "Eswatini",
+   "gdp_usd": {
+    "value": 5400996516.224,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 12602.269,
+    "year": 2025
+   },
+   "population": {
+    "value": 1256174,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 60.965,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 65.116,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 28.377,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 11.018,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 30.888,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 39.655,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 38.321,
+    "year": 2020
+   }
+  },
+  "SXM": {
+   "name": "Sint Maarten (Dutch part)",
+   "gdp_usd": {
+    "value": 1894919827.039,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 56545.135,
+    "year": 2025
+   },
+   "population": {
+    "value": 43923,
+    "year": 2025
+   }
+  },
+  "SYC": {
+   "name": "Seychelles",
+   "gdp_usd": {
+    "value": 2387022853.486,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 35854.028,
+    "year": 2025
+   },
+   "population": {
+    "value": 122730,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 64.534,
+    "year": 2024
+   },
+   "health_out_of_pocket_pct": {
+    "value": 27.959,
+    "year": 2023
+   }
+  },
+  "SYR": {
+   "name": "Syrian Arab Republic",
+   "gdp_usd": {
+    "value": 23737634644.399,
+    "year": 2022
+   },
+   "gdp_per_person_ppp": {
+    "value": 4905.153,
+    "year": 2022
+   },
+   "population": {
+    "value": 25731836,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 32.417,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 38.864,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 72.401,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 17.279,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 20.177,
+    "year": 2020
+   }
+  },
+  "TCA": {
+   "name": "Turks and Caicos Islands",
+   "gdp_usd": {
+    "value": 1839400000,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 40514.908,
+    "year": 2025
+   },
+   "population": {
+    "value": 46855,
+    "year": 2025
+   }
+  },
+  "TCD": {
+   "name": "Chad",
+   "gdp_usd": {
+    "value": 21465515792.713,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 2889.755,
+    "year": 2025
+   },
+   "population": {
+    "value": 21003705,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 53.566,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 20.898,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 90.224,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 51.679,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 36.391,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 44.136,
+    "year": 2020
+   }
+  },
+  "TGO": {
+   "name": "Togo",
+   "gdp_usd": {
+    "value": 11889949067.47,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 4079.364,
+    "year": 2025
+   },
+   "population": {
+    "value": 8591626,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 66.552,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 57.433,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 75.028,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 64.341,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 13.921,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 31.343,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 33.666,
+    "year": 2020
+   }
+  },
+  "THA": {
+   "name": "Thailand",
+   "gdp_usd": {
+    "value": 576949980155.284,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 26249.767,
+    "year": 2025
+   },
+   "population": {
+    "value": 71619863,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 85.039,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 91.825,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 47.983,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 9.934,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 15.175,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 45.03,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 48.381,
+    "year": 2020
+   }
+  },
+  "TJK": {
+   "name": "Tajikistan",
+   "gdp_usd": {
+    "value": 17660626562.483,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 5923.472,
+    "year": 2025
+   },
+   "population": {
+    "value": 10786734,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 63.869,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 54.519,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 27.978,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 62.361,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 10.711,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 43.002,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 37.674,
+    "year": 2020
+   }
+  },
+  "TKM": {
+   "name": "Turkmenistan",
+   "gdp_usd": {
+    "value": 49828621355.652,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 22601.552,
+    "year": 2025
+   },
+   "population": {
+    "value": 7618847,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 29.654,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 40.576,
+    "year": 2017
+   },
+   "vulnerable_jobs_pct": {
+    "value": 28.274,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 77.393,
+    "year": 2023
+   }
+  },
+  "TLS": {
+   "name": "Timor-Leste",
+   "gdp_usd": {
+    "value": 2000599600,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 4923.315,
+    "year": 2025
+   },
+   "population": {
+    "value": 1418517,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 60.517,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 58.631,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 6.993,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 21.583,
+    "year": 2022
+   }
+  },
+  "TON": {
+   "name": "Tonga",
+   "gdp_usd": {
+    "value": 683971011.824,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 8831.903,
+    "year": 2025
+   },
+   "population": {
+    "value": 103742,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 63.203,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 33.696,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 5.864,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 20.349,
+    "year": 2023
+   }
+  },
+  "TTO": {
+   "name": "Trinidad and Tobago",
+   "gdp_usd": {
+    "value": 25925646607.488,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 37334.739,
+    "year": 2025
+   },
+   "population": {
+    "value": 1367764,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 59.384,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 74.592,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 21.248,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 45.274,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 16.77,
+    "year": 2019
+   },
+   "informal_pct": {
+    "value": 25.192,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 33.352,
+    "year": 2020
+   }
+  },
+  "TUN": {
+   "name": "Tunisia",
+   "gdp_usd": {
+    "value": 57278949476.073,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 15233.489,
+    "year": 2025
+   },
+   "population": {
+    "value": 12348573,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 75.457,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 37.844,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 17.941,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 37.94,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 32.706,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 37.485,
+    "year": 2020
+   }
+  },
+  "TUR": {
+   "name": "Turkiye",
+   "gdp_usd": {
+    "value": 1602859554620.12,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 45446.298,
+    "year": 2025
+   },
+   "population": {
+    "value": 85878556,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 79.348,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 81.555,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 23.907,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 19.047,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 19.412,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 24.167,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 31.005,
+    "year": 2020
+   }
+  },
+  "TUV": {
+   "name": "Tuvalu",
+   "gdp_usd": {
+    "value": 70232049.268,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 7262.65,
+    "year": 2025
+   },
+   "population": {
+    "value": 9492,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 43.017,
+    "year": 2024
+   },
+   "health_out_of_pocket_pct": {
+    "value": 0.045,
+    "year": 2023
+   }
+  },
+  "TZA": {
+   "name": "Tanzania",
+   "gdp_usd": {
+    "value": 95897488049.98,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 4470.954,
+    "year": 2025
+   },
+   "population": {
+    "value": 70545865,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 68.22,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 59.828,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 83.654,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 27.931,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 11.473,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 40.736,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 52.199,
+    "year": 2020
+   }
+  },
+  "UGA": {
+   "name": "Uganda",
+   "gdp_usd": {
+    "value": 61985829290.057,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 3487.698,
+    "year": 2025
+   },
+   "population": {
+    "value": 51384894,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 68.7,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 72.827,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 74.393,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 32.172,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 12.626,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 32.388,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 39.938,
+    "year": 2020
+   }
+  },
+  "UKR": {
+   "name": "Ukraine",
+   "gdp_usd": {
+    "value": 214233312784.397,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 18904.98,
+    "year": 2025
+   },
+   "population": {
+    "value": 38980376,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 75.997,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 87.581,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 19.017,
+    "year": 2021
+   },
+   "health_out_of_pocket_pct": {
+    "value": 45.294,
+    "year": 2021
+   },
+   "tax_pct_gdp": {
+    "value": 21.018,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 46.014,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 46.925,
+    "year": 2020
+   }
+  },
+  "URY": {
+   "name": "Uruguay",
+   "gdp_usd": {
+    "value": 85346772165.818,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 38314.886,
+    "year": 2025
+   },
+   "population": {
+    "value": 3384688,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 80.147,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 73.745,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 24.365,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 17.098,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 18.315,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 40.636,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 48.33,
+    "year": 2020
+   }
+  },
+  "USA": {
+   "name": "United States",
+   "gdp_usd": {
+    "value": 30769700000000,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 90026.516,
+    "year": 2025
+   },
+   "population": {
+    "value": 341784857,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 90.059,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 97.023,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 3.81,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 10.927,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 11.741,
+    "year": 2025
+   },
+   "informal_pct": {
+    "value": 7.953,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 8.546,
+    "year": 2020
+   }
+  },
+  "UZB": {
+   "name": "Uzbekistan",
+   "gdp_usd": {
+    "value": 169071621507.608,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 15609.44,
+    "year": 2025
+   },
+   "population": {
+    "value": 37053428,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 81.491,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 59.658,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 33.315,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 64.059,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 9.685,
+    "year": 2023
+   }
+  },
+  "VCT": {
+   "name": "St. Vincent and the Grenadines",
+   "gdp_usd": {
+    "value": 1195514814.815,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 22634.341,
+    "year": 2025
+   },
+   "population": {
+    "value": 99924,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 51.959,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 21.961,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 26.574,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 23.8,
+    "year": 2017
+   },
+   "informal_pct": {
+    "value": 44.183,
+    "year": 2020
+   }
+  },
+  "VEN": {
+   "name": "Venezuela, RB",
+   "gdp_usd": {
+    "value": 99661244155.631,
+    "year": 2025
+   },
+   "population": {
+    "value": 28516896,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 39.458,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 87.318,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 37.298,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 29.687,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 30.43,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 37.001,
+    "year": 2020
+   }
+  },
+  "VGB": {
+   "name": "British Virgin Islands",
+   "population": {
+    "value": 39732,
+    "year": 2025
+   }
+  },
+  "VIR": {
+   "name": "Virgin Islands (U.S.)",
+   "gdp_usd": {
+    "value": 4672000000,
+    "year": 2022
+   },
+   "gdp_per_person_ppp": {
+    "value": 49785.141,
+    "year": 2022
+   },
+   "population": {
+    "value": 103792,
+    "year": 2025
+   },
+   "vulnerable_jobs_pct": {
+    "value": 5.474,
+    "year": 2025
+   }
+  },
+  "VNM": {
+   "name": "Viet Nam",
+   "gdp_usd": {
+    "value": 514697215171.937,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 18088.492,
+    "year": 2025
+   },
+   "population": {
+    "value": 101598527,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 67.238,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 70.551,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 51.397,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 39.203,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 10.618,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 14.43,
+    "year": 2020
+   }
+  },
+  "VUT": {
+   "name": "Vanuatu",
+   "gdp_usd": {
+    "value": 1343602742.572,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 4551.923,
+    "year": 2025
+   },
+   "population": {
+    "value": 335169,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 53.447,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 57.991,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 8.381,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 16.502,
+    "year": 2023
+   }
+  },
+  "WSM": {
+   "name": "Samoa",
+   "gdp_usd": {
+    "value": 1287936621.646,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 9318.958,
+    "year": 2025
+   },
+   "population": {
+    "value": 219306,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 62.83,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 41.643,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 13.42,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 23.956,
+    "year": 2023
+   }
+  },
+  "XKX": {
+   "name": "Kosovo",
+   "gdp_usd": {
+    "value": 12481308383.76,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 19212.1,
+    "year": 2025
+   },
+   "population": {
+    "value": 1583956,
+    "year": 2025
+   },
+   "account_pct": {
+    "value": 64.162,
+    "year": 2024
+   }
+  },
+  "YEM": {
+   "name": "Yemen, Rep.",
+   "gdp_usd": {
+    "value": 21606160663.032,
+    "year": 2018
+   },
+   "population": {
+    "value": 41773878,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 37.436,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 11.903,
+    "year": 2022
+   },
+   "vulnerable_jobs_pct": {
+    "value": 45.59,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 69.126,
+    "year": 2023
+   },
+   "informal_pct": {
+    "value": 24.868,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 30.659,
+    "year": 2020
+   }
+  },
+  "ZAF": {
+   "name": "South Africa",
+   "gdp_usd": {
+    "value": 449658292723.544,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 16539.563,
+    "year": 2025
+   },
+   "population": {
+    "value": 64747319,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 81.288,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 81.126,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 11.662,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 6.693,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 24.696,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 22.749,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 28.841,
+    "year": 2020
+   }
+  },
+  "ZMB": {
+   "name": "Zambia",
+   "gdp_usd": {
+    "value": 31278084482.351,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 4447.997,
+    "year": 2025
+   },
+   "population": {
+    "value": 21913874,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 64.168,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 72.702,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 70.169,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 10.287,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 18.83,
+    "year": 2024
+   },
+   "informal_pct": {
+    "value": 39.642,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 47.147,
+    "year": 2020
+   }
+  },
+  "ZWE": {
+   "name": "Zimbabwe",
+   "gdp_usd": {
+    "value": 48763723498.033,
+    "year": 2025
+   },
+   "gdp_per_person_ppp": {
+    "value": 6485.388,
+    "year": 2025
+   },
+   "population": {
+    "value": 16950795,
+    "year": 2025
+   },
+   "statistics_score": {
+    "value": 66.802,
+    "year": 2024
+   },
+   "account_pct": {
+    "value": 49.522,
+    "year": 2024
+   },
+   "vulnerable_jobs_pct": {
+    "value": 68.214,
+    "year": 2025
+   },
+   "health_out_of_pocket_pct": {
+    "value": 10.635,
+    "year": 2023
+   },
+   "tax_pct_gdp": {
+    "value": 7.215,
+    "year": 2018
+   },
+   "informal_pct": {
+    "value": 60.429,
+    "year": 2020
+   },
+   "informal_pct_alt": {
+    "value": 62.234,
+    "year": 2020
+   }
+  }
+ }
+}

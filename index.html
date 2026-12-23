@@ -8,7 +8,7 @@
 <!-- Open Graph / social — the Opacity Index press card -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Universe of Finance">
-<meta property="og:title" content="The Opacity Index — ~60% of global transaction throughput is too opaque to verify">
+<meta property="og:title" content="The Opacity Index — ~70% of global transaction throughput is too opaque to verify">
 <meta property="og:description" content="Open ledgers report every transaction in seconds. TradFi reports itself in quarters and estimates. The Opacity Index scores every system 0–100 on how measurable it is at all.">
 <meta property="og:image" content="https://quackstra.github.io/universe-of-finance/assets/opacity-og.png">
 <meta property="og:image:width" content="1200">
@@ -16,7 +16,7 @@
 <meta property="og:url" content="https://quackstra.github.io/universe-of-finance/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The Opacity Index — Universe of Finance">
-<meta name="twitter:description" content="~60% of the world's transaction throughput flows through systems too opaque to independently verify.">
+<meta name="twitter:description" content="~70% of the world's transaction throughput flows through systems too opaque to independently verify.">
 <meta name="twitter:image" content="https://quackstra.github.io/universe-of-finance/assets/opacity-og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -419,6 +419,19 @@ tbody td {
 .op-legend { display: flex; gap: 16px; flex-wrap: wrap; margin: 14px 0 4px; font-size: 0.78rem; color: var(--muted); }
 .op-legend span { display: inline-flex; align-items: center; gap: 6px; }
 .op-legend i { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+/* ─── Opacity Risk Index ─── */
+.or-track { height: 12px; min-width: 200px; background: rgba(255,255,255,0.05); border-radius: 0 4px 4px 0; }
+.or-fill { height: 100%; background: var(--accent-blue); border-radius: 0 4px 4px 0; }
+.or-fill.lo { background: #64748b; }
+.or-legend { display: flex; gap: 18px; font-size: 0.78rem; color: var(--muted); margin-bottom: 12px; }
+.or-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.or-legend i { width: 11px; height: 11px; border-radius: 3px; background: var(--accent-blue); }
+.or-legend i.lo { background: #64748b; }
+.or-pair { margin-bottom: 16px; max-width: 720px; }
+.or-line { display: grid; grid-template-columns: 170px 1fr 48px; gap: 12px; align-items: center; margin-bottom: 2px; font-size: 0.85rem; }
+.or-line b { font-family: var(--mono); font-size: 0.82rem; text-align: right; }
+@media (max-width: 600px) { .or-line { grid-template-columns: 120px 1fr 44px; } .or-track { min-width: 0; } }
 
 /* ─── Split Screen: Measured vs Estimated ─── */
 .split-axis { position: relative; height: 20px; margin: 0 0 4px; font-family: var(--mono);
@@ -1035,6 +1048,7 @@ nav .nav-links a:hover { color: var(--text); }
     <ul class="nav-links">
       <li><a href="#leaderboard">Leaderboard</a></li>
       <li><a href="#opacity">Opacity</a></li>
+      <li><a href="#opacity-risk">Risk</a></li>
       <li><a href="reports/index.html">Reports</a></li>
       <li><a href="#ttr">TTR</a></li>
       <li><a href="#mest-cascade">MEST</a></li>
@@ -1168,6 +1182,34 @@ nav .nav-links a:hover { color: var(--text); }
       and its cited source — <strong>challenge one via PR</strong> with public, citable evidence.
       Rubric v1.0 · CC&nbsp;BY&nbsp;4.0.
     </p>
+  </div>
+</section>
+
+<!-- ═══════ OPACITY RISK INDEX ═══════ -->
+<section id="opacity-risk">
+  <div class="container">
+    <h2>Opacity Risk Index <span class="muted" style="font-size:0.9rem;font-weight:500;">v0.1, experimental</span></h2>
+    <p class="section-subtitle">
+      Who is most exposed when money can't be seen? The score combines how much activity goes
+      unrecorded with how little protection people have. It ranks exposure. It does not measure damage.
+      <a href="opacity-risk/" style="color:var(--accent-blue);">Method and limits</a>
+    </p>
+    <div class="op-hero-stat">
+      <span class="big">12–17%</span>
+      <span class="txt">of world GDP is estimated to go unrecorded. That is activity, not loss: much of it is ordinary work.</span>
+    </div>
+    <div class="op-controls" id="orControls"></div>
+    <p class="muted" id="orNote" style="font-size:0.85rem;margin:0 0 10px;"></p>
+    <div style="overflow-x:auto;">
+      <table class="op-table">
+        <thead><tr><th>#</th><th>Country</th><th id="orBarHead"></th><th style="text-align:right" id="orValueHead"></th><th id="orRangeHead"></th></tr></thead>
+        <tbody id="orBody"><tr><td colspan="5" class="muted">loading…</td></tr></tbody>
+      </table>
+    </div>
+    <h3 style="margin:36px 0 4px;">Adults with no financial account</h3>
+    <p class="muted" style="font-size:0.85rem;margin:0 0 14px;">Their money leaves little record they can use as proof. World, 2024.</p>
+    <div class="or-legend"><span><i class="hi"></i>More exposed group</span><span><i class="lo"></i>Comparison group</span></div>
+    <div id="orGroups"></div>
   </div>
 </section>
 
@@ -1586,7 +1628,7 @@ const INSIGHTS = [
   { icon:"&#128201;", text:"Recessions barely move the number \u2014 2020 saw only a -0.3% dip before roaring back." },
   { icon:"&#9939;&#65039;", text:"Crypto\u2019s MEST advantage: 60\u201380% fewer state changes per transaction than traditional rails." },
   { icon:"&#127470;&#127475;", text:"India is 5\u00d7 overweight in TPS vs GDP \u2014 the most transaction-dense large economy." },
-  { icon:"&#128274;", text:"~60% of categorised throughput flows through systems scoring 60+ on the Opacity Index \u2014 measured self-servingly, on a lag, or not at all." },
+  { icon:"&#128274;", text:"~70% of categorised throughput flows through systems scoring 60+ on the Opacity Index \u2014 measured self-servingly, on a lag, or not at all." },
   { icon:"&#9201;&#65039;", text:"The freshness gap: open ledgers report every transaction in seconds; the estimated majority was last refreshed in 2024 \u2014 ~560+ days stale and counting." },
   { icon:"&#128262;", text:"The most measurable systems on Earth are Pix (Brazil, opacity 24) and UPI (India, opacity 30) \u2014 real-time, centrally published, independently checkable." },
 ];
@@ -2415,8 +2457,8 @@ window.OpacityIndex = (function () {
       </tr>`).join("");
   }
   function renderHero() {
-    const tot = cats.reduce((a, c) => a + c.tps, 0);
-    const op60 = cats.filter((c) => c.opacity >= 60).reduce((a, c) => a + c.tps, 0);
+    const tot = cats.reduce((a, c) => a + c.net_tps, 0);
+    const op60 = cats.filter((c) => c.opacity >= 60).reduce((a, c) => a + c.net_tps, 0);
     const pct = tot ? Math.round((op60 / tot) * 100) : 0;
     const el = document.getElementById("opHeadlinePct");
     if (el) el.textContent = pct + "%";
@@ -2471,6 +2513,62 @@ window.OpacityIndex = (function () {
 })();
 
 document.addEventListener("DOMContentLoaded", () => window.OpacityIndex.start());
+
+/* ═══════ OPACITY RISK INDEX ═══════ reads data/opacity_risk.json (tools/opacity_risk.py) */
+window.OpacityRisk = (function () {
+  const pts = (v) => (v > 0 ? "+" : "") + v.toFixed(1);
+  const usd = (v) => v >= 1000 ? "$" + (v / 1000).toFixed(1) + "T" : "$" + Math.round(v) + "B";
+  const VIEWS = {
+    peer: { tab: "Worse than income predicts", bar: "Points above income peers", value: "Gap", range: "90% range",
+      note: "The fairest comparison. Countries of 5 million or more, leaving out any with inputs from before 2020.",
+      get: (d) => d.peer_gap, show: (d) => pts(d.peer_gap), span: (d) => d.peer_gap_range.map(pts).join(" to "),
+      keep: (d) => d.population >= 5e6 && !d.old_inputs.length },
+    score: { tab: "Highest score", bar: "Score (0–100)", value: "Score", range: "Rank, 90% range",
+      note: "Tracks poverty closely (rank correlation 0.89), so read it as a list of need, not of blame.",
+      get: (d) => d.score, show: (d) => d.score.toFixed(1), span: (d) => d.rank_range.join(" to "), keep: () => true },
+    people: { tab: "Most people exposed", bar: "Share of score × population", value: "Share", range: "Score",
+      note: "Score times population, as a share of all scored countries.",
+      get: (d) => d.share_of_people_weighted_risk_pct, show: (d) => d.share_of_people_weighted_risk_pct.toFixed(1) + "%",
+      span: (d) => d.score.toFixed(1), keep: () => true },
+    hidden: { tab: "Most hidden dollars", bar: "Unrecorded output a year", value: "Output", range: "Lost tax, upper bound",
+      note: "Large economies lead because they are large. The tax figure assumes all of it owes tax, which it does not.",
+      get: (d) => d.hidden_output_usd_bn, show: (d) => usd(d.hidden_output_usd_bn),
+      span: (d) => d.lost_tax_ceiling_usd_bn == null ? "no data" : usd(d.lost_tax_ceiling_usd_bn), keep: () => true },
+  };
+  const PAIRS = [["age_15_24", "Aged 15–24", "age_25_plus", "25 and over"],
+    ["primary_or_less", "Primary school or less", "secondary_plus", "Secondary or more"],
+    ["poorest_40", "Poorest 40%", "richest_60", "Richest 60%"], ["women", "Women", "men", "Men"]];
+  let rows = [], view = "peer";
+  const set = (id, html) => { document.getElementById(id).innerHTML = html; };
+  function render() {
+    const v = VIEWS[view];
+    const top = rows.filter(v.keep).sort((a, b) => v.get(b) - v.get(a)).slice(0, 12);
+    const max = v.get(top[0]);
+    set("orNote", v.note); set("orBarHead", v.bar); set("orValueHead", v.value); set("orRangeHead", v.range);
+    set("orControls", Object.entries(VIEWS).map(([k, x]) =>
+      `<button class="op-sort-btn${k === view ? " active" : ""}" aria-pressed="${k === view}" data-view="${k}">${x.tab}</button>`).join(""));
+    set("orBody", top.map((d, i) => `<tr title="${d.name}: ${v.show(d)}${d.old_inputs.length ? ". Old inputs: " + d.old_inputs.join(", ") : ""}">
+      <td class="muted">${i + 1}</td><td class="op-row-name">${d.name}${d.old_inputs.length ? ' <span class="muted">(old data)</span>' : ""}</td>
+      <td><div class="or-track"><div class="or-fill" style="width:${100 * v.get(d) / max}%"></div></div></td>
+      <td class="op-score">${v.show(d)}</td><td class="muted" style="white-space:nowrap">${v.span(d)}</td></tr>`).join(""));
+  }
+  async function start() {
+    try {
+      const r = await fetch("data/opacity_risk.json", { cache: "no-store" });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const data = await r.json(), world = data.no_account_pct_by_group.World;
+      rows = data.countries; render();
+      const line = (key, label, cls) => `<div class="or-line" title="${label}: ${world[key]}% have no account"><span>${label}</span>` +
+        `<div class="or-track"><div class="or-fill ${cls}" style="width:${world[key] * 2}%"></div></div><b>${Math.round(world[key])}%</b></div>`;
+      set("orGroups", PAIRS.map(([a, la, b, lb]) => `<div class="or-pair">${line(a, la, "")}${line(b, lb, "lo")}</div>`).join(""));
+    } catch (e) { set("orBody", '<tr><td colspan="5" class="muted">opacity risk index unavailable</td></tr>'); }
+    document.getElementById("orControls").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-view]"); if (b) { view = b.dataset.view; render(); }
+    });
+  }
+  return { start };
+})();
+document.addEventListener("DOMContentLoaded", () => window.OpacityRisk.start());
 
 /* ═══════ SPLIT SCREEN — Measured vs Estimated ═══════
  * The flagship exhibit: live/lagged exact feeds (left) and estimated categories (right)

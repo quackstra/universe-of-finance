@@ -1,0 +1,2937 @@
+{
+ "version": "0.1",
+ "generated_by": "tools/opacity_risk.py",
+ "status": "Experimental. Scores rank exposure to unseen activity. They do not measure damage.",
+ "coverage": {
+  "countries": 142,
+  "population_pct": 95.4,
+  "largest_unscored": [
+   "Iraq",
+   "Afghanistan",
+   "Yemen, Rep.",
+   "Uzbekistan",
+   "Venezuela, RB",
+   "Korea, Dem. People's Rep.",
+   "Syrian Arab Republic",
+   "Somalia, Fed. Rep."
+  ]
+ },
+ "hidden_output": {
+  "world_bank_dge": {
+   "countries": 156,
+   "usd_tn": 17.3,
+   "pct_gdp": 14.9
+  },
+  "world_bank_mimic": {
+   "countries": 157,
+   "usd_tn": 20.2,
+   "pct_gdp": 17.4
+  },
+  "ey_2023_pct_gdp": 11.8
+ },
+ "lost_tax": {
+  "domestic_ceiling_usd_tn": 2.32,
+  "domestic_countries": 130,
+  "domestic_basis": "Hidden output times each country's tax-to-GDP ratio. An upper bound: much of this activity legally owes little or nothing.",
+  "cross_border_usd_bn": 492,
+  "cross_border_source": "Tax Justice Network, State of Tax Justice 2024 (separate licence, not CC BY)"
+ },
+ "tests": {
+  "rank_correlation_with_low_income": 0.89,
+  "peer_gap_correlation_with_low_income": 0.12,
+  "draws": 1000,
+  "peer_gap_sign_holds_in_90pct_of_draws": 106
+ },
+ "no_account_pct_by_group": {
+  "World": {
+   "women": 24.0,
+   "men": 19.6,
+   "poorest_40": 27.8,
+   "richest_60": 17.8,
+   "age_15_24": 32.6,
+   "age_25_plus": 18.9,
+   "primary_or_less": 31.2,
+   "secondary_plus": 14.8
+  },
+  "Sub-Saharan Africa": {
+   "women": 47.7,
+   "men": 35.6,
+   "poorest_40": 52.8,
+   "richest_60": 34.6,
+   "age_15_24": 51.8,
+   "age_25_plus": 36.6,
+   "primary_or_less": 55.8,
+   "secondary_plus": 24.7
+  },
+  "South Asia": {
+   "women": 17.1,
+   "men": 15.2,
+   "poorest_40": 19.2,
+   "richest_60": 14.0,
+   "age_15_24": 21.8,
+   "age_25_plus": 14.0,
+   "primary_or_less": 16.8,
+   "secondary_plus": 14.9
+  }
+ },
+ "countries": [
+  {
+   "code": "CAF",
+   "name": "Central African Republic",
+   "population": 5513282,
+   "old_inputs": [
+    "account_pct (2017)"
+   ],
+   "score": 92.4,
+   "rank": 1,
+   "rank_range": [
+    1,
+    2
+   ],
+   "peer_gap": 11.2,
+   "peer_gap_range": [
+    4.4,
+    12.1
+   ],
+   "share_of_people_weighted_risk_pct": 0.16,
+   "hidden_output_usd_bn": 2.2,
+   "lost_tax_ceiling_usd_bn": 0.11
+  },
+  {
+   "code": "TCD",
+   "name": "Chad",
+   "population": 21003705,
+   "old_inputs": [],
+   "score": 85.7,
+   "rank": 2,
+   "rank_range": [
+    1,
+    3
+   ],
+   "peer_gap": 10.7,
+   "peer_gap_range": [
+    9.5,
+    12.7
+   ],
+   "share_of_people_weighted_risk_pct": 0.58,
+   "hidden_output_usd_bn": 7.8,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "COD",
+   "name": "Congo, Dem. Rep.",
+   "population": 112832473,
+   "old_inputs": [],
+   "score": 85.1,
+   "rank": 3,
+   "rank_range": [
+    2,
+    6
+   ],
+   "peer_gap": 2.8,
+   "peer_gap_range": [
+    -1.5,
+    4.0
+   ],
+   "share_of_people_weighted_risk_pct": 3.1,
+   "hidden_output_usd_bn": 39.1,
+   "lost_tax_ceiling_usd_bn": 4.17
+  },
+  {
+   "code": "BDI",
+   "name": "Burundi",
+   "population": 14390003,
+   "old_inputs": [
+    "account_pct (2014)"
+   ],
+   "score": 81.6,
+   "rank": 4,
+   "rank_range": [
+    3,
+    10
+   ],
+   "peer_gap": -8.3,
+   "peer_gap_range": [
+    -12.3,
+    -4.7
+   ],
+   "share_of_people_weighted_risk_pct": 0.38,
+   "hidden_output_usd_bn": 1.3,
+   "lost_tax_ceiling_usd_bn": 0.17
+  },
+  {
+   "code": "COM",
+   "name": "Comoros",
+   "population": 882847,
+   "old_inputs": [],
+   "score": 81.4,
+   "rank": 5,
+   "rank_range": [
+    4,
+    16
+   ],
+   "peer_gap": 13.3,
+   "peer_gap_range": [
+    4.1,
+    15.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.02,
+   "hidden_output_usd_bn": 0.7,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "LBR",
+   "name": "Liberia",
+   "population": 5731206,
+   "old_inputs": [],
+   "score": 80.8,
+   "rank": 6,
+   "rank_range": [
+    3,
+    9
+   ],
+   "peer_gap": -1.0,
+   "peer_gap_range": [
+    -4.0,
+    2.7
+   ],
+   "share_of_people_weighted_risk_pct": 0.15,
+   "hidden_output_usd_bn": 2.1,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "GIN",
+   "name": "Guinea",
+   "population": 15099727,
+   "old_inputs": [],
+   "score": 80.7,
+   "rank": 7,
+   "rank_range": [
+    3,
+    10
+   ],
+   "peer_gap": 23.4,
+   "peer_gap_range": [
+    19.3,
+    27.6
+   ],
+   "share_of_people_weighted_risk_pct": 0.39,
+   "hidden_output_usd_bn": 12.9,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "SLE",
+   "name": "Sierra Leone",
+   "population": 8819794,
+   "old_inputs": [],
+   "score": 80.4,
+   "rank": 8,
+   "rank_range": [
+    5,
+    8
+   ],
+   "peer_gap": 9.9,
+   "peer_gap_range": [
+    8.5,
+    10.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.23,
+   "hidden_output_usd_bn": 2.8,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "SDN",
+   "name": "Sudan",
+   "population": 51662147,
+   "old_inputs": [
+    "account_pct (2014)"
+   ],
+   "score": 76.5,
+   "rank": 9,
+   "rank_range": [
+    6,
+    24
+   ],
+   "peer_gap": -3.5,
+   "peer_gap_range": [
+    -12.2,
+    2.2
+   ],
+   "share_of_people_weighted_risk_pct": 1.27,
+   "hidden_output_usd_bn": 16.8,
+   "lost_tax_ceiling_usd_bn": 1.24
+  },
+  {
+   "code": "MDG",
+   "name": "Madagascar",
+   "population": 32740678,
+   "old_inputs": [],
+   "score": 75.9,
+   "rank": 10,
+   "rank_range": [
+    6,
+    16
+   ],
+   "peer_gap": -6.1,
+   "peer_gap_range": [
+    -8.2,
+    -2.6
+   ],
+   "share_of_people_weighted_risk_pct": 0.8,
+   "hidden_output_usd_bn": 7.0,
+   "lost_tax_ceiling_usd_bn": 0.76
+  },
+  {
+   "code": "AGO",
+   "name": "Angola",
+   "population": 39040039,
+   "old_inputs": [
+    "account_pct (2014)"
+   ],
+   "score": 75.4,
+   "rank": 11,
+   "rank_range": [
+    10,
+    16
+   ],
+   "peer_gap": 23.0,
+   "peer_gap_range": [
+    19.9,
+    25.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.95,
+   "hidden_output_usd_bn": 49.0,
+   "lost_tax_ceiling_usd_bn": 3.72
+  },
+  {
+   "code": "NGA",
+   "name": "Nigeria",
+   "population": 237527782,
+   "old_inputs": [],
+   "score": 75.2,
+   "rank": 12,
+   "rank_range": [
+    4,
+    18
+   ],
+   "peer_gap": 21.6,
+   "peer_gap_range": [
+    17.0,
+    27.0
+   ],
+   "share_of_people_weighted_risk_pct": 5.76,
+   "hidden_output_usd_bn": 159.6,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "NER",
+   "name": "Niger",
+   "population": 27917831,
+   "old_inputs": [],
+   "score": 74.2,
+   "rank": 13,
+   "rank_range": [
+    10,
+    19
+   ],
+   "peer_gap": -5.8,
+   "peer_gap_range": [
+    -9.4,
+    -3.9
+   ],
+   "share_of_people_weighted_risk_pct": 0.67,
+   "hidden_output_usd_bn": 7.6,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "COG",
+   "name": "Congo, Rep.",
+   "population": 6484437,
+   "old_inputs": [],
+   "score": 74.0,
+   "rank": 14,
+   "rank_range": [
+    7,
+    21
+   ],
+   "peer_gap": 15.5,
+   "peer_gap_range": [
+    12.4,
+    21.5
+   ],
+   "share_of_people_weighted_risk_pct": 0.15,
+   "hidden_output_usd_bn": 6.3,
+   "lost_tax_ceiling_usd_bn": 0.41
+  },
+  {
+   "code": "NIC",
+   "name": "Nicaragua",
+   "population": 7007502,
+   "old_inputs": [],
+   "score": 73.3,
+   "rank": 15,
+   "rank_range": [
+    11,
+    24
+   ],
+   "peer_gap": 19.2,
+   "peer_gap_range": [
+    13.7,
+    22.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.17,
+   "hidden_output_usd_bn": 9.0,
+   "lost_tax_ceiling_usd_bn": 1.8
+  },
+  {
+   "code": "KHM",
+   "name": "Cambodia",
+   "population": 17847982,
+   "old_inputs": [],
+   "score": 72.1,
+   "rank": 16,
+   "rank_range": [
+    11,
+    18
+   ],
+   "peer_gap": 16.5,
+   "peer_gap_range": [
+    14.7,
+    19.9
+   ],
+   "share_of_people_weighted_risk_pct": 0.42,
+   "hidden_output_usd_bn": 17.9,
+   "lost_tax_ceiling_usd_bn": 2.19
+  },
+  {
+   "code": "NPL",
+   "name": "Nepal",
+   "population": 29618118,
+   "old_inputs": [],
+   "score": 71.2,
+   "rank": 17,
+   "rank_range": [
+    13,
+    25
+   ],
+   "peer_gap": 9.7,
+   "peer_gap_range": [
+    6.0,
+    12.6
+   ],
+   "share_of_people_weighted_risk_pct": 0.68,
+   "hidden_output_usd_bn": 14.2,
+   "lost_tax_ceiling_usd_bn": 1.98
+  },
+  {
+   "code": "BEN",
+   "name": "Benin",
+   "population": 14814460,
+   "old_inputs": [],
+   "score": 70.2,
+   "rank": 18,
+   "rank_range": [
+    14,
+    30
+   ],
+   "peer_gap": 7.3,
+   "peer_gap_range": [
+    2.2,
+    10.1
+   ],
+   "share_of_people_weighted_risk_pct": 0.34,
+   "hidden_output_usd_bn": 12.3,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "MRT",
+   "name": "Mauritania",
+   "population": 5315065,
+   "old_inputs": [],
+   "score": 69.6,
+   "rank": 19,
+   "rank_range": [
+    16,
+    30
+   ],
+   "peer_gap": 11.9,
+   "peer_gap_range": [
+    7.3,
+    14.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.12,
+   "hidden_output_usd_bn": 3.8,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "HND",
+   "name": "Honduras",
+   "population": 11005850,
+   "old_inputs": [],
+   "score": 69.4,
+   "rank": 20,
+   "rank_range": [
+    16,
+    30
+   ],
+   "peer_gap": 12.3,
+   "peer_gap_range": [
+    7.4,
+    15.6
+   ],
+   "share_of_people_weighted_risk_pct": 0.25,
+   "hidden_output_usd_bn": 17.2,
+   "lost_tax_ceiling_usd_bn": 2.58
+  },
+  {
+   "code": "AZE",
+   "name": "Azerbaijan",
+   "population": 10243620,
+   "old_inputs": [],
+   "score": 69.1,
+   "rank": 21,
+   "rank_range": [
+    9,
+    26
+   ],
+   "peer_gap": 33.4,
+   "peer_gap_range": [
+    31.2,
+    40.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.23,
+   "hidden_output_usd_bn": 29.7,
+   "lost_tax_ceiling_usd_bn": 5.13
+  },
+  {
+   "code": "TJK",
+   "name": "Tajikistan",
+   "population": 10786734,
+   "old_inputs": [],
+   "score": 68.9,
+   "rank": 22,
+   "rank_range": [
+    16,
+    42
+   ],
+   "peer_gap": 6.7,
+   "peer_gap_range": [
+    -4.0,
+    11.2
+   ],
+   "share_of_people_weighted_risk_pct": 0.24,
+   "hidden_output_usd_bn": 7.6,
+   "lost_tax_ceiling_usd_bn": 0.81
+  },
+  {
+   "code": "TGO",
+   "name": "Togo",
+   "population": 8591626,
+   "old_inputs": [],
+   "score": 68.7,
+   "rank": 23,
+   "rank_range": [
+    19,
+    31
+   ],
+   "peer_gap": -0.1,
+   "peer_gap_range": [
+    -4.5,
+    2.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.19,
+   "hidden_output_usd_bn": 3.7,
+   "lost_tax_ceiling_usd_bn": 0.52
+  },
+  {
+   "code": "GMB",
+   "name": "Gambia, The",
+   "population": 2822093,
+   "old_inputs": [],
+   "score": 68.2,
+   "rank": 24,
+   "rank_range": [
+    18,
+    28
+   ],
+   "peer_gap": -2.3,
+   "peer_gap_range": [
+    -4.3,
+    0.2
+   ],
+   "share_of_people_weighted_risk_pct": 0.06,
+   "hidden_output_usd_bn": 1.1,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "PAK",
+   "name": "Pakistan",
+   "population": 255219554,
+   "old_inputs": [],
+   "score": 67.3,
+   "rank": 25,
+   "rank_range": [
+    22,
+    31
+   ],
+   "peer_gap": 7.0,
+   "peer_gap_range": [
+    3.6,
+    8.5
+   ],
+   "share_of_people_weighted_risk_pct": 5.54,
+   "hidden_output_usd_bn": 129.2,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "GTM",
+   "name": "Guatemala",
+   "population": 18687881,
+   "old_inputs": [],
+   "score": 66.5,
+   "rank": 26,
+   "rank_range": [
+    18,
+    40
+   ],
+   "peer_gap": 21.1,
+   "peer_gap_range": [
+    13.2,
+    26.1
+   ],
+   "share_of_people_weighted_risk_pct": 0.4,
+   "hidden_output_usd_bn": 56.8,
+   "lost_tax_ceiling_usd_bn": 6.61
+  },
+  {
+   "code": "TZA",
+   "name": "Tanzania",
+   "population": 70545865,
+   "old_inputs": [],
+   "score": 65.7,
+   "rank": 27,
+   "rank_range": [
+    17,
+    34
+   ],
+   "peer_gap": -1.5,
+   "peer_gap_range": [
+    -4.6,
+    4.2
+   ],
+   "share_of_people_weighted_risk_pct": 1.49,
+   "hidden_output_usd_bn": 39.1,
+   "lost_tax_ceiling_usd_bn": 4.48
+  },
+  {
+   "code": "MLI",
+   "name": "Mali",
+   "population": 25198821,
+   "old_inputs": [],
+   "score": 65.3,
+   "rank": 28,
+   "rank_range": [
+    22,
+    30
+   ],
+   "peer_gap": -6.2,
+   "peer_gap_range": [
+    -7.5,
+    -2.9
+   ],
+   "share_of_people_weighted_risk_pct": 0.53,
+   "hidden_output_usd_bn": 9.6,
+   "lost_tax_ceiling_usd_bn": 1.14
+  },
+  {
+   "code": "CMR",
+   "name": "Cameroon",
+   "population": 29879337,
+   "old_inputs": [],
+   "score": 64.5,
+   "rank": 29,
+   "rank_range": [
+    25,
+    38
+   ],
+   "peer_gap": 2.0,
+   "peer_gap_range": [
+    -2.4,
+    4.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.62,
+   "hidden_output_usd_bn": 16.6,
+   "lost_tax_ceiling_usd_bn": 1.88
+  },
+  {
+   "code": "ETH",
+   "name": "Ethiopia",
+   "population": 135472051,
+   "old_inputs": [],
+   "score": 63.6,
+   "rank": 30,
+   "rank_range": [
+    18,
+    37
+   ],
+   "peer_gap": -7.4,
+   "peer_gap_range": [
+    -10.7,
+    -0.1
+   ],
+   "share_of_people_weighted_risk_pct": 2.78,
+   "hidden_output_usd_bn": 28.7,
+   "lost_tax_ceiling_usd_bn": 0.98
+  },
+  {
+   "code": "BOL",
+   "name": "Bolivia",
+   "population": 12581843,
+   "old_inputs": [],
+   "score": 63.6,
+   "rank": 31,
+   "rank_range": [
+    24,
+    37
+   ],
+   "peer_gap": 15.3,
+   "peer_gap_range": [
+    12.0,
+    19.7
+   ],
+   "share_of_people_weighted_risk_pct": 0.26,
+   "hidden_output_usd_bn": 35.5,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "ZWE",
+   "name": "Zimbabwe",
+   "population": 16950795,
+   "old_inputs": [],
+   "score": 62.7,
+   "rank": 32,
+   "rank_range": [
+    22,
+    40
+   ],
+   "peer_gap": 2.1,
+   "peer_gap_range": [
+    -3.1,
+    8.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.34,
+   "hidden_output_usd_bn": 29.5,
+   "lost_tax_ceiling_usd_bn": 2.13
+  },
+  {
+   "code": "LAO",
+   "name": "Lao PDR",
+   "population": 7873046,
+   "old_inputs": [],
+   "score": 62.3,
+   "rank": 33,
+   "rank_range": [
+    21,
+    42
+   ],
+   "peer_gap": 10.2,
+   "peer_gap_range": [
+    5.8,
+    17.3
+   ],
+   "share_of_people_weighted_risk_pct": 0.16,
+   "hidden_output_usd_bn": 3.7,
+   "lost_tax_ceiling_usd_bn": 0.44
+  },
+  {
+   "code": "DZA",
+   "name": "Algeria",
+   "population": 47435312,
+   "old_inputs": [],
+   "score": 62.3,
+   "rank": 34,
+   "rank_range": [
+    25,
+    44
+   ],
+   "peer_gap": 20.5,
+   "peer_gap_range": [
+    15.6,
+    25.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.95,
+   "hidden_output_usd_bn": 79.4,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "MMR",
+   "name": "Myanmar",
+   "population": 54850648,
+   "old_inputs": [],
+   "score": 62.1,
+   "rank": 35,
+   "rank_range": [
+    6,
+    40
+   ],
+   "peer_gap": 0.2,
+   "peer_gap_range": [
+    -3.3,
+    17.9
+   ],
+   "share_of_people_weighted_risk_pct": 1.1,
+   "hidden_output_usd_bn": 18.7,
+   "lost_tax_ceiling_usd_bn": 1.12
+  },
+  {
+   "code": "CIV",
+   "name": "Cote d'Ivoire",
+   "population": 32711547,
+   "old_inputs": [],
+   "score": 61.3,
+   "rank": 36,
+   "rank_range": [
+    31,
+    42
+   ],
+   "peer_gap": 4.9,
+   "peer_gap_range": [
+    0.6,
+    6.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.65,
+   "hidden_output_usd_bn": 37.6,
+   "lost_tax_ceiling_usd_bn": 4.9
+  },
+  {
+   "code": "BTN",
+   "name": "Bhutan",
+   "population": 796682,
+   "old_inputs": [
+    "account_pct (2014)"
+   ],
+   "score": 61.1,
+   "rank": 37,
+   "rank_range": [
+    26,
+    45
+   ],
+   "peer_gap": 20.4,
+   "peer_gap_range": [
+    15.4,
+    26.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.02,
+   "hidden_output_usd_bn": 0.8,
+   "lost_tax_ceiling_usd_bn": 0.1
+  },
+  {
+   "code": "BGD",
+   "name": "Bangladesh",
+   "population": 175686899,
+   "old_inputs": [],
+   "score": 60.0,
+   "rank": 38,
+   "rank_range": [
+    31,
+    41
+   ],
+   "peer_gap": 7.5,
+   "peer_gap_range": [
+    5.7,
+    11.9
+   ],
+   "share_of_people_weighted_risk_pct": 3.4,
+   "hidden_output_usd_bn": 117.4,
+   "lost_tax_ceiling_usd_bn": 8.97
+  },
+  {
+   "code": "BFA",
+   "name": "Burkina Faso",
+   "population": 24074580,
+   "old_inputs": [],
+   "score": 58.8,
+   "rank": 39,
+   "rank_range": [
+    34,
+    42
+   ],
+   "peer_gap": -15.1,
+   "peer_gap_range": [
+    -17.3,
+    -11.9
+   ],
+   "share_of_people_weighted_risk_pct": 0.46,
+   "hidden_output_usd_bn": 8.5,
+   "lost_tax_ceiling_usd_bn": 1.59
+  },
+  {
+   "code": "LBN",
+   "name": "Lebanon",
+   "population": 5849421,
+   "old_inputs": [],
+   "score": 58.7,
+   "rank": 40,
+   "rank_range": [
+    30,
+    52
+   ],
+   "peer_gap": 9.1,
+   "peer_gap_range": [
+    3.3,
+    14.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.11,
+   "hidden_output_usd_bn": 10.8,
+   "lost_tax_ceiling_usd_bn": 1.03
+  },
+  {
+   "code": "MWI",
+   "name": "Malawi",
+   "population": 22216120,
+   "old_inputs": [],
+   "score": 58.3,
+   "rank": 41,
+   "rank_range": [
+    34,
+    54
+   ],
+   "peer_gap": -24.1,
+   "peer_gap_range": [
+    -30.0,
+    -21.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.42,
+   "hidden_output_usd_bn": 5.6,
+   "lost_tax_ceiling_usd_bn": 0.87
+  },
+  {
+   "code": "UGA",
+   "name": "Uganda",
+   "population": 51384894,
+   "old_inputs": [],
+   "score": 56.3,
+   "rank": 42,
+   "rank_range": [
+    38,
+    48
+   ],
+   "peer_gap": -15.3,
+   "peer_gap_range": [
+    -17.7,
+    -11.5
+   ],
+   "share_of_people_weighted_risk_pct": 0.93,
+   "hidden_output_usd_bn": 20.1,
+   "lost_tax_ceiling_usd_bn": 2.53
+  },
+  {
+   "code": "SLV",
+   "name": "El Salvador",
+   "population": 6365503,
+   "old_inputs": [],
+   "score": 56.2,
+   "rank": 43,
+   "rank_range": [
+    39,
+    51
+   ],
+   "peer_gap": 9.6,
+   "peer_gap_range": [
+    5.2,
+    12.7
+   ],
+   "share_of_people_weighted_risk_pct": 0.12,
+   "hidden_output_usd_bn": 14.9,
+   "lost_tax_ceiling_usd_bn": 3.26
+  },
+  {
+   "code": "PAN",
+   "name": "Panama",
+   "population": 4571189,
+   "old_inputs": [],
+   "score": 55.4,
+   "rank": 44,
+   "rank_range": [
+    36,
+    48
+   ],
+   "peer_gap": 29.0,
+   "peer_gap_range": [
+    25.9,
+    34.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.08,
+   "hidden_output_usd_bn": 39.9,
+   "lost_tax_ceiling_usd_bn": 3.08
+  },
+  {
+   "code": "GAB",
+   "name": "Gabon",
+   "population": 2593130,
+   "old_inputs": [],
+   "score": 54.9,
+   "rank": 45,
+   "rank_range": [
+    42,
+    53
+   ],
+   "peer_gap": 16.5,
+   "peer_gap_range": [
+    12.6,
+    18.9
+   ],
+   "share_of_people_weighted_risk_pct": 0.05,
+   "hidden_output_usd_bn": 10.9,
+   "lost_tax_ceiling_usd_bn": 1.04
+  },
+  {
+   "code": "GEO",
+   "name": "Georgia",
+   "population": 3935766,
+   "old_inputs": [],
+   "score": 54.7,
+   "rank": 46,
+   "rank_range": [
+    32,
+    60
+   ],
+   "peer_gap": 21.4,
+   "peer_gap_range": [
+    13.6,
+    29.1
+   ],
+   "share_of_people_weighted_risk_pct": 0.07,
+   "hidden_output_usd_bn": 23.0,
+   "lost_tax_ceiling_usd_bn": 5.2
+  },
+  {
+   "code": "ZMB",
+   "name": "Zambia",
+   "population": 21913874,
+   "old_inputs": [],
+   "score": 54.3,
+   "rank": 47,
+   "rank_range": [
+    39,
+    61
+   ],
+   "peer_gap": -13.0,
+   "peer_gap_range": [
+    -18.1,
+    -7.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.38,
+   "hidden_output_usd_bn": 12.4,
+   "lost_tax_ceiling_usd_bn": 2.33
+  },
+  {
+   "code": "MDA",
+   "name": "Moldova",
+   "population": 2377108,
+   "old_inputs": [],
+   "score": 53.0,
+   "rank": 48,
+   "rank_range": [
+    42,
+    68
+   ],
+   "peer_gap": 12.5,
+   "peer_gap_range": [
+    1.9,
+    17.3
+   ],
+   "share_of_people_weighted_risk_pct": 0.04,
+   "hidden_output_usd_bn": 8.7,
+   "lost_tax_ceiling_usd_bn": 1.64
+  },
+  {
+   "code": "MOZ",
+   "name": "Mozambique",
+   "population": 35631653,
+   "old_inputs": [],
+   "score": 52.6,
+   "rank": 49,
+   "rank_range": [
+    36,
+    62
+   ],
+   "peer_gap": -31.9,
+   "peer_gap_range": [
+    -35.0,
+    -24.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.6,
+   "hidden_output_usd_bn": 6.1,
+   "lost_tax_ceiling_usd_bn": 1.32
+  },
+  {
+   "code": "GHA",
+   "name": "Ghana",
+   "population": 35064272,
+   "old_inputs": [],
+   "score": 52.5,
+   "rank": 50,
+   "rank_range": [
+    45,
+    61
+   ],
+   "peer_gap": -3.0,
+   "peer_gap_range": [
+    -7.3,
+    -0.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.59,
+   "hidden_output_usd_bn": 40.6,
+   "lost_tax_ceiling_usd_bn": 5.03
+  },
+  {
+   "code": "SEN",
+   "name": "Senegal",
+   "population": 18931966,
+   "old_inputs": [],
+   "score": 52.3,
+   "rank": 51,
+   "rank_range": [
+    45,
+    59
+   ],
+   "peer_gap": -9.1,
+   "peer_gap_range": [
+    -14.2,
+    -4.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.32,
+   "hidden_output_usd_bn": 15.5,
+   "lost_tax_ceiling_usd_bn": 2.65
+  },
+  {
+   "code": "PER",
+   "name": "Peru",
+   "population": 34576665,
+   "old_inputs": [],
+   "score": 51.5,
+   "rank": 52,
+   "rank_range": [
+    41,
+    59
+   ],
+   "peer_gap": 10.0,
+   "peer_gap_range": [
+    6.1,
+    17.1
+   ],
+   "share_of_people_weighted_risk_pct": 0.57,
+   "hidden_output_usd_bn": 142.7,
+   "lost_tax_ceiling_usd_bn": 22.71
+  },
+  {
+   "code": "EGY",
+   "name": "Egypt, Arab Rep.",
+   "population": 118365995,
+   "old_inputs": [],
+   "score": 51.4,
+   "rank": 53,
+   "rank_range": [
+    46,
+    61
+   ],
+   "peer_gap": 11.1,
+   "peer_gap_range": [
+    6.5,
+    13.8
+   ],
+   "share_of_people_weighted_risk_pct": 1.96,
+   "hidden_output_usd_bn": 107.1,
+   "lost_tax_ceiling_usd_bn": 13.41
+  },
+  {
+   "code": "LKA",
+   "name": "Sri Lanka",
+   "population": 21756000,
+   "old_inputs": [],
+   "score": 50.7,
+   "rank": 54,
+   "rank_range": [
+    44,
+    61
+   ],
+   "peer_gap": 7.4,
+   "peer_gap_range": [
+    4.2,
+    12.3
+   ],
+   "share_of_people_weighted_risk_pct": 0.36,
+   "hidden_output_usd_bn": 35.8,
+   "lost_tax_ceiling_usd_bn": 3.53
+  },
+  {
+   "code": "ARM",
+   "name": "Armenia",
+   "population": 3086600,
+   "old_inputs": [],
+   "score": 50.6,
+   "rank": 55,
+   "rank_range": [
+    42,
+    62
+   ],
+   "peer_gap": 13.9,
+   "peer_gap_range": [
+    9.5,
+    20.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.05,
+   "hidden_output_usd_bn": 10.0,
+   "lost_tax_ceiling_usd_bn": 2.28
+  },
+  {
+   "code": "TUN",
+   "name": "Tunisia",
+   "population": 12348573,
+   "old_inputs": [],
+   "score": 50.3,
+   "rank": 56,
+   "rank_range": [
+    47,
+    62
+   ],
+   "peer_gap": 5.0,
+   "peer_gap_range": [
+    0.6,
+    8.6
+   ],
+   "share_of_people_weighted_risk_pct": 0.2,
+   "hidden_output_usd_bn": 18.7,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "MAR",
+   "name": "Morocco",
+   "population": 38430770,
+   "old_inputs": [],
+   "score": 50.2,
+   "rank": 57,
+   "rank_range": [
+    48,
+    60
+   ],
+   "peer_gap": -0.6,
+   "peer_gap_range": [
+    -2.0,
+    2.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.62,
+   "hidden_output_usd_bn": 51.2,
+   "lost_tax_ceiling_usd_bn": 12.51
+  },
+  {
+   "code": "PRY",
+   "name": "Paraguay",
+   "population": 7013078,
+   "old_inputs": [],
+   "score": 49.9,
+   "rank": 58,
+   "rank_range": [
+    54,
+    61
+   ],
+   "peer_gap": 9.6,
+   "peer_gap_range": [
+    7.1,
+    10.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.11,
+   "hidden_output_usd_bn": 16.6,
+   "lost_tax_ceiling_usd_bn": 1.86
+  },
+  {
+   "code": "BLZ",
+   "name": "Belize",
+   "population": 422924,
+   "old_inputs": [],
+   "score": 49.8,
+   "rank": 59,
+   "rank_range": [
+    52,
+    59
+   ],
+   "peer_gap": 4.0,
+   "peer_gap_range": [
+    2.7,
+    5.2
+   ],
+   "share_of_people_weighted_risk_pct": 0.01,
+   "hidden_output_usd_bn": 1.3,
+   "lost_tax_ceiling_usd_bn": 0.29
+  },
+  {
+   "code": "ALB",
+   "name": "Albania",
+   "population": 2349622,
+   "old_inputs": [],
+   "score": 48.6,
+   "rank": 60,
+   "rank_range": [
+    55,
+    65
+   ],
+   "peer_gap": 14.3,
+   "peer_gap_range": [
+    10.2,
+    16.9
+   ],
+   "share_of_people_weighted_risk_pct": 0.04,
+   "hidden_output_usd_bn": 9.0,
+   "lost_tax_ceiling_usd_bn": 1.67
+  },
+  {
+   "code": "TTO",
+   "name": "Trinidad and Tobago",
+   "population": 1367764,
+   "old_inputs": [],
+   "score": 48.1,
+   "rank": 61,
+   "rank_range": [
+    46,
+    65
+   ],
+   "peer_gap": 18.9,
+   "peer_gap_range": [
+    15.5,
+    23.9
+   ],
+   "share_of_people_weighted_risk_pct": 0.02,
+   "hidden_output_usd_bn": 6.5,
+   "lost_tax_ceiling_usd_bn": 1.1
+  },
+  {
+   "code": "UKR",
+   "name": "Ukraine",
+   "population": 38980376,
+   "old_inputs": [],
+   "score": 47.6,
+   "rank": 62,
+   "rank_range": [
+    53,
+    75
+   ],
+   "peer_gap": 6.1,
+   "peer_gap_range": [
+    -1.1,
+    10.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.6,
+   "hidden_output_usd_bn": 98.6,
+   "lost_tax_ceiling_usd_bn": 20.72
+  },
+  {
+   "code": "PHL",
+   "name": "Philippines",
+   "population": 116786962,
+   "old_inputs": [],
+   "score": 47.0,
+   "rank": 63,
+   "rank_range": [
+    53,
+    67
+   ],
+   "peer_gap": -1.8,
+   "peer_gap_range": [
+    -5.5,
+    3.1
+   ],
+   "share_of_people_weighted_risk_pct": 1.77,
+   "hidden_output_usd_bn": 155.6,
+   "lost_tax_ceiling_usd_bn": 22.66
+  },
+  {
+   "code": "SWZ",
+   "name": "Eswatini",
+   "population": 1256174,
+   "old_inputs": [],
+   "score": 45.4,
+   "rank": 64,
+   "rank_range": [
+    58,
+    72
+   ],
+   "peer_gap": -3.3,
+   "peer_gap_range": [
+    -8.8,
+    -0.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.02,
+   "hidden_output_usd_bn": 2.1,
+   "lost_tax_ceiling_usd_bn": 0.66
+  },
+  {
+   "code": "KGZ",
+   "name": "Kyrgyz Republic",
+   "population": 7343064,
+   "old_inputs": [],
+   "score": 44.6,
+   "rank": 65,
+   "rank_range": [
+    63,
+    72
+   ],
+   "peer_gap": -9.7,
+   "peer_gap_range": [
+    -13.2,
+    -6.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.11,
+   "hidden_output_usd_bn": 7.5,
+   "lost_tax_ceiling_usd_bn": 1.47
+  },
+  {
+   "code": "LSO",
+   "name": "Lesotho",
+   "population": 2363325,
+   "old_inputs": [],
+   "score": 43.3,
+   "rank": 66,
+   "rank_range": [
+    57,
+    71
+   ],
+   "peer_gap": -29.6,
+   "peer_gap_range": [
+    -32.4,
+    -25.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.03,
+   "hidden_output_usd_bn": 0.6,
+   "lost_tax_ceiling_usd_bn": 0.22
+  },
+  {
+   "code": "ECU",
+   "name": "Ecuador",
+   "population": 18289896,
+   "old_inputs": [],
+   "score": 42.8,
+   "rank": 67,
+   "rank_range": [
+    64,
+    71
+   ],
+   "peer_gap": -0.8,
+   "peer_gap_range": [
+    -2.0,
+    1.5
+   ],
+   "share_of_people_weighted_risk_pct": 0.25,
+   "hidden_output_usd_bn": 35.6,
+   "lost_tax_ceiling_usd_bn": 4.66
+  },
+  {
+   "code": "KEN",
+   "name": "Kenya",
+   "population": 57532493,
+   "old_inputs": [],
+   "score": 41.0,
+   "rank": 68,
+   "rank_range": [
+    64,
+    78
+   ],
+   "peer_gap": -18.2,
+   "peer_gap_range": [
+    -21.7,
+    -14.2
+   ],
+   "share_of_people_weighted_risk_pct": 0.76,
+   "hidden_output_usd_bn": 35.2,
+   "lost_tax_ceiling_usd_bn": 4.96
+  },
+  {
+   "code": "RWA",
+   "name": "Rwanda",
+   "population": 14569341,
+   "old_inputs": [
+    "account_pct (2017)"
+   ],
+   "score": 40.4,
+   "rank": 69,
+   "rank_range": [
+    61,
+    77
+   ],
+   "peer_gap": -28.0,
+   "peer_gap_range": [
+    -30.8,
+    -21.6
+   ],
+   "share_of_people_weighted_risk_pct": 0.19,
+   "hidden_output_usd_bn": 4.3,
+   "lost_tax_ceiling_usd_bn": 0.55
+  },
+  {
+   "code": "DOM",
+   "name": "Dominican Republic",
+   "population": 11520487,
+   "old_inputs": [],
+   "score": 40.4,
+   "rank": 70,
+   "rank_range": [
+    69,
+    74
+   ],
+   "peer_gap": 6.5,
+   "peer_gap_range": [
+    5.0,
+    7.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.15,
+   "hidden_output_usd_bn": 33.1,
+   "lost_tax_ceiling_usd_bn": 4.85
+  },
+  {
+   "code": "IRN",
+   "name": "Iran, Islamic Rep.",
+   "population": 92417681,
+   "old_inputs": [],
+   "score": 40.1,
+   "rank": 71,
+   "rank_range": [
+    62,
+    82
+   ],
+   "peer_gap": -0.2,
+   "peer_gap_range": [
+    -6.0,
+    5.4
+   ],
+   "share_of_people_weighted_risk_pct": 1.2,
+   "hidden_output_usd_bn": 71.7,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "IND",
+   "name": "India",
+   "population": 1463865525,
+   "old_inputs": [],
+   "score": 39.8,
+   "rank": 72,
+   "rank_range": [
+    62,
+    79
+   ],
+   "peer_gap": -10.0,
+   "peer_gap_range": [
+    -13.9,
+    -4.0
+   ],
+   "share_of_people_weighted_risk_pct": 18.78,
+   "hidden_output_usd_bn": 623.1,
+   "lost_tax_ceiling_usd_bn": 43.11
+  },
+  {
+   "code": "JAM",
+   "name": "Jamaica",
+   "population": 2837077,
+   "old_inputs": [],
+   "score": 39.7,
+   "rank": 73,
+   "rank_range": [
+    70,
+    77
+   ],
+   "peer_gap": -8.0,
+   "peer_gap_range": [
+    -8.9,
+    -6.9
+   ],
+   "share_of_people_weighted_risk_pct": 0.04,
+   "hidden_output_usd_bn": 7.3,
+   "lost_tax_ceiling_usd_bn": 1.74
+  },
+  {
+   "code": "BIH",
+   "name": "Bosnia and Herzegovina",
+   "population": 3140095,
+   "old_inputs": [],
+   "score": 38.9,
+   "rank": 74,
+   "rank_range": [
+    69,
+    80
+   ],
+   "peer_gap": 3.6,
+   "peer_gap_range": [
+    1.2,
+    5.1
+   ],
+   "share_of_people_weighted_risk_pct": 0.04,
+   "hidden_output_usd_bn": 9.5,
+   "lost_tax_ceiling_usd_bn": 1.92
+  },
+  {
+   "code": "VNM",
+   "name": "Viet Nam",
+   "population": 101598527,
+   "old_inputs": [],
+   "score": 38.6,
+   "rank": 75,
+   "rank_range": [
+    61,
+    86
+   ],
+   "peer_gap": -3.6,
+   "peer_gap_range": [
+    -9.8,
+    3.7
+   ],
+   "share_of_people_weighted_risk_pct": 1.27,
+   "hidden_output_usd_bn": 54.7,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "URY",
+   "name": "Uruguay",
+   "population": 3384688,
+   "old_inputs": [],
+   "score": 37.5,
+   "rank": 76,
+   "rank_range": [
+    71,
+    81
+   ],
+   "peer_gap": 8.7,
+   "peer_gap_range": [
+    5.9,
+    11.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.04,
+   "hidden_output_usd_bn": 34.7,
+   "lost_tax_ceiling_usd_bn": 6.35
+  },
+  {
+   "code": "COL",
+   "name": "Colombia",
+   "population": 53425635,
+   "old_inputs": [],
+   "score": 37.4,
+   "rank": 77,
+   "rank_range": [
+    69,
+    82
+   ],
+   "peer_gap": -0.9,
+   "peer_gap_range": [
+    -3.7,
+    3.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.64,
+   "hidden_output_usd_bn": 131.0,
+   "lost_tax_ceiling_usd_bn": 19.94
+  },
+  {
+   "code": "NAM",
+   "name": "Namibia",
+   "population": 3092816,
+   "old_inputs": [],
+   "score": 37.0,
+   "rank": 78,
+   "rank_range": [
+    69,
+    87
+   ],
+   "peer_gap": -12.5,
+   "peer_gap_range": [
+    -16.4,
+    -7.7
+   ],
+   "share_of_people_weighted_risk_pct": 0.04,
+   "hidden_output_usd_bn": 3.7,
+   "lost_tax_ceiling_usd_bn": 1.26
+  },
+  {
+   "code": "BWA",
+   "name": "Botswana",
+   "population": 2562122,
+   "old_inputs": [],
+   "score": 36.9,
+   "rank": 79,
+   "rank_range": [
+    70,
+    87
+   ],
+   "peer_gap": -2.9,
+   "peer_gap_range": [
+    -7.2,
+    2.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.03,
+   "hidden_output_usd_bn": 5.1,
+   "lost_tax_ceiling_usd_bn": 1.15
+  },
+  {
+   "code": "THA",
+   "name": "Thailand",
+   "population": 71619863,
+   "old_inputs": [],
+   "score": 36.0,
+   "rank": 80,
+   "rank_range": [
+    71,
+    95
+   ],
+   "peer_gap": 0.4,
+   "peer_gap_range": [
+    -6.7,
+    5.5
+   ],
+   "share_of_people_weighted_risk_pct": 0.83,
+   "hidden_output_usd_bn": 259.8,
+   "lost_tax_ceiling_usd_bn": 39.42
+  },
+  {
+   "code": "MEX",
+   "name": "Mexico",
+   "population": 131946900,
+   "old_inputs": [],
+   "score": 35.3,
+   "rank": 81,
+   "rank_range": [
+    71,
+    90
+   ],
+   "peer_gap": -0.5,
+   "peer_gap_range": [
+    -5.8,
+    3.7
+   ],
+   "share_of_people_weighted_risk_pct": 1.5,
+   "hidden_output_usd_bn": 499.1,
+   "lost_tax_ceiling_usd_bn": 73.82
+  },
+  {
+   "code": "CHN",
+   "name": "China",
+   "population": 1406585000,
+   "old_inputs": [],
+   "score": 34.2,
+   "rank": 82,
+   "rank_range": [
+    71,
+    96
+   ],
+   "peer_gap": 0.6,
+   "peer_gap_range": [
+    -6.5,
+    8.0
+   ],
+   "share_of_people_weighted_risk_pct": 15.51,
+   "hidden_output_usd_bn": 1563.5,
+   "lost_tax_ceiling_usd_bn": 109.73
+  },
+  {
+   "code": "BLR",
+   "name": "Belarus",
+   "population": 9082690,
+   "old_inputs": [
+    "account_pct (2017)"
+   ],
+   "score": 33.7,
+   "rank": 83,
+   "rank_range": [
+    77,
+    88
+   ],
+   "peer_gap": 3.2,
+   "peer_gap_range": [
+    0.2,
+    5.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.1,
+   "hidden_output_usd_bn": 34.3,
+   "lost_tax_ceiling_usd_bn": 4.48
+  },
+  {
+   "code": "BRA",
+   "name": "Brazil",
+   "population": 212812405,
+   "old_inputs": [],
+   "score": 33.5,
+   "rank": 84,
+   "rank_range": [
+    80,
+    88
+   ],
+   "peer_gap": -4.1,
+   "peer_gap_range": [
+    -6.3,
+    -1.7
+   ],
+   "share_of_people_weighted_risk_pct": 2.3,
+   "hidden_output_usd_bn": 761.0,
+   "lost_tax_ceiling_usd_bn": 118.48
+  },
+  {
+   "code": "KAZ",
+   "name": "Kazakhstan",
+   "population": 20843754,
+   "old_inputs": [],
+   "score": 33.5,
+   "rank": 85,
+   "rank_range": [
+    80,
+    91
+   ],
+   "peer_gap": 7.3,
+   "peer_gap_range": [
+    3.6,
+    9.3
+   ],
+   "share_of_people_weighted_risk_pct": 0.23,
+   "hidden_output_usd_bn": 108.7,
+   "lost_tax_ceiling_usd_bn": 12.92
+  },
+  {
+   "code": "RUS",
+   "name": "Russian Federation",
+   "population": 143513328,
+   "old_inputs": [],
+   "score": 33.3,
+   "rank": 86,
+   "rank_range": [
+    78,
+    91
+   ],
+   "peer_gap": 9.1,
+   "peer_gap_range": [
+    5.2,
+    11.7
+   ],
+   "share_of_people_weighted_risk_pct": 1.54,
+   "hidden_output_usd_bn": 1001.3,
+   "lost_tax_ceiling_usd_bn": 108.86
+  },
+  {
+   "code": "MKD",
+   "name": "North Macedonia",
+   "population": 1820509,
+   "old_inputs": [],
+   "score": 32.7,
+   "rank": 87,
+   "rank_range": [
+    79,
+    96
+   ],
+   "peer_gap": -0.7,
+   "peer_gap_range": [
+    -6.0,
+    2.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.02,
+   "hidden_output_usd_bn": 6.6,
+   "lost_tax_ceiling_usd_bn": 1.16
+  },
+  {
+   "code": "BHR",
+   "name": "Bahrain",
+   "population": 1603260,
+   "old_inputs": [],
+   "score": 31.9,
+   "rank": 88,
+   "rank_range": [
+    75,
+    96
+   ],
+   "peer_gap": 14.1,
+   "peer_gap_range": [
+    9.3,
+    20.7
+   ],
+   "share_of_people_weighted_risk_pct": 0.02,
+   "hidden_output_usd_bn": 7.1,
+   "lost_tax_ceiling_usd_bn": 0.2
+  },
+  {
+   "code": "MDV",
+   "name": "Maldives",
+   "population": 529676,
+   "old_inputs": [
+    "account_pct (2017)"
+   ],
+   "score": 31.5,
+   "rank": 89,
+   "rank_range": [
+    81,
+    91
+   ],
+   "peer_gap": -2.6,
+   "peer_gap_range": [
+    -4.5,
+    1.1
+   ],
+   "share_of_people_weighted_risk_pct": 0.01,
+   "hidden_output_usd_bn": 1.8,
+   "lost_tax_ceiling_usd_bn": 0.34
+  },
+  {
+   "code": "IDN",
+   "name": "Indonesia",
+   "population": 285721236,
+   "old_inputs": [],
+   "score": 30.8,
+   "rank": 90,
+   "rank_range": [
+    84,
+    94
+   ],
+   "peer_gap": -11.9,
+   "peer_gap_range": [
+    -13.2,
+    -9.4
+   ],
+   "share_of_people_weighted_risk_pct": 2.84,
+   "hidden_output_usd_bn": 215.1,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "MYS",
+   "name": "Malaysia",
+   "population": 35977838,
+   "old_inputs": [],
+   "score": 30.4,
+   "rank": 91,
+   "rank_range": [
+    86,
+    95
+   ],
+   "peer_gap": 3.1,
+   "peer_gap_range": [
+    0.5,
+    5.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.35,
+   "hidden_output_usd_bn": 126.6,
+   "lost_tax_ceiling_usd_bn": 15.73
+  },
+  {
+   "code": "JOR",
+   "name": "Jordan",
+   "population": 11520684,
+   "old_inputs": [],
+   "score": 30.2,
+   "rank": 92,
+   "rank_range": [
+    83,
+    96
+   ],
+   "peer_gap": -18.5,
+   "peer_gap_range": [
+    -21.5,
+    -13.9
+   ],
+   "share_of_people_weighted_risk_pct": 0.11,
+   "hidden_output_usd_bn": 9.3,
+   "lost_tax_ceiling_usd_bn": 1.44
+  },
+  {
+   "code": "BGR",
+   "name": "Bulgaria",
+   "population": 6430284,
+   "old_inputs": [],
+   "score": 28.7,
+   "rank": 93,
+   "rank_range": [
+    88,
+    98
+   ],
+   "peer_gap": 2.7,
+   "peer_gap_range": [
+    0.0,
+    5.2
+   ],
+   "share_of_people_weighted_risk_pct": 0.06,
+   "hidden_output_usd_bn": 36.5,
+   "lost_tax_ceiling_usd_bn": 7.5
+  },
+  {
+   "code": "MUS",
+   "name": "Mauritius",
+   "population": 1243741,
+   "old_inputs": [],
+   "score": 28.6,
+   "rank": 94,
+   "rank_range": [
+    88,
+    98
+   ],
+   "peer_gap": -1.2,
+   "peer_gap_range": [
+    -4.1,
+    1.5
+   ],
+   "share_of_people_weighted_risk_pct": 0.01,
+   "hidden_output_usd_bn": 3.4,
+   "lost_tax_ceiling_usd_bn": 0.69
+  },
+  {
+   "code": "GRC",
+   "name": "Greece",
+   "population": 10369461,
+   "old_inputs": [],
+   "score": 28.5,
+   "rank": 95,
+   "rank_range": [
+    89,
+    99
+   ],
+   "peer_gap": 2.7,
+   "peer_gap_range": [
+    0.4,
+    4.7
+   ],
+   "share_of_people_weighted_risk_pct": 0.1,
+   "hidden_output_usd_bn": 73.0,
+   "lost_tax_ceiling_usd_bn": 19.98
+  },
+  {
+   "code": "TUR",
+   "name": "Turkiye",
+   "population": 85878556,
+   "old_inputs": [],
+   "score": 28.0,
+   "rank": 96,
+   "rank_range": [
+    89,
+    97
+   ],
+   "peer_gap": 2.2,
+   "peer_gap_range": [
+    1.3,
+    4.5
+   ],
+   "share_of_people_weighted_risk_pct": 0.77,
+   "hidden_output_usd_bn": 387.4,
+   "lost_tax_ceiling_usd_bn": 75.19
+  },
+  {
+   "code": "ARG",
+   "name": "Argentina",
+   "population": 45851378,
+   "old_inputs": [],
+   "score": 27.1,
+   "rank": 97,
+   "rank_range": [
+    94,
+    98
+   ],
+   "peer_gap": -4.6,
+   "peer_gap_range": [
+    -5.0,
+    -3.7
+   ],
+   "share_of_people_weighted_risk_pct": 0.4,
+   "hidden_output_usd_bn": 144.9,
+   "lost_tax_ceiling_usd_bn": 15.1
+  },
+  {
+   "code": "MNG",
+   "name": "Mongolia",
+   "population": 3572835,
+   "old_inputs": [],
+   "score": 26.1,
+   "rank": 98,
+   "rank_range": [
+    95,
+    102
+   ],
+   "peer_gap": -13.7,
+   "peer_gap_range": [
+    -17.0,
+    -11.2
+   ],
+   "share_of_people_weighted_risk_pct": 0.03,
+   "hidden_output_usd_bn": 3.9,
+   "lost_tax_ceiling_usd_bn": 0.66
+  },
+  {
+   "code": "ROU",
+   "name": "Romania",
+   "population": 19042237,
+   "old_inputs": [],
+   "score": 24.2,
+   "rank": 99,
+   "rank_range": [
+    95,
+    103
+   ],
+   "peer_gap": 0.6,
+   "peer_gap_range": [
+    -2.4,
+    3.7
+   ],
+   "share_of_people_weighted_risk_pct": 0.15,
+   "hidden_output_usd_bn": 111.2,
+   "lost_tax_ceiling_usd_bn": 17.94
+  },
+  {
+   "code": "OMN",
+   "name": "Oman",
+   "population": 5494691,
+   "old_inputs": [],
+   "score": 24.1,
+   "rank": 100,
+   "rank_range": [
+    89,
+    109
+   ],
+   "peer_gap": -2.9,
+   "peer_gap_range": [
+    -8.5,
+    3.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.04,
+   "hidden_output_usd_bn": 17.0,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "LVA",
+   "name": "Latvia",
+   "population": 1852831,
+   "old_inputs": [],
+   "score": 23.0,
+   "rank": 101,
+   "rank_range": [
+    99,
+    107
+   ],
+   "peer_gap": -2.3,
+   "peer_gap_range": [
+    -6.0,
+    -0.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.01,
+   "hidden_output_usd_bn": 12.6,
+   "lost_tax_ceiling_usd_bn": 2.2
+  },
+  {
+   "code": "MLT",
+   "name": "Malta",
+   "population": 581252,
+   "old_inputs": [],
+   "score": 22.8,
+   "rank": 102,
+   "rank_range": [
+    99,
+    106
+   ],
+   "peer_gap": 5.3,
+   "peer_gap_range": [
+    2.5,
+    6.9
+   ],
+   "share_of_people_weighted_risk_pct": 0.0,
+   "hidden_output_usd_bn": 6.8,
+   "lost_tax_ceiling_usd_bn": 1.65
+  },
+  {
+   "code": "CRI",
+   "name": "Costa Rica",
+   "population": 5152950,
+   "old_inputs": [],
+   "score": 22.2,
+   "rank": 103,
+   "rank_range": [
+    99,
+    105
+   ],
+   "peer_gap": -8.9,
+   "peer_gap_range": [
+    -10.9,
+    -5.5
+   ],
+   "share_of_people_weighted_risk_pct": 0.04,
+   "hidden_output_usd_bn": 21.1,
+   "lost_tax_ceiling_usd_bn": 2.84
+  },
+  {
+   "code": "KWT",
+   "name": "Kuwait",
+   "population": 4865298,
+   "old_inputs": [],
+   "score": 21.8,
+   "rank": 104,
+   "rank_range": [
+    95,
+    112
+   ],
+   "peer_gap": -0.1,
+   "peer_gap_range": [
+    -4.3,
+    6.3
+   ],
+   "share_of_people_weighted_risk_pct": 0.03,
+   "hidden_output_usd_bn": 22.6,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "LTU",
+   "name": "Lithuania",
+   "population": 2889128,
+   "old_inputs": [],
+   "score": 21.4,
+   "rank": 105,
+   "rank_range": [
+    102,
+    110
+   ],
+   "peer_gap": -0.2,
+   "peer_gap_range": [
+    -3.8,
+    2.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.02,
+   "hidden_output_usd_bn": 26.2,
+   "lost_tax_ceiling_usd_bn": 5.67
+  },
+  {
+   "code": "ITA",
+   "name": "Italy",
+   "population": 58943146,
+   "old_inputs": [],
+   "score": 21.3,
+   "rank": 106,
+   "rank_range": [
+    102,
+    108
+   ],
+   "peer_gap": 1.3,
+   "peer_gap_range": [
+    -1.1,
+    3.1
+   ],
+   "share_of_people_weighted_risk_pct": 0.4,
+   "hidden_output_usd_bn": 668.9,
+   "lost_tax_ceiling_usd_bn": 170.59
+  },
+  {
+   "code": "KOR",
+   "name": "Korea, Rep.",
+   "population": 51684564,
+   "old_inputs": [],
+   "score": 20.2,
+   "rank": 107,
+   "rank_range": [
+    103,
+    111
+   ],
+   "peer_gap": 0.4,
+   "peer_gap_range": [
+    -2.4,
+    2.7
+   ],
+   "share_of_people_weighted_risk_pct": 0.34,
+   "hidden_output_usd_bn": 423.8,
+   "lost_tax_ceiling_usd_bn": 56.18
+  },
+  {
+   "code": "HUN",
+   "name": "Hungary",
+   "population": 9513965,
+   "old_inputs": [],
+   "score": 19.0,
+   "rank": 108,
+   "rank_range": [
+    107,
+    112
+   ],
+   "peer_gap": -5.1,
+   "peer_gap_range": [
+    -7.2,
+    -4.2
+   ],
+   "share_of_people_weighted_risk_pct": 0.06,
+   "hidden_output_usd_bn": 55.4,
+   "lost_tax_ceiling_usd_bn": 12.59
+  },
+  {
+   "code": "CHL",
+   "name": "Chile",
+   "population": 19859921,
+   "old_inputs": [],
+   "score": 18.8,
+   "rank": 109,
+   "rank_range": [
+    105,
+    110
+   ],
+   "peer_gap": -10.2,
+   "peer_gap_range": [
+    -10.9,
+    -7.6
+   ],
+   "share_of_people_weighted_risk_pct": 0.12,
+   "hidden_output_usd_bn": 55.0,
+   "lost_tax_ceiling_usd_bn": 10.04
+  },
+  {
+   "code": "PRT",
+   "name": "Portugal",
+   "population": 11405627,
+   "old_inputs": [],
+   "score": 18.5,
+   "rank": 110,
+   "rank_range": [
+    107,
+    116
+   ],
+   "peer_gap": -5.4,
+   "peer_gap_range": [
+    -8.6,
+    -4.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.07,
+   "hidden_output_usd_bn": 77.7,
+   "lost_tax_ceiling_usd_bn": 17.28
+  },
+  {
+   "code": "ZAF",
+   "name": "South Africa",
+   "population": 64747319,
+   "old_inputs": [],
+   "score": 18.4,
+   "rank": 111,
+   "rank_range": [
+    103,
+    115
+   ],
+   "peer_gap": -25.5,
+   "peer_gap_range": [
+    -27.3,
+    -22.5
+   ],
+   "share_of_people_weighted_risk_pct": 0.38,
+   "hidden_output_usd_bn": 102.3,
+   "lost_tax_ceiling_usd_bn": 25.26
+  },
+  {
+   "code": "POL",
+   "name": "Poland",
+   "population": 36415130,
+   "old_inputs": [],
+   "score": 17.3,
+   "rank": 112,
+   "rank_range": [
+    110,
+    117
+   ],
+   "peer_gap": -5.2,
+   "peer_gap_range": [
+    -7.4,
+    -3.7
+   ],
+   "share_of_people_weighted_risk_pct": 0.2,
+   "hidden_output_usd_bn": 238.1,
+   "lost_tax_ceiling_usd_bn": 41.22
+  },
+  {
+   "code": "CYP",
+   "name": "Cyprus",
+   "population": 1370754,
+   "old_inputs": [],
+   "score": 16.5,
+   "rank": 113,
+   "rank_range": [
+    111,
+    116
+   ],
+   "peer_gap": -2.1,
+   "peer_gap_range": [
+    -2.8,
+    -1.5
+   ],
+   "share_of_people_weighted_risk_pct": 0.01,
+   "hidden_output_usd_bn": 10.9,
+   "lost_tax_ceiling_usd_bn": 2.5
+  },
+  {
+   "code": "EST",
+   "name": "Estonia",
+   "population": 1365370,
+   "old_inputs": [],
+   "score": 16.0,
+   "rank": 114,
+   "rank_range": [
+    111,
+    119
+   ],
+   "peer_gap": -7.2,
+   "peer_gap_range": [
+    -9.2,
+    -5.6
+   ],
+   "share_of_people_weighted_risk_pct": 0.01,
+   "hidden_output_usd_bn": 12.5,
+   "lost_tax_ceiling_usd_bn": 2.83
+  },
+  {
+   "code": "SVK",
+   "name": "Slovak Republic",
+   "population": 5414429,
+   "old_inputs": [],
+   "score": 16.0,
+   "rank": 115,
+   "rank_range": [
+    111,
+    118
+   ],
+   "peer_gap": -8.3,
+   "peer_gap_range": [
+    -9.9,
+    -6.9
+   ],
+   "share_of_people_weighted_risk_pct": 0.03,
+   "hidden_output_usd_bn": 24.5,
+   "lost_tax_ceiling_usd_bn": 4.7
+  },
+  {
+   "code": "BEL",
+   "name": "Belgium",
+   "population": 11919402,
+   "old_inputs": [],
+   "score": 15.3,
+   "rank": 116,
+   "rank_range": [
+    114,
+    119
+   ],
+   "peer_gap": -1.6,
+   "peer_gap_range": [
+    -3.0,
+    -0.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.06,
+   "hidden_output_usd_bn": 146.7,
+   "lost_tax_ceiling_usd_bn": 33.68
+  },
+  {
+   "code": "ARE",
+   "name": "United Arab Emirates",
+   "population": 11513149,
+   "old_inputs": [],
+   "score": 15.1,
+   "rank": 117,
+   "rank_range": [
+    108,
+    120
+   ],
+   "peer_gap": 0.4,
+   "peer_gap_range": [
+    -1.9,
+    4.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.06,
+   "hidden_output_usd_bn": 136.0,
+   "lost_tax_ceiling_usd_bn": 0.84
+  },
+  {
+   "code": "SAU",
+   "name": "Saudi Arabia",
+   "population": 36973555,
+   "old_inputs": [],
+   "score": 14.7,
+   "rank": 118,
+   "rank_range": [
+    110,
+    120
+   ],
+   "peer_gap": -2.4,
+   "peer_gap_range": [
+    -4.3,
+    0.9
+   ],
+   "share_of_people_weighted_risk_pct": 0.18,
+   "hidden_output_usd_bn": 187.1,
+   "lost_tax_ceiling_usd_bn": 15.14
+  },
+  {
+   "code": "ISR",
+   "name": "Israel",
+   "population": 10122800,
+   "old_inputs": [],
+   "score": 14.4,
+   "rank": 119,
+   "rank_range": [
+    116,
+    121
+   ],
+   "peer_gap": -6.3,
+   "peer_gap_range": [
+    -7.7,
+    -5.7
+   ],
+   "share_of_people_weighted_risk_pct": 0.05,
+   "hidden_output_usd_bn": 118.4,
+   "lost_tax_ceiling_usd_bn": 27.51
+  },
+  {
+   "code": "CZE",
+   "name": "Czechia",
+   "population": 10912670,
+   "old_inputs": [],
+   "score": 13.0,
+   "rank": 120,
+   "rank_range": [
+    119,
+    122
+   ],
+   "peer_gap": -7.7,
+   "peer_gap_range": [
+    -9.3,
+    -6.5
+   ],
+   "share_of_people_weighted_risk_pct": 0.05,
+   "hidden_output_usd_bn": 65.1,
+   "lost_tax_ceiling_usd_bn": 12.15
+  },
+  {
+   "code": "HRV",
+   "name": "Croatia",
+   "population": 3874993,
+   "old_inputs": [],
+   "score": 13.0,
+   "rank": 121,
+   "rank_range": [
+    118,
+    123
+   ],
+   "peer_gap": -10.5,
+   "peer_gap_range": [
+    -12.1,
+    -9.2
+   ],
+   "share_of_people_weighted_risk_pct": 0.02,
+   "hidden_output_usd_bn": 30.2,
+   "lost_tax_ceiling_usd_bn": 6.35
+  },
+  {
+   "code": "ESP",
+   "name": "Spain",
+   "population": 49359198,
+   "old_inputs": [],
+   "score": 12.9,
+   "rank": 122,
+   "rank_range": [
+    118,
+    123
+   ],
+   "peer_gap": -7.9,
+   "peer_gap_range": [
+    -9.3,
+    -6.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.21,
+   "hidden_output_usd_bn": 393.0,
+   "lost_tax_ceiling_usd_bn": 58.54
+  },
+  {
+   "code": "ISL",
+   "name": "Iceland",
+   "population": 391884,
+   "old_inputs": [],
+   "score": 10.9,
+   "rank": 123,
+   "rank_range": [
+    121,
+    124
+   ],
+   "peer_gap": -4.1,
+   "peer_gap_range": [
+    -6.0,
+    -2.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.0,
+   "hidden_output_usd_bn": 5.6,
+   "lost_tax_ceiling_usd_bn": 1.31
+  },
+  {
+   "code": "SVN",
+   "name": "Slovenia",
+   "population": 2132979,
+   "old_inputs": [],
+   "score": 10.8,
+   "rank": 124,
+   "rank_range": [
+    123,
+    126
+   ],
+   "peer_gap": -10.1,
+   "peer_gap_range": [
+    -11.8,
+    -9.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.01,
+   "hidden_output_usd_bn": 19.4,
+   "lost_tax_ceiling_usd_bn": 4.06
+  },
+  {
+   "code": "SGP",
+   "name": "Singapore",
+   "population": 6111175,
+   "old_inputs": [],
+   "score": 9.0,
+   "rank": 125,
+   "rank_range": [
+    124,
+    127
+   ],
+   "peer_gap": 6.1,
+   "peer_gap_range": [
+    4.0,
+    8.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.02,
+   "hidden_output_usd_bn": 65.1,
+   "lost_tax_ceiling_usd_bn": 8.82
+  },
+  {
+   "code": "NLD",
+   "name": "Netherlands",
+   "population": 18087118,
+   "old_inputs": [],
+   "score": 8.8,
+   "rank": 126,
+   "rank_range": [
+    124,
+    129
+   ],
+   "peer_gap": -5.4,
+   "peer_gap_range": [
+    -7.9,
+    -2.9
+   ],
+   "share_of_people_weighted_risk_pct": 0.05,
+   "hidden_output_usd_bn": 165.0,
+   "lost_tax_ceiling_usd_bn": 41.95
+  },
+  {
+   "code": "FIN",
+   "name": "Finland",
+   "population": 5644426,
+   "old_inputs": [],
+   "score": 8.1,
+   "rank": 127,
+   "rank_range": [
+    125,
+    130
+   ],
+   "peer_gap": -10.9,
+   "peer_gap_range": [
+    -11.8,
+    -9.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.01,
+   "hidden_output_usd_bn": 50.4,
+   "lost_tax_ceiling_usd_bn": 12.76
+  },
+  {
+   "code": "AUS",
+   "name": "Australia",
+   "population": 27611026,
+   "old_inputs": [],
+   "score": 7.7,
+   "rank": 128,
+   "rank_range": [
+    127,
+    130
+   ],
+   "peer_gap": -9.8,
+   "peer_gap_range": [
+    -11.0,
+    -8.3
+   ],
+   "share_of_people_weighted_risk_pct": 0.07,
+   "hidden_output_usd_bn": 227.0,
+   "lost_tax_ceiling_usd_bn": 53.32
+  },
+  {
+   "code": "SWE",
+   "name": "Sweden",
+   "population": 10596620,
+   "old_inputs": [],
+   "score": 7.4,
+   "rank": 129,
+   "rank_range": [
+    127,
+    132
+   ],
+   "peer_gap": -9.9,
+   "peer_gap_range": [
+    -10.6,
+    -9.2
+   ],
+   "share_of_people_weighted_risk_pct": 0.03,
+   "hidden_output_usd_bn": 116.0,
+   "lost_tax_ceiling_usd_bn": 31.33
+  },
+  {
+   "code": "GBR",
+   "name": "United Kingdom",
+   "population": 69502000,
+   "old_inputs": [],
+   "score": 7.3,
+   "rank": 130,
+   "rank_range": [
+    128,
+    133
+   ],
+   "peer_gap": -12.1,
+   "peer_gap_range": [
+    -13.8,
+    -10.3
+   ],
+   "share_of_people_weighted_risk_pct": 0.16,
+   "hidden_output_usd_bn": 468.6,
+   "lost_tax_ceiling_usd_bn": 127.07
+  },
+  {
+   "code": "CAN",
+   "name": "Canada",
+   "population": 41651653,
+   "old_inputs": [],
+   "score": 6.8,
+   "rank": 131,
+   "rank_range": [
+    129,
+    134
+   ],
+   "peer_gap": -12.0,
+   "peer_gap_range": [
+    -12.7,
+    -11.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.09,
+   "hidden_output_usd_bn": 322.5,
+   "lost_tax_ceiling_usd_bn": 44.07
+  },
+  {
+   "code": "DNK",
+   "name": "Denmark",
+   "population": 6009169,
+   "old_inputs": [],
+   "score": 6.6,
+   "rank": 132,
+   "rank_range": [
+    131,
+    137
+   ],
+   "peer_gap": -8.0,
+   "peer_gap_range": [
+    -9.0,
+    -7.5
+   ],
+   "share_of_people_weighted_risk_pct": 0.01,
+   "hidden_output_usd_bn": 75.8,
+   "lost_tax_ceiling_usd_bn": 24.79
+  },
+  {
+   "code": "IRL",
+   "name": "Ireland",
+   "population": 5475422,
+   "old_inputs": [],
+   "score": 6.6,
+   "rank": 133,
+   "rank_range": [
+    130,
+    135
+   ],
+   "peer_gap": 1.7,
+   "peer_gap_range": [
+    -0.6,
+    4.1
+   ],
+   "share_of_people_weighted_risk_pct": 0.01,
+   "hidden_output_usd_bn": 89.6,
+   "lost_tax_ceiling_usd_bn": 16.09
+  },
+  {
+   "code": "NOR",
+   "name": "Norway",
+   "population": 5610870,
+   "old_inputs": [],
+   "score": 6.3,
+   "rank": 134,
+   "rank_range": [
+    130,
+    136
+   ],
+   "peer_gap": -4.6,
+   "peer_gap_range": [
+    -5.1,
+    -3.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.01,
+   "hidden_output_usd_bn": 87.4,
+   "lost_tax_ceiling_usd_bn": 21.46
+  },
+  {
+   "code": "CHE",
+   "name": "Switzerland",
+   "population": 9087659,
+   "old_inputs": [],
+   "score": 6.2,
+   "rank": 135,
+   "rank_range": [
+    128,
+    137
+   ],
+   "peer_gap": -5.0,
+   "peer_gap_range": [
+    -7.5,
+    -2.2
+   ],
+   "share_of_people_weighted_risk_pct": 0.02,
+   "hidden_output_usd_bn": 82.5,
+   "lost_tax_ceiling_usd_bn": 7.89
+  },
+  {
+   "code": "FRA",
+   "name": "France",
+   "population": 68997455,
+   "old_inputs": [],
+   "score": 5.5,
+   "rank": 136,
+   "rank_range": [
+    133,
+    137
+   ],
+   "peer_gap": -14.1,
+   "peer_gap_range": [
+    -15.7,
+    -12.2
+   ],
+   "share_of_people_weighted_risk_pct": 0.12,
+   "hidden_output_usd_bn": 471.9,
+   "lost_tax_ceiling_usd_bn": 106.92
+  },
+  {
+   "code": "DEU",
+   "name": "Germany",
+   "population": 83522129,
+   "old_inputs": [],
+   "score": 4.9,
+   "rank": 137,
+   "rank_range": [
+    136,
+    139
+   ],
+   "peer_gap": -11.6,
+   "peer_gap_range": [
+    -12.7,
+    -10.4
+   ],
+   "share_of_people_weighted_risk_pct": 0.13,
+   "hidden_output_usd_bn": 758.8,
+   "lost_tax_ceiling_usd_bn": 81.55
+  },
+  {
+   "code": "NZL",
+   "name": "New Zealand",
+   "population": 5324700,
+   "old_inputs": [],
+   "score": 4.6,
+   "rank": 138,
+   "rank_range": [
+    137,
+    140
+   ],
+   "peer_gap": -17.0,
+   "peer_gap_range": [
+    -18.5,
+    -16.0
+   ],
+   "share_of_people_weighted_risk_pct": 0.01,
+   "hidden_output_usd_bn": 29.6,
+   "lost_tax_ceiling_usd_bn": 8.5
+  },
+  {
+   "code": "AUT",
+   "name": "Austria",
+   "population": 9206585,
+   "old_inputs": [],
+   "score": 4.4,
+   "rank": 139,
+   "rank_range": [
+    135,
+    140
+   ],
+   "peer_gap": -11.8,
+   "peer_gap_range": [
+    -13.9,
+    -9.3
+   ],
+   "share_of_people_weighted_risk_pct": 0.01,
+   "hidden_output_usd_bn": 53.6,
+   "lost_tax_ceiling_usd_bn": 13.65
+  },
+  {
+   "code": "LUX",
+   "name": "Luxembourg",
+   "population": 686466,
+   "old_inputs": [
+    "account_pct (2017)"
+   ],
+   "score": 3.7,
+   "rank": 140,
+   "rank_range": [
+    138,
+    141
+   ],
+   "peer_gap": 0.1,
+   "peer_gap_range": [
+    -2.7,
+    3.3
+   ],
+   "share_of_people_weighted_risk_pct": 0.0,
+   "hidden_output_usd_bn": 9.2,
+   "lost_tax_ceiling_usd_bn": 2.65
+  },
+  {
+   "code": "JPN",
+   "name": "Japan",
+   "population": 123366734,
+   "old_inputs": [],
+   "score": 3.3,
+   "rank": 141,
+   "rank_range": [
+    140,
+    142
+   ],
+   "peer_gap": -18.9,
+   "peer_gap_range": [
+    -20.6,
+    -17.6
+   ],
+   "share_of_people_weighted_risk_pct": 0.13,
+   "hidden_output_usd_bn": 452.7,
+   "lost_tax_ceiling_usd_bn": null
+  },
+  {
+   "code": "USA",
+   "name": "United States",
+   "population": 341784857,
+   "old_inputs": [],
+   "score": 2.4,
+   "rank": 142,
+   "rank_range": [
+    141,
+    142
+   ],
+   "peer_gap": -11.2,
+   "peer_gap_range": [
+    -13.0,
+    -8.8
+   ],
+   "share_of_people_weighted_risk_pct": 0.27,
+   "hidden_output_usd_bn": 2447.1,
+   "lost_tax_ceiling_usd_bn": 287.32
+  }
+ ]
+}

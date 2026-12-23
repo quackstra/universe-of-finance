@@ -18,7 +18,7 @@ the Universe of Finance is of *its own estimate*. Opacity = how measurable the s
 all*. They correlate but diverge: a system can be **low-confidence yet low-opacity** (new but
 fully on-chain) or **high-confidence yet high-opacity** (we are sure it is unmeasurable).
 
-**Headline:** ~60% of categorised transaction throughput flows through systems scoring
+**Headline:** ~70% of categorised transaction throughput flows through systems scoring
 **60+** on opacity — reported self-servingly, on a lag, or not at all.
 
 ## The rubric
@@ -97,6 +97,13 @@ Every score is **arguable from this rubric and its cited source**. To contest on
 editing `data/opacity.json` with **public, citable evidence** and a one-line justification.
 Scores move on evidence, not opinion.
 
+## Related
+
+The [Opacity Risk Index](opacity-risk/) asks the next question: which countries and people are
+most exposed to what can't be seen.
+
 ## Changelog
 
+- **2026-12-22** — headline moved from ~60% to ~70%. No score changed. Category rates now come from
+  the corrected Big Number, which counts far more China wallet payments and removes overlaps.
 - **v1.0** (2026-07-20) — initial index: 28 categories + 6 country spotlights scored.
