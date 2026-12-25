@@ -1,70 +1,70 @@
 {
-  "generated_at": "2026-12-25T01:34:48Z",
+  "generated_at": "2026-12-25T08:04:35Z",
   "tier": 1,
   "description": "Ledger-verified real-time transaction throughput from open, keyless chain APIs.",
   "feeds": {
     "bitcoin": {
       "label": "Bitcoin",
-      "tps": 8.559,
+      "tps": 17.32,
       "unit": "tps",
       "method": "ledger",
       "source_url": "https://mempool.space/api/v1/blocks",
-      "period_covered": "last 10 blocks (~94 min)",
+      "period_covered": "last 10 blocks (~52 min)",
       "extra": {
-        "block_height": 981496
+        "block_height": 981532
       },
-      "retrieved_at": "2026-12-25T01:34:47Z",
+      "retrieved_at": "2026-12-25T08:04:34Z",
       "status": "ok"
     },
     "ethereum": {
       "label": "Ethereum",
-      "tps": 19.083,
+      "tps": 19.0,
       "unit": "tps",
       "method": "ledger",
       "source_url": "https://ethereum-rpc.publicnode.com",
-      "period_covered": "block 26704136 (12s)",
+      "period_covered": "block 26706069 (12s)",
       "extra": {
-        "block_height": 26704136
+        "block_height": 26706069
       },
-      "retrieved_at": "2026-12-25T01:34:47Z",
+      "retrieved_at": "2026-12-25T08:04:34Z",
       "status": "ok"
     },
     "solana": {
       "label": "Solana",
-      "tps": 1436.0,
+      "tps": 1734.2,
       "unit": "tps",
       "method": "ledger",
       "source_url": "https://api.mainnet-beta.solana.com",
       "period_covered": "60s performance sample",
       "note": "votes left the transaction count at Alpenglow (2026-10-21); earlier totals include them",
-      "non_vote_tps": 1436.0,
-      "retrieved_at": "2026-12-25T01:34:47Z",
+      "non_vote_tps": 1734.2,
+      "retrieved_at": "2026-12-25T08:04:34Z",
       "status": "ok"
     },
     "radix": {
       "label": "Radix",
-      "tps": 0.006,
+      "tps": 0.003,
       "unit": "tps",
       "method": "ledger",
       "source_url": "https://mainnet.radixdlt.com",
-      "period_covered": "last 100 txns (~17094s)",
+      "period_covered": "last 100 txns (~28930s)",
       "extra": {
-        "state_version": 579776566
+        "state_version": 579850065
       },
-      "retrieved_at": "2026-12-25T01:34:48Z",
+      "retrieved_at": "2026-12-25T08:04:35Z",
       "status": "ok"
     },
     "xrpl": {
       "label": "XRP Ledger",
-      "tps": 20.75,
+      "tps": 54.75,
       "unit": "tps",
       "method": "ledger",
       "source_url": "https://xrplcluster.com",
-      "period_covered": "ledger 109218378 (~4s close)",
+      "period_covered": "ledger 109224393 (~4s close)",
       "extra": {
-        "ledger_index": "109218378"
+        "ledger_index": "109224393"
       },
-      "retrieved_at": "2026-12-25T01:34:48Z",
+      "retrieved_at": "2026-12-25T08:04:35Z",
       "status": "ok"
     }
   }
